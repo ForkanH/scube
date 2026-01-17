@@ -2,9 +2,15 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { generateVoucherPDF } from "@/lib/pdf";
 import { formatDate } from "@/lib/utils";
+import { getSession } from "@/lib/auth";
 
 export async function GET(request: Request) {
     try {
+        const session = await getSession();
+        if (!session) {
+            return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+        }
+
         const { searchParams } = new URL(request.url);
         const id = searchParams.get("id");
 
@@ -24,6 +30,14 @@ export async function GET(request: Request) {
 
         if (!transaction) {
             return NextResponse.json({ error: "Transaction not found" }, { status: 404 });
+        }
+
+        // Role-based scoping
+        if (session.role === "EMPLOYEE") {
+            const assignedProjects = session.permissions || [];
+            if (transaction.projectId && !assignedProjects.includes(transaction.projectId)) {
+                return NextResponse.json({ error: "Access denied to this project" }, { status: 403 });
+            }
         }
 
         if (transaction.type !== "DEBIT") {

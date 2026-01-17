@@ -4,7 +4,19 @@ import { getSession } from "@/lib/auth";
 
 export async function GET() {
     try {
+        const session = await getSession();
+        if (!session) {
+            return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+        }
+
+        const where: any = {};
+        if (session.role === "EMPLOYEE") {
+            const assignedProjects = session.permissions || [];
+            where.id = { in: assignedProjects };
+        }
+
         const projects = await prisma.project.findMany({
+            where,
             orderBy: { name: "asc" },
         });
         return NextResponse.json({ data: projects });

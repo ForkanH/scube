@@ -36,11 +36,14 @@ export async function POST(request: Request) {
         }
 
         // Create session
+        const permissions = user.permissions ? JSON.parse(user.permissions as string) : [];
+
         await setSession({
             id: user.id,
             email: user.email,
             name: user.name,
             role: user.role,
+            permissions,
         });
 
         return NextResponse.json({
@@ -50,6 +53,7 @@ export async function POST(request: Request) {
                 name: user.name,
                 email: user.email,
                 role: user.role,
+                permissions,
             },
         });
     } catch (error) {

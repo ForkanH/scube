@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { useToast } from "@/components/Toast";
 import DownloadPDFButton from "@/components/DownloadPDFButton";
+import CustomSelect from "@/components/CustomSelect";
 
 interface Transaction {
     id: string;
@@ -356,26 +357,26 @@ export default function AdminPendingPage() {
                             />
                         </div>
 
-                        <select
+                        <CustomSelect
+                            className="min-w-[160px]"
+                            options={[
+                                { id: "ALL", name: "All Types" },
+                                { id: "CREDIT", name: "Revenue" },
+                                { id: "DEBIT", name: "Expense" },
+                            ]}
                             value={filterType}
-                            onChange={(e) => setFilterType(e.target.value)}
-                            className="input-field py-2 bg-transparent appearance-none min-w-[120px]"
-                        >
-                            <option value="ALL">All Types</option>
-                            <option value="CREDIT">Revenue</option>
-                            <option value="DEBIT">Expense</option>
-                        </select>
+                            onChange={(val) => setFilterType(val)}
+                        />
 
-                        <select
+                        <CustomSelect
+                            className="min-w-[200px]"
+                            options={[
+                                { id: "ALL", name: "All Projects" },
+                                ...projects.map(p => ({ id: p.id, name: p.name }))
+                            ]}
                             value={filterProject}
-                            onChange={(e) => setFilterProject(e.target.value)}
-                            className="input-field py-2 bg-transparent appearance-none max-w-[200px]"
-                        >
-                            <option value="ALL">All Projects</option>
-                            {projects.map(p => (
-                                <option key={p.id} value={p.id}>{p.name}</option>
-                            ))}
-                        </select>
+                            onChange={(val) => setFilterProject(val)}
+                        />
                     </div>
                 </div>
             </div>
@@ -674,7 +675,7 @@ export default function AdminPendingPage() {
                                 <button
                                     onClick={() => handleBatchAction("PAY", payData)}
                                     disabled={processing || !payData.transactionRef}
-                                    className="flex-1 btn-primary flex items-center justify-center gap-2 font-black disabled:opacity-50 shadow-lg shadow-scube-primary/20"
+                                    className="flex-1 btn-primary flex items-center justify-center gap-2 font-black disabled:opacity-50"
                                 >
                                     {processing ? (
                                         <Loader2 className="animate-spin" size={18} />

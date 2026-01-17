@@ -10,6 +10,8 @@ export interface JWTPayload {
     email: string;
     name: string;
     role: string;
+    permissions?: string[];
+    [key: string]: any;
 }
 
 export async function signToken(payload: JWTPayload): Promise<string> {

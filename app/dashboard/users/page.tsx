@@ -20,12 +20,18 @@ import {
 } from "lucide-react";
 import { useToast } from "@/components/Toast";
 import { motion, AnimatePresence } from "framer-motion";
+import { cn } from "@/lib/utils";
+import CustomSelect from "@/components/CustomSelect";
+
+import { SERVICE_PERMISSIONS, DEFAULT_PERMISSIONS } from "@/lib/permissions";
 
 interface SystemUser {
     id: string;
     name: string;
     email: string;
     role: string;
+    permissions: string | null;
+    servicePermissions: string | null;
     createdAt: string;
 }
 
@@ -37,6 +43,7 @@ export default function UsersPage() {
     const [currentUser, setCurrentUser] = useState<any>(null);
     const [searchQuery, setSearchQuery] = useState("");
     const [roleFilter, setRoleFilter] = useState("ALL");
+    const [projects, setProjects] = useState<any[]>([]);
 
     // Modal states
     const [showUserModal, setShowUserModal] = useState(false);
@@ -49,6 +56,8 @@ export default function UsersPage() {
         email: "",
         password: "",
         role: "EMPLOYEE",
+        permissions: DEFAULT_PERMISSIONS.projects,
+        servicePermissions: DEFAULT_PERMISSIONS.services,
     });
 
     const [editForm, setEditForm] = useState({
@@ -56,12 +65,27 @@ export default function UsersPage() {
         email: "",
         role: "",
         password: "", // Optional password reset
+        permissions: [] as string[],
+        servicePermissions: DEFAULT_PERMISSIONS.services,
     });
 
     useEffect(() => {
         fetchCurrentUser();
         fetchUsers();
+        fetchProjects();
     }, []);
+
+    const fetchProjects = async () => {
+        try {
+            const res = await fetch("/api/projects");
+            const data = await res.json();
+            if (data.success) {
+                setProjects(data.data || []);
+            }
+        } catch (error) {
+            console.error(error);
+        }
+    };
 
     const fetchCurrentUser = async () => {
         try {
@@ -107,7 +131,14 @@ export default function UsersPage() {
             if (result.success) {
                 showToast("User created successfully", "success");
                 setShowUserModal(false);
-                setNewUser({ name: "", email: "", password: "", role: "EMPLOYEE" });
+                setNewUser({
+                    name: "",
+                    email: "",
+                    password: "",
+                    role: "EMPLOYEE",
+                    permissions: DEFAULT_PERMISSIONS.projects,
+                    servicePermissions: DEFAULT_PERMISSIONS.services,
+                });
                 fetchUsers();
             } else {
                 showToast(result.error || "Failed to create user", "error");
@@ -121,11 +152,24 @@ export default function UsersPage() {
 
     const handleEditClick = (user: SystemUser) => {
         setEditingUser(user);
+
+        let userPermissions = [] as string[];
+        let userServicePermissions = DEFAULT_PERMISSIONS.services;
+
+        try {
+            if (user.permissions) userPermissions = JSON.parse(user.permissions);
+            if (user.servicePermissions) userServicePermissions = JSON.parse(user.servicePermissions);
+        } catch (e) {
+            console.error("Failed to parse permissions", e);
+        }
+
         setEditForm({
             name: user.name,
             email: user.email,
             role: user.role,
             password: "",
+            permissions: userPermissions,
+            servicePermissions: userServicePermissions,
         });
         setShowEditModal(true);
     };
@@ -185,15 +229,22 @@ export default function UsersPage() {
     });
 
     const getRoleBadge = (role: string) => {
-        const base = "px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider border ";
+        const base = "px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider border flex items-center gap-1.5 ";
+        let styles = "";
         switch (role) {
-            case "SUPER_ADMIN": return base + "bg-purple-500/10 text-purple-500 border-purple-500/20";
-            case "DIRECTOR": return base + "bg-scube-primary/10 text-scube-primary border-scube-primary/20";
-            case "ADMIN": return base + "bg-blue-500/10 text-blue-500 border-blue-500/20";
-            case "EMPLOYEE": return base + "bg-emerald-500/10 text-emerald-500 border-emerald-500/20";
-            case "CLIENT": return base + "bg-slate-500/10 text-slate-500 border-slate-500/20";
-            default: return base + "bg-gray-500/10 text-gray-500 border-gray-500/20";
+            case "SUPER_ADMIN": styles = "bg-purple-500/10 text-purple-500 border-purple-500/20"; break;
+            case "DIRECTOR": styles = "bg-scube-primary/10 text-scube-primary border-scube-primary/20"; break;
+            case "ADMIN": styles = "bg-blue-500/10 text-blue-500 border-blue-500/20"; break;
+            case "EMPLOYEE": styles = "bg-emerald-500/10 text-emerald-500 border-emerald-500/20"; break;
+            case "CLIENT": styles = "bg-slate-500/10 text-slate-500 border-slate-500/20"; break;
+            default: styles = "bg-gray-500/10 text-gray-500 border-gray-500/20"; break;
         }
+        return (
+            <span className={cn(base, styles)}>
+                <Shield size={10} />
+                {role.replace("_", " ")}
+            </span>
+        );
     };
 
     if (loading && users.length === 0) {
@@ -210,19 +261,19 @@ export default function UsersPage() {
             {/* Header */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="flex items-center gap-4">
-                    <div className="p-3 bg-scube-primary/10 rounded-2xl text-scube-primary">
-                        <UsersIcon size={32} />
+                    <div className="p-2.5 md:p-3 bg-scube-primary/10 rounded-xl md:2xl text-scube-primary">
+                        <UsersIcon className="h-6 w-6 md:h-8 md:w-8" />
                     </div>
                     <div>
-                        <h1 className="text-3xl font-bold text-foreground font-display">Directory</h1>
-                        <p className="text-muted-foreground font-medium mt-1">Manage personnel access and organizational hierarchy</p>
+                        <h1 className="text-2xl md:text-3xl font-bold text-foreground font-display">Directory</h1>
+                        <p className="text-xs md:text-muted-foreground font-medium mt-1">Personnel access and organizational hierarchy</p>
                     </div>
                 </div>
 
                 {currentUser?.role === "SUPER_ADMIN" && (
                     <button
                         onClick={() => setShowUserModal(true)}
-                        className="btn-primary group"
+                        className="btn-primary group h-12 md:h-14 px-6 md:px-8 text-xs md:text-sm"
                     >
                         <UserPlus size={20} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                         Provision User
@@ -242,18 +293,19 @@ export default function UsersPage() {
                         onChange={(e) => setSearchQuery(e.target.value)}
                     />
                 </div>
-                <select
+                <CustomSelect
+                    className="md:w-64"
+                    options={[
+                        { id: "ALL", name: "All Authorities" },
+                        { id: "SUPER_ADMIN", name: "Super Admin" },
+                        { id: "DIRECTOR", name: "Director" },
+                        { id: "ADMIN", name: "Admin" },
+                        { id: "EMPLOYEE", name: "Employee" },
+                        { id: "CLIENT", name: "Client" },
+                    ]}
                     value={roleFilter}
-                    onChange={(e) => setRoleFilter(e.target.value)}
-                    className="input-field h-12 md:w-48 appearance-none bg-card/50 px-6 font-bold uppercase tracking-widest text-[11px]"
-                >
-                    <option value="ALL">All Authorities</option>
-                    <option value="SUPER_ADMIN">Super Admin</option>
-                    <option value="DIRECTOR">Director</option>
-                    <option value="ADMIN">Admin</option>
-                    <option value="EMPLOYEE">Employee</option>
-                    <option value="CLIENT">Client</option>
-                </select>
+                    onChange={(val: string) => setRoleFilter(val)}
+                />
             </div>
 
             {/* Users Grid/Table */}
@@ -414,31 +466,73 @@ export default function UsersPage() {
                                         </div>
                                     </div>
 
-                                    <div className="space-y-1.5 px-1">
-                                        <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground">Clearance Level</label>
-                                        <div className="relative">
-                                            <Shield className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" size={16} />
-                                            <select
-                                                required
-                                                value={newUser.role}
-                                                onChange={(e) => setNewUser({ ...newUser, role: e.target.value })}
-                                                className="input-field pl-12 h-13 appearance-none font-bold text-xs uppercase"
-                                            >
-                                                <option value="EMPLOYEE">Employee</option>
-                                                <option value="ADMIN">Admin</option>
-                                                <option value="DIRECTOR">Director</option>
-                                                <option value="SUPER_ADMIN">Super Admin</option>
-                                                <option value="CLIENT">Client</option>
-                                            </select>
-                                        </div>
+                                    <CustomSelect
+                                        label="Clearance Level"
+                                        options={[
+                                            { id: "EMPLOYEE", name: "Employee" },
+                                            { id: "ADMIN", name: "Admin" },
+                                            { id: "DIRECTOR", name: "Director" },
+                                            { id: "SUPER_ADMIN", name: "Super Admin" },
+                                            { id: "CLIENT", name: "Client" },
+                                        ]}
+                                        value={newUser.role}
+                                        onChange={(val: string) => setNewUser({ ...newUser, role: val })}
+                                        className="flex-1"
+                                    />
+                                </div>
+
+                                <div className="space-y-4 border-t border-white/5 pt-6">
+                                    <h3 className="text-[10px] font-black uppercase tracking-widest text-scube-primary">Service Clearances</h3>
+                                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                        {Object.entries(SERVICE_PERMISSIONS).map(([key, value]) => (
+                                            <label key={value} className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 cursor-pointer hover:bg-white/10 transition-colors">
+                                                <input
+                                                    type="checkbox"
+                                                    checked={newUser.servicePermissions[value]}
+                                                    onChange={(e) => setNewUser({
+                                                        ...newUser,
+                                                        servicePermissions: {
+                                                            ...newUser.servicePermissions,
+                                                            [value]: e.target.checked
+                                                        }
+                                                    })}
+                                                    className="w-4 h-4 rounded border-white/10 bg-white/5 text-scube-primary focus:ring-scube-primary"
+                                                />
+                                                <span className="text-[10px] font-bold uppercase tracking-wider">{key.toLowerCase()}</span>
+                                            </label>
+                                        ))}
                                     </div>
                                 </div>
+
+                                {newUser.role === "EMPLOYEE" && (
+                                    <div className="space-y-4 border-t border-white/5 pt-6">
+                                        <h3 className="text-[10px] font-black uppercase tracking-widest text-scube-primary">Project Assignments</h3>
+                                        <div className="grid grid-cols-2 gap-3 max-h-40 overflow-y-auto pr-2 custom-scrollbar">
+                                            {projects.map(project => (
+                                                <label key={project.id} className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 cursor-pointer hover:bg-white/10 transition-colors">
+                                                    <input
+                                                        type="checkbox"
+                                                        checked={newUser.permissions.includes(project.id)}
+                                                        onChange={(e) => {
+                                                            const newPerms = e.target.checked
+                                                                ? [...newUser.permissions, project.id]
+                                                                : newUser.permissions.filter(p => p !== project.id);
+                                                            setNewUser({ ...newUser, permissions: newPerms });
+                                                        }}
+                                                        className="w-4 h-4 rounded border-white/10 bg-white/5 text-scube-primary focus:ring-scube-primary"
+                                                    />
+                                                    <span className="text-[10px] font-bold uppercase tracking-wider truncate">{project.name}</span>
+                                                </label>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
 
                                 <div className="pt-4">
                                     <button
                                         type="submit"
                                         disabled={saving}
-                                        className="w-full btn-primary h-14 font-black uppercase tracking-widest text-sm shadow-xl shadow-scube-primary/20"
+                                        className="w-full btn-primary h-14 font-black uppercase tracking-widest text-sm"
                                     >
                                         {saving ? (
                                             <Loader2 className="animate-spin mx-auto" size={24} />
@@ -512,26 +606,19 @@ export default function UsersPage() {
                                 </div>
 
                                 <div className="grid grid-cols-2 gap-4">
-                                    <div className="space-y-1.5 px-1">
-                                        <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground">Clearance Level</label>
-                                        <div className="relative">
-                                            <Shield className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" size={16} />
-                                            <select
-                                                required
-                                                disabled={currentUser?.id === editingUser.id}
-                                                value={editForm.role}
-                                                onChange={(e) => setEditForm({ ...editForm, role: e.target.value })}
-                                                className="input-field pl-12 h-13 appearance-none font-bold text-xs uppercase disabled:opacity-50"
-                                            >
-                                                <option value="SUPER_ADMIN">Super Admin</option>
-                                                <option value="DIRECTOR">Director</option>
-                                                <option value="ADMIN">Admin</option>
-                                                <option value="EMPLOYEE">Employee</option>
-                                                <option value="CLIENT">Client</option>
-                                            </select>
-                                        </div>
-                                    </div>
-
+                                    <CustomSelect
+                                        label="Clearance Level"
+                                        options={[
+                                            { id: "SUPER_ADMIN", name: "Super Admin" },
+                                            { id: "DIRECTOR", name: "Director" },
+                                            { id: "ADMIN", name: "Admin" },
+                                            { id: "EMPLOYEE", name: "Employee" },
+                                            { id: "CLIENT", name: "Client" },
+                                        ]}
+                                        value={editForm.role}
+                                        onChange={(val: string) => setEditForm({ ...editForm, role: val })}
+                                        className="flex-1"
+                                    />
                                     <div className="space-y-1.5 px-1">
                                         <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground">Reset Key (Optional)</label>
                                         <div className="relative">
@@ -547,11 +634,70 @@ export default function UsersPage() {
                                     </div>
                                 </div>
 
+                                <div className="space-y-4 border-t border-white/5 pt-6">
+                                    <div className="flex items-center justify-between">
+                                        <h3 className="text-[10px] font-black uppercase tracking-widest text-scube-primary">Service Clearances</h3>
+                                        <button
+                                            type="button"
+                                            onClick={() => setEditForm(prev => ({
+                                                ...prev,
+                                                servicePermissions: Object.fromEntries(Object.values(SERVICE_PERMISSIONS).map(v => [v, true])) as any
+                                            }))}
+                                            className="text-[9px] font-black uppercase tracking-widest text-muted-foreground hover:text-scube-primary transition-colors"
+                                        >
+                                            Grant All
+                                        </button>
+                                    </div>
+                                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                        {Object.entries(SERVICE_PERMISSIONS).map(([key, value]) => (
+                                            <label key={value} className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 cursor-pointer hover:bg-white/10 transition-colors">
+                                                <input
+                                                    type="checkbox"
+                                                    checked={editForm.servicePermissions[value]}
+                                                    onChange={(e) => setEditForm({
+                                                        ...editForm,
+                                                        servicePermissions: {
+                                                            ...editForm.servicePermissions,
+                                                            [value]: e.target.checked
+                                                        }
+                                                    })}
+                                                    className="w-4 h-4 rounded border-white/10 bg-white/5 text-scube-primary focus:ring-scube-primary"
+                                                />
+                                                <span className="text-[10px] font-bold uppercase tracking-wider">{key.toLowerCase()}</span>
+                                            </label>
+                                        ))}
+                                    </div>
+                                </div>
+
+                                {editForm.role === "EMPLOYEE" && (
+                                    <div className="space-y-4 border-t border-white/5 pt-6">
+                                        <h3 className="text-[10px] font-black uppercase tracking-widest text-scube-primary">Project Assignments</h3>
+                                        <div className="grid grid-cols-2 gap-3 max-h-40 overflow-y-auto pr-2 custom-scrollbar">
+                                            {projects.map(project => (
+                                                <label key={project.id} className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/5 cursor-pointer hover:bg-white/10 transition-colors">
+                                                    <input
+                                                        type="checkbox"
+                                                        checked={editForm.permissions.includes(project.id)}
+                                                        onChange={(e) => {
+                                                            const newPerms = e.target.checked
+                                                                ? [...editForm.permissions, project.id]
+                                                                : editForm.permissions.filter(p => p !== project.id);
+                                                            setEditForm({ ...editForm, permissions: newPerms });
+                                                        }}
+                                                        className="w-4 h-4 rounded border-white/10 bg-white/5 text-scube-primary focus:ring-scube-primary"
+                                                    />
+                                                    <span className="text-[10px] font-bold uppercase tracking-wider truncate">{project.name}</span>
+                                                </label>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+
                                 <div className="pt-4">
                                     <button
                                         type="submit"
                                         disabled={saving}
-                                        className="w-full btn-primary h-14 font-black uppercase tracking-widest text-sm shadow-xl shadow-scube-primary/20 flex items-center justify-center gap-3"
+                                        className="w-full btn-primary h-14 font-black uppercase tracking-widest text-sm flex items-center justify-center gap-3"
                                     >
                                         {saving ? (
                                             <Loader2 className="animate-spin mx-auto" size={24} />

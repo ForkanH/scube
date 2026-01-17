@@ -146,25 +146,25 @@ export default function SettingsPage() {
     return (
         <div className="space-y-6">
             {/* Header */}
-            <div>
-                <h1 className="text-3xl font-bold text-foreground flex items-center gap-3 font-display">
-                    <div className="p-2 bg-scube-primary/10 rounded-xl">
-                        <SettingsIcon className="text-scube-primary" />
+            <div className="flex flex-col gap-1">
+                <h1 className="text-2xl md:text-3xl font-bold text-foreground flex items-center gap-3 font-display">
+                    <div className="p-2 md:p-2.5 bg-scube-primary/10 rounded-xl">
+                        <SettingsIcon className="text-scube-primary" size={20} />
                     </div>
                     Settings
                 </h1>
-                <p className="text-muted-foreground font-medium mt-1">
+                <p className="text-xs md:text-muted-foreground font-medium mt-1">
                     Manage your account and system preferences
                 </p>
             </div>
 
             {/* Tabs */}
-            <div className="flex gap-1 border-b border-border mb-8">
+            <div className="flex gap-1 border-b border-border mb-6 md:mb-8 overflow-x-auto scrollbar-hide">
                 {tabs.map((tab) => (
                     <button
                         key={tab.id}
                         onClick={() => setActiveTab(tab.id)}
-                        className={`flex items-center gap-2 px-6 py-4 border-b-2 transition-all duration-300 font-bold font-display ${activeTab === tab.id
+                        className={`flex items-center gap-2 px-4 md:px-6 py-3 md:py-4 border-b-2 transition-all duration-300 font-bold font-display whitespace-nowrap ${activeTab === tab.id
                             ? "border-scube-primary text-scube-primary"
                             : "border-transparent text-muted-foreground hover:text-foreground hover:bg-slate-50 dark:hover:bg-white/5"
                             }`}
@@ -182,12 +182,12 @@ export default function SettingsPage() {
                     animate={{ opacity: 1, y: 0 }}
                     className="card max-w-2xl shadow-xl"
                 >
-                    <div className="mb-8 p-6 bg-scube-primary/5 rounded-xl border border-scube-primary/10">
-                        <h2 className="text-xl font-bold text-foreground flex items-center gap-3 font-display">
-                            <User className="text-scube-primary" size={24} />
+                    <div className="mb-6 md:mb-8 p-5 md:p-6 bg-scube-primary/5 rounded-xl border border-scube-primary/10">
+                        <h2 className="text-lg md:text-xl font-bold text-foreground flex items-center gap-3 font-display">
+                            <User className="text-scube-primary" size={20} />
                             Profile Information
                         </h2>
-                        <p className="text-muted-foreground text-sm font-medium mt-1">Update your account details and contact info</p>
+                        <p className="text-xs md:text-muted-foreground md:text-sm font-medium mt-1">Update your account details and contact info</p>
                     </div>
 
                     <form onSubmit={handleProfileUpdate} className="space-y-6">
@@ -231,10 +231,10 @@ export default function SettingsPage() {
                             <button
                                 type="submit"
                                 disabled={saving}
-                                className="btn-primary h-12 px-8 flex items-center justify-center gap-2 font-black shadow-lg shadow-scube-primary/20"
+                                className="btn-primary h-12 px-6 md:px-8 flex items-center justify-center gap-2 font-black w-full md:w-auto text-[11px] md:text-sm"
                             >
                                 {saving ? <Loader2 className="animate-spin" size={20} /> : <Save size={20} />}
-                                Update Profile Account
+                                Update Account details
                             </button>
                         </div>
                     </form>
@@ -248,12 +248,12 @@ export default function SettingsPage() {
                     animate={{ opacity: 1, y: 0 }}
                     className="card max-w-2xl shadow-xl"
                 >
-                    <div className="mb-8 p-6 bg-scube-primary/5 rounded-xl border border-scube-primary/10">
-                        <h2 className="text-xl font-bold text-foreground flex items-center gap-3 font-display">
-                            <Lock className="text-scube-primary" size={24} />
+                    <div className="mb-6 md:mb-8 p-5 md:p-6 bg-scube-primary/5 rounded-xl border border-scube-primary/10">
+                        <h2 className="text-lg md:text-xl font-bold text-foreground flex items-center gap-3 font-display">
+                            <Lock className="text-scube-primary" size={20} />
                             Security Settings
                         </h2>
-                        <p className="text-muted-foreground text-sm font-medium mt-1">Manage your password and authentication</p>
+                        <p className="text-xs md:text-muted-foreground md:text-sm font-medium mt-1">Manage your password and authentication</p>
                     </div>
 
                     <form onSubmit={handlePasswordChange} className="space-y-6">
@@ -329,10 +329,10 @@ export default function SettingsPage() {
                             <button
                                 type="submit"
                                 disabled={saving}
-                                className="btn-primary h-12 px-8 flex items-center justify-center gap-2 font-black shadow-lg shadow-scube-primary/20"
+                                className="btn-primary h-12 px-6 md:px-8 flex items-center justify-center gap-2 font-black shadow-lg shadow-scube-primary/20 w-full md:w-auto text-[11px] md:text-sm"
                             >
                                 {saving ? <Loader2 className="animate-spin" size={20} /> : <Shield size={20} />}
-                                Update System Password
+                                Update Security credentials
                             </button>
                         </div>
                     </form>

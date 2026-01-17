@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { ArrowLeft, Save, Loader2, FileText, ClipboardList } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import CustomSelect from "@/components/CustomSelect";
+import CustomDatePicker from "@/components/CustomDatePicker";
 
 interface Project {
     id: string;
@@ -115,16 +117,12 @@ export default function NewRequisitionPage() {
                 <form onSubmit={handleSubmit} className="space-y-8">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         {/* Date */}
-                        <div className="space-y-2">
-                            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest ml-1">Submission Date</label>
-                            <input
-                                type="date"
-                                value={formData.date}
-                                onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-                                className="input-field h-14"
-                                required
-                            />
-                        </div>
+                        <CustomDatePicker
+                            label="Application Date"
+                            value={formData.date}
+                            onChange={(val) => setFormData({ ...formData, date: val })}
+                            required
+                        />
 
                         {/* Amount */}
                         <div className="space-y-2">
@@ -144,40 +142,22 @@ export default function NewRequisitionPage() {
                         </div>
 
                         {/* Project */}
-                        <div className="space-y-2">
-                            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest ml-1">S CUBE Project</label>
-                            <select
-                                value={formData.projectId}
-                                onChange={(e) => setFormData({ ...formData, projectId: e.target.value })}
-                                className="input-field h-14 appearance-none bg-transparent"
-                                required
-                            >
-                                <option value="">Select Project</option>
-                                {projects.map((p) => (
-                                    <option key={p.id} value={p.id}>
-                                        {p.name}
-                                    </option>
-                                ))}
-                            </select>
-                        </div>
+                        <CustomSelect
+                            label="S CUBE Project"
+                            options={projects.map(p => ({ id: p.id, name: p.name }))}
+                            value={formData.projectId}
+                            onChange={(val: string) => setFormData({ ...formData, projectId: val })}
+                            placeholder="Select Project"
+                        />
 
                         {/* Category */}
-                        <div className="space-y-2">
-                            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest ml-1">Expense Category</label>
-                            <select
-                                value={formData.categoryId}
-                                onChange={(e) => setFormData({ ...formData, categoryId: e.target.value })}
-                                className="input-field h-14 appearance-none bg-transparent"
-                                required
-                            >
-                                <option value="">Select Category</option>
-                                {categories.map((c) => (
-                                    <option key={c.id} value={c.id}>
-                                        {c.categoryName} - {c.subCategoryName}
-                                    </option>
-                                ))}
-                            </select>
-                        </div>
+                        <CustomSelect
+                            label="Expense Category"
+                            options={categories.map(c => ({ id: c.id, name: `${c.categoryName} - ${c.subCategoryName}` }))}
+                            value={formData.categoryId}
+                            onChange={(val: string) => setFormData({ ...formData, categoryId: val })}
+                            placeholder="Select Category"
+                        />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -195,21 +175,13 @@ export default function NewRequisitionPage() {
                         </div>
 
                         {/* Bank */}
-                        <div className="space-y-2">
-                            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest ml-1">Source Account (Optional)</label>
-                            <select
-                                value={formData.bankId}
-                                onChange={(e) => setFormData({ ...formData, bankId: e.target.value })}
-                                className="input-field h-14 appearance-none bg-transparent"
-                            >
-                                <option value="">Select Bank Account</option>
-                                {banks.map((b) => (
-                                    <option key={b.id} value={b.id}>
-                                        {b.accountName} ({b.bankName})
-                                    </option>
-                                ))}
-                            </select>
-                        </div>
+                        <CustomSelect
+                            label="Source Account (Optional)"
+                            options={banks.map(b => ({ id: b.id, name: `${b.accountName} (${b.bankName})` }))}
+                            value={formData.bankId}
+                            onChange={(val: string) => setFormData({ ...formData, bankId: val })}
+                            placeholder="Select Bank Account"
+                        />
                     </div>
 
                     {/* Description */}
@@ -229,7 +201,7 @@ export default function NewRequisitionPage() {
                         <button
                             type="submit"
                             disabled={isLoading}
-                            className="w-full btn-primary flex items-center justify-center gap-3 py-4 font-black shadow-xl shadow-scube-primary/20 uppercase tracking-[0.2em] transform active:scale-[0.98] transition-all disabled:opacity-50"
+                            className="w-full btn-primary flex items-center justify-center gap-3 py-4 font-black uppercase tracking-[0.2em] transform active:scale-[0.98] transition-all disabled:opacity-50"
                         >
                             {isLoading ? (
                                 <Loader2 className="animate-spin" size={24} />

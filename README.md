@@ -1,4 +1,4 @@
-# SCube ERP
+# S CUBE Insiders
 
 A premium ERP system for construction management built with Next.js 14.
 
@@ -84,4 +84,4 @@ scube-erp/
 
 ---
 
-Built with ❤️ for SCube Development
+Built with ❤️ for S CUBE Insiders

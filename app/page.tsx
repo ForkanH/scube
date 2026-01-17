@@ -9,23 +9,23 @@ import ThemeToggle from "@/components/ThemeToggle";
 
 export default function Home() {
     return (
-        <main className="min-h-screen flex flex-col bg-background text-foreground transition-colors duration-300">
+        <main className="min-h-screen flex flex-col bg-background text-foreground transition-colors duration-500 font-sans">
             {/* Header */}
-            <header className="fixed top-0 left-0 right-0 z-50 bg-white/70 dark:bg-black/70 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
-                <div className="container mx-auto px-6 py-4 flex items-center justify-between">
-                    <div className="flex items-center gap-3">
+            <header className="fixed top-0 left-0 right-0 z-50 bg-background/60 backdrop-blur-xl border-b border-border">
+                <div className="container mx-auto px-8 py-5 flex items-center justify-between">
+                    <div className="flex items-center gap-4">
                         <Image
                             src="/Logo/Scube icon.png"
-                            alt="SCube Logo"
-                            width={40}
-                            height={40}
-                            className="rounded-lg shadow-md"
+                            alt="S CUBE Insiders Logo"
+                            width={36}
+                            height={36}
+                            className="relative z-10"
                         />
-                        <span className="text-xl font-black tracking-tight text-foreground">SCUBE <span className="text-scube-primary">ERP</span></span>
+                        <span className="text-2xl font-display font-black tracking-brand text-foreground">S CUBE <span className="text-scube-primary">Insiders</span></span>
                     </div>
-                    <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-6">
                         <ThemeToggle />
-                        <Link href="/login" className="btn-primary">
+                        <Link href="/login" className="btn-primary h-12 px-8 text-sm uppercase tracking-widest font-black">
                             Login
                         </Link>
                     </div>
@@ -33,63 +33,61 @@ export default function Home() {
             </header>
 
             {/* Hero Section */}
-            <section className="flex-1 flex items-center justify-center pt-32 pb-16 px-6 relative overflow-hidden">
-                <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-scube-primary/10 rounded-full blur-[120px] dark:opacity-10" />
-                <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-scube-primary/10 rounded-full blur-[120px] dark:opacity-10" />
+            <section className="flex-1 flex items-center justify-center pt-48 pb-24 px-8 relative overflow-hidden">
+                <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] bg-scube-primary/5 rounded-full blur-[150px] dark:opacity-20" />
+                <div className="absolute bottom-[-20%] right-[-10%] w-[60%] h-[60%] bg-scube-primary/5 rounded-full blur-[150px] dark:opacity-20" />
 
-                <div className="container mx-auto max-w-6xl relative z-10">
-                    <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="container mx-auto max-w-7xl relative z-10">
+                    <div className="grid lg:grid-cols-2 gap-24 items-center">
                         {/* Left Content */}
                         <motion.div
-                            initial={{ opacity: 0, x: -50 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ duration: 0.8, ease: "easeOut" }}
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
                         >
-                            <h1 className="text-5xl lg:text-7xl font-black leading-[1.1] mb-8 tracking-tight text-foreground font-display">
+                            <h1 className="text-6xl lg:text-8xl font-display font-black leading-[0.9] mb-10 tracking-brand text-foreground">
                                 Construction
                                 <br />
                                 <span className="scube-text-gradient">
-                                    Management
+                                    Simplified<span className="text-foreground">.</span>
                                 </span>
-                                <br />
-                                Simplified
                             </h1>
-                            <p className="text-muted-foreground text-xl mb-10 max-w-lg font-medium leading-relaxed italic border-l-4 border-scube-primary/30 pl-6">
+                            <p className="text-muted-foreground text-lg mb-12 max-w-lg font-medium leading-relaxed">
                                 Streamline your requisitions, revenue tracking, and project analytics
-                                with SCube ERP – engineered for next-level construction excellence.
+                                with a high-performance ERP engineered for construction excellence.
                             </p>
-                            <div className="flex gap-4">
-                                <Link href="/login" className="btn-primary h-14 px-8 flex items-center gap-2 text-lg font-black shadow-xl shadow-scube-primary/20">
-                                    Get Started <ChevronRight size={20} />
+                            <div className="flex flex-wrap gap-5">
+                                <Link href="/login" className="btn-primary h-16 px-10 flex items-center gap-3 text-sm font-black uppercase tracking-[0.2em] group">
+                                    Get Started <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
-                                <Link href="#features" className="btn-outline h-14 px-8 flex items-center bg-background/50 backdrop-blur-sm text-lg font-bold border-border hover:border-scube-primary/50 transition-all">
-                                    Learn More
+                                <Link href="#features" className="btn-outline h-16 px-10 flex items-center bg-secondary/50 backdrop-blur-sm text-sm font-black uppercase tracking-widest border-border hover:border-scube-primary/30 transition-all">
+                                    Explore Platform
                                 </Link>
                             </div>
                         </motion.div>
 
                         {/* Right Content - Feature Cards */}
                         <motion.div
-                            initial={{ opacity: 0, scale: 0.9 }}
+                            initial={{ opacity: 0, scale: 0.95 }}
                             animate={{ opacity: 1, scale: 1 }}
-                            transition={{ duration: 0.8, delay: 0.2 }}
+                            transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                             className="grid grid-cols-2 gap-6"
                         >
                             {[
-                                { icon: Building2, title: "Projects", desc: "Multi-project tracking" },
-                                { icon: Users, title: "User Roles", desc: "Role-based security" },
-                                { icon: FileText, title: "Vouchers", desc: "Automated documents" },
-                                { icon: BarChart3, title: "Analytics", desc: "Visual data insights" },
+                                { icon: Building2, title: "Projects", desc: "Multi-project tracking", bg: "bg-scube-primary/5", color: "text-scube-primary" },
+                                { icon: Users, title: "User Roles", desc: "Role-based security", bg: "bg-blue-500/5", color: "text-blue-500" },
+                                { icon: FileText, title: "Vouchers", desc: "Automated documents", bg: "bg-emerald-500/5", color: "text-emerald-500" },
+                                { icon: BarChart3, title: "Analytics", desc: "Visual data insights", bg: "bg-purple-500/5", color: "text-purple-500" },
                             ].map((feature, idx) => (
                                 <motion.div
                                     key={idx}
-                                    whileHover={{ scale: 1.05, y: -5 }}
-                                    className="card bg-card backdrop-blur-md border-border group cursor-default shadow-xl hover:border-scube-primary/30 transition-all"
+                                    whileHover={{ y: -8 }}
+                                    className="card-minimal group cursor-default border border-transparent hover:border-border dark:hover:border-white/5 transition-all duration-500"
                                 >
-                                    <div className={`w-14 h-14 rounded-2xl bg-scube-primary/10 flex items-center justify-center mb-6 transition-transform group-hover:scale-110`}>
-                                        <feature.icon className="text-scube-primary" size={32} />
+                                    <div className={`w-16 h-16 rounded-[1.5rem] ${feature.bg} ${feature.color} flex items-center justify-center mb-8 transition-all group-hover:scale-110 duration-500`}>
+                                        <feature.icon size={28} />
                                     </div>
-                                    <h3 className="text-xl font-bold text-foreground mb-2 font-display">{feature.title}</h3>
+                                    <h3 className="text-xl font-display font-black text-foreground mb-3 tracking-tightest">{feature.title}</h3>
                                     <p className="text-muted-foreground text-sm font-medium leading-relaxed">{feature.desc}</p>
                                 </motion.div>
                             ))}
@@ -99,18 +97,18 @@ export default function Home() {
             </section>
 
             {/* Footer */}
-            <footer className="border-t border-border py-10 bg-slate-50 dark:bg-black/20">
-                <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
-                    <div className="flex items-center gap-2 grayscale group hover:grayscale-0 transition-all">
-                        <Image src="/Logo/Scube icon.png" alt="SCube" width={24} height={24} />
-                        <span className="font-bold text-foreground">SCUBE <span className="text-scube-primary">ERP</span></span>
+            <footer className="border-t border-border py-12">
+                <div className="container mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div className="flex items-center gap-3 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                        <Image src="/Logo/Scube icon.png" alt="S CUBE Insiders" width={24} height={24} />
+                        <span className="font-display font-black text-lg tracking-tightest text-foreground">S CUBE <span className="text-scube-primary">Insiders</span></span>
                     </div>
-                    <p className="text-muted-foreground text-sm font-medium">
-                        &copy; {new Date().getFullYear()} SCube Development. Built with excellence.
+                    <p className="text-muted-foreground text-xs font-bold uppercase tracking-[0.2em]">
+                        &copy; {new Date().getFullYear()} S CUBE Insiders.
                     </p>
-                    <div className="flex gap-6">
-                        <a href="#" className="text-muted-foreground hover:text-scube-primary text-sm font-medium transition-colors">Privacy</a>
-                        <a href="#" className="text-muted-foreground hover:text-scube-primary text-sm font-medium transition-colors">Terms</a>
+                    <div className="flex gap-8">
+                        <a href="#" className="text-muted-foreground hover:text-scube-primary text-[10px] font-black uppercase tracking-widest transition-colors">Privacy</a>
+                        <a href="#" className="text-muted-foreground hover:text-scube-primary text-[10px] font-black uppercase tracking-widest transition-colors">Terms</a>
                     </div>
                 </div>
             </footer>

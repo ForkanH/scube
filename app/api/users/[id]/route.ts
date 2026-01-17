@@ -17,7 +17,7 @@ export async function PUT(
 
         const userId = params.id;
         const body = await request.json();
-        const { name, email, role, password } = body;
+        const { name, email, role, password, permissions, servicePermissions } = body;
 
         // Check if user exists
         const user = await prisma.user.findUnique({
@@ -35,13 +35,21 @@ export async function PUT(
             role,
         };
 
+        if (permissions !== undefined) {
+            updateData.permissions = permissions ? JSON.stringify(permissions) : null;
+        }
+
+        if (servicePermissions !== undefined) {
+            updateData.servicePermissions = servicePermissions ? JSON.stringify(servicePermissions) : null;
+        }
+
         // If password is provided, hash it
         if (password && password.trim() !== "") {
             updateData.password = await bcrypt.hash(password, 10);
         }
 
         // Update user
-        const updatedUser = await prisma.user.update({
+        const updatedUser = await (prisma.user as any).update({
             where: { id: userId },
             data: updateData,
             select: {
@@ -49,6 +57,8 @@ export async function PUT(
                 name: true,
                 email: true,
                 role: true,
+                permissions: true,
+                servicePermissions: true,
                 createdAt: true,
             },
         });

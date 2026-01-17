@@ -15,9 +15,12 @@ import {
     Tag,
     User,
     TrendingUp,
-    Download
+    Download,
+    Pencil,
+    Trash2
 } from "lucide-react";
 import DownloadPDFButton from "@/components/DownloadPDFButton";
+import DeleteTransactionButton from "@/components/DeleteTransactionButton";
 
 export default async function RevenuePage() {
     const session = await getSession();
@@ -29,14 +32,23 @@ export default async function RevenuePage() {
         amount: number;
         status: string;
         moneyReceiptNo: string | null;
+        receiptUrl: string | null;
         project: { name: string } | null;
         category: { subCategoryName: string } | null;
         party: { name: string } | null;
     }> = [];
 
     try {
+        const isEmployee = session?.role === "EMPLOYEE";
+        const assignedProjects = session?.permissions || [];
+
+        const where: any = { type: "CREDIT" };
+        if (isEmployee) {
+            where.projectId = { in: assignedProjects };
+        }
+
         transactions = await prisma.transaction.findMany({
-            where: { type: "CREDIT" },
+            where,
             include: {
                 project: true,
                 category: true,
@@ -80,12 +92,12 @@ export default async function RevenuePage() {
             {/* Header section */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="flex items-center gap-4">
-                    <div className="p-3 bg-scube-primary/10 rounded-2xl">
-                        <Receipt className="text-scube-primary" size={32} />
+                    <div className="p-2.5 md:p-3 bg-scube-primary/10 rounded-xl md:2xl">
+                        <Receipt className="text-scube-primary" size={24} />
                     </div>
                     <div>
-                        <h1 className="text-3xl font-bold text-foreground font-display">Revenue Ledger</h1>
-                        <p className="text-muted-foreground font-medium mt-1">Track income, client installments and project milestones</p>
+                        <h1 className="text-2xl md:text-3xl font-bold text-foreground font-display">Revenue Ledger</h1>
+                        <p className="text-xs md:text-muted-foreground font-medium mt-1">Track income and project milestones</p>
                     </div>
                 </div>
 
@@ -100,8 +112,8 @@ export default async function RevenuePage() {
             </div>
 
             {/* Quick Stats */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="bg-card/50 backdrop-blur-xl border border-white/5 p-4 rounded-2xl flex items-center gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div className="bg-card/50 backdrop-blur-xl border border-white/5 p-4 rounded-xl md:2xl flex items-center gap-4">
                     <div className="h-10 w-10 rounded-full bg-scube-primary/10 flex items-center justify-center text-scube-primary">
                         <TrendingUp size={20} />
                     </div>
@@ -110,7 +122,7 @@ export default async function RevenuePage() {
                         <p className="text-xl font-bold text-foreground">{formatCurrency(totalRevenue)}</p>
                     </div>
                 </div>
-                <div className="bg-card/50 backdrop-blur-xl border border-white/5 p-4 rounded-2xl flex items-center gap-4">
+                <div className="bg-card/50 backdrop-blur-xl border border-white/5 p-4 rounded-xl md:2xl flex items-center gap-4">
                     <div className="h-10 w-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500">
                         <Clock size={20} />
                     </div>
@@ -121,12 +133,12 @@ export default async function RevenuePage() {
                         </p>
                     </div>
                 </div>
-                <div className="relative flex-1 group">
+                <div className="relative group sm:col-span-2 lg:col-span-1">
                     <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground group-focus-within:text-scube-primary transition-colors" size={18} />
                     <input
                         type="text"
                         placeholder="Search deposits..."
-                        className="w-full h-full bg-card/50 backdrop-blur-xl border border-white/5 pl-12 pr-4 rounded-2xl focus:ring-1 focus:ring-scube-primary outline-none transition-all text-sm font-medium"
+                        className="w-full h-12 md:h-full bg-card/50 backdrop-blur-xl border border-white/5 pl-12 pr-4 rounded-xl md:2xl focus:ring-1 focus:ring-scube-primary outline-none transition-all text-sm font-medium"
                     />
                 </div>
             </div>
@@ -149,6 +161,7 @@ export default async function RevenuePage() {
                                 <th className="px-6 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest text-right">Amount</th>
                                 <th className="px-6 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest text-center">Status</th>
                                 <th className="px-6 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest text-center">Receipt</th>
+                                <th className="px-6 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest text-right">Actions</th>
                             </tr>
                         </thead>
                         <tbody className="divide-y divide-white/5">
@@ -202,11 +215,31 @@ export default async function RevenuePage() {
                                             </div>
                                         </td>
                                         <td className="px-6 py-5">
-                                            <div className="flex justify-center">
-                                                {tx.status === "APPROVED" ? (
+                                            <div className="flex justify-center gap-2">
+                                                {tx.status === "APPROVED" && (
                                                     <DownloadPDFButton transactionId={tx.id} type="receipt" />
-                                                ) : (
+                                                )}
+                                                {tx.receiptUrl && (
+                                                    <DownloadPDFButton type="bank_receipt" url={tx.receiptUrl} />
+                                                )}
+                                                {!tx.receiptUrl && tx.status !== "APPROVED" && (
                                                     <div className="h-2 w-2 rounded-full bg-white/10" />
+                                                )}
+                                            </div>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                            <div className="flex justify-end gap-2">
+                                                {(session?.role !== "EMPLOYEE" || tx.status === "PENDING") && (
+                                                    <Link
+                                                        href={`/dashboard/revenue/edit/${tx.id}`}
+                                                        className="p-2 hover:bg-white/10 rounded-lg text-muted-foreground hover:text-scube-primary transition-colors"
+                                                        title="Edit"
+                                                    >
+                                                        <Pencil size={14} />
+                                                    </Link>
+                                                )}
+                                                {session?.role !== "EMPLOYEE" && (
+                                                    <DeleteTransactionButton id={tx.id} />
                                                 )}
                                             </div>
                                         </td>

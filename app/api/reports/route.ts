@@ -13,9 +13,39 @@ export async function GET(request: Request) {
         const startDate = searchParams.get("startDate");
         const endDate = searchParams.get("endDate");
         const projectId = searchParams.get("projectId");
+        const bankId = searchParams.get("bankId");
+        const partyId = searchParams.get("partyId");
 
         // Build where clause
         const where: any = {};
+
+        // Role-based scoping for EMPLOYEE
+        if (session.role === "EMPLOYEE") {
+            const assignedProjects = session.permissions || [];
+
+            if (projectId && projectId !== "ALL") {
+                if (!assignedProjects.includes(projectId)) {
+                    // Access denied to specific project
+                    return NextResponse.json({
+                        success: true,
+                        data: {
+                            summary: { totalRevenue: 0, totalExpense: 0, netProfit: 0, approvedRevenue: 0, paidExpense: 0, pendingCount: 0, transactionCount: 0 },
+                            monthly: [], categoryBreakdown: [], projectBreakdown: [], bankBreakdown: [], statusSummary: [],
+                            transactions: [], projects: [], banks: [], parties: []
+                        }
+                    });
+                }
+                where.projectId = projectId;
+            } else {
+                // Return data for all assigned projects
+                where.projectId = { in: assignedProjects };
+            }
+        } else {
+            // Admin/Super Admin/Director logic
+            if (projectId && projectId !== "ALL") {
+                where.projectId = projectId;
+            }
+        }
 
         if (startDate && endDate) {
             where.date = {
@@ -24,17 +54,24 @@ export async function GET(request: Request) {
             };
         }
 
-        if (projectId && projectId !== "ALL") {
-            where.projectId = projectId;
+        if (bankId && bankId !== "ALL") {
+            where.bankId = bankId;
+        }
+
+        if (partyId && partyId !== "ALL") {
+            where.partyId = partyId;
         }
 
         // Fetch all required data in parallel
         const [
             transactions,
             projects,
+            banks,
+            parties,
             monthlyData,
             categoryBreakdown,
             projectBreakdown,
+            bankBreakdown,
             statusSummary
         ] = await Promise.all([
             // All transactions for the period
@@ -44,16 +81,30 @@ export async function GET(request: Request) {
                     project: true,
                     category: true,
                     party: true,
+                    bank: true,
                 },
                 orderBy: { date: "desc" },
             }),
 
             // All projects
             prisma.project.findMany({
+                where: session.role === "EMPLOYEE"
+                    ? { id: { in: session.permissions || [] } }
+                    : {},
                 select: { id: true, name: true },
             }),
 
-            // Monthly aggregation - use aggregated transaction data instead of raw SQL
+            // All banks
+            prisma.bank.findMany({
+                select: { id: true, bankName: true, accountNumber: true },
+            }),
+
+            // All parties
+            prisma.party.findMany({
+                select: { id: true, name: true },
+            }),
+
+            // Monthly aggregation
             prisma.transaction.findMany({
                 where,
                 select: {
@@ -134,6 +185,36 @@ export async function GET(request: Request) {
                     .sort((a, b) => b.revenue - a.revenue);
             }),
 
+            // Bank breakdown
+            prisma.transaction.findMany({
+                where,
+                select: {
+                    type: true,
+                    amount: true,
+                    bank: {
+                        select: { bankName: true, accountNumber: true }
+                    }
+                },
+            }).then(txs => {
+                const bankMap = new Map<string, { revenue: number; expense: number }>();
+                txs.forEach(tx => {
+                    const bankKey = tx.bank ? `${tx.bank.bankName} (${tx.bank.accountNumber})` : 'Petty Cash / Other';
+                    if (!bankMap.has(bankKey)) {
+                        bankMap.set(bankKey, { revenue: 0, expense: 0 });
+                    }
+                    const data = bankMap.get(bankKey)!;
+                    if (tx.type === 'CREDIT') {
+                        data.revenue += tx.amount;
+                    } else {
+                        data.expense += tx.amount;
+                    }
+                });
+
+                return Array.from(bankMap.entries())
+                    .map(([bank, data]) => ({ bank, ...data }))
+                    .sort((a, b) => b.revenue - a.revenue);
+            }),
+
             // Status summary
             prisma.transaction.groupBy({
                 by: ['status'],
@@ -177,9 +258,12 @@ export async function GET(request: Request) {
                 monthly: monthlyData,
                 categoryBreakdown,
                 projectBreakdown,
+                bankBreakdown,
                 statusSummary,
                 transactions,
                 projects,
+                banks,
+                parties,
             },
         });
     } catch (error) {

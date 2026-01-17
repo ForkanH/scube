@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useMemo } from "react";
-import { formatCurrency, formatDate } from "@/lib/utils";
+import { formatCurrency, formatDate, cn } from "@/lib/utils";
 import {
     BarChart3,
     TrendingUp,
@@ -16,7 +16,14 @@ import {
     ChevronDown,
     Search,
     ArrowUpRight,
+    Edit3,
+    Building2,
+    Landmark,
+    Users,
+    Compass,
 } from "lucide-react";
+import CustomSelect from "@/components/CustomSelect";
+import CustomDatePicker from "@/components/CustomDatePicker";
 import {
     BarChart,
     Bar,
@@ -43,8 +50,11 @@ interface ReportData {
     monthly: any[];
     categoryBreakdown: any[];
     projectBreakdown: any[];
+    bankBreakdown: any[];
     transactions: any[];
     projects: any[];
+    banks: any[];
+    parties: any[];
 }
 
 const COLORS = ["#E69D00", "#4D4D4D", "#71717A", "#A1A1AA", "#D4D4D8", "#E4E4E7"];
@@ -53,14 +63,18 @@ export default function ReportsPage() {
     const [data, setData] = useState<ReportData | null>(null);
     const [loading, setLoading] = useState(true);
     const [projects, setProjects] = useState<any[]>([]);
+    const [isEditing, setIsEditing] = useState(false);
+    const [remarks, setRemarks] = useState<Record<string, string>>({});
 
     // Filters
     const [startDate, setStartDate] = useState("");
     const [endDate, setEndDate] = useState("");
     const [selectedProject, setSelectedProject] = useState("ALL");
+    const [selectedBank, setSelectedBank] = useState("ALL");
+    const [selectedParty, setSelectedParty] = useState("ALL");
+    const [reportType, setReportType] = useState<"DATE" | "PROJECT" | "BANK" | "CLIENT" | "CUSTOM">("DATE");
 
     useEffect(() => {
-        // Set default date range (last 6 months)
         const end = new Date();
         const start = new Date();
         start.setMonth(start.getMonth() - 6);
@@ -73,7 +87,7 @@ export default function ReportsPage() {
         if (startDate && endDate) {
             fetchReportData();
         }
-    }, [startDate, endDate, selectedProject]);
+    }, [startDate, endDate, selectedProject, selectedBank, selectedParty]);
 
     const fetchReportData = async () => {
         setLoading(true);
@@ -82,6 +96,8 @@ export default function ReportsPage() {
                 startDate,
                 endDate,
                 projectId: selectedProject,
+                bankId: selectedBank,
+                partyId: selectedParty,
             });
 
             const res = await fetch(`/api/reports?${params}`);
@@ -101,7 +117,7 @@ export default function ReportsPage() {
     const exportToCSV = () => {
         if (!data || !data.transactions) return;
 
-        const csvHeader = "Date,Type,Project,Category,Party,Description,Amount,Status\n";
+        const csvHeader = "Date,Type,Project,Category,Party,Description,Remarks,Amount,Status\n";
         const csvRows = data.transactions.map(t => {
             return [
                 formatDate(t.date),
@@ -110,6 +126,7 @@ export default function ReportsPage() {
                 t.category?.subCategoryName || "N/A",
                 t.party?.name || "N/A",
                 `"${t.description || ""}"`,
+                `"${remarks[t.id] || ""}"`,
                 t.amount,
                 t.status
             ].join(",");
@@ -161,100 +178,143 @@ export default function ReportsPage() {
             {/* Header */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="flex items-center gap-4">
-                    <div className="p-3 bg-scube-primary/10 rounded-2xl text-scube-primary">
-                        <BarChart3 size={32} />
+                    <div className="p-2.5 md:p-3 bg-scube-primary/10 rounded-xl md:2xl text-scube-primary">
+                        <BarChart3 size={24} className="md:w-8 md:h-8" />
                     </div>
                     <div>
-                        <h1 className="text-3xl font-bold text-foreground font-display">Financial Analytics</h1>
-                        <p className="text-muted-foreground font-medium mt-1">Strategic insights and fiscal performance metrics</p>
+                        <h1 className="text-2xl md:text-3xl font-bold text-foreground font-display">Financial Analytics</h1>
+                        <p className="text-xs md:text-muted-foreground font-medium mt-1">Strategic insights and performance metrics</p>
                     </div>
                 </div>
 
-                <button
-                    onClick={exportToCSV}
-                    className="btn-primary flex items-center gap-3 h-14 px-8 font-black uppercase tracking-widest text-xs"
-                >
-                    <Download size={18} />
-                    Export Ledger
-                </button>
+                <div className="flex items-center gap-3">
+                    <button
+                        onClick={() => setIsEditing(!isEditing)}
+                        className={cn(
+                            "flex items-center justify-center gap-2 h-12 md:h-14 px-6 md:px-8 font-black uppercase tracking-widest text-[10px] md:text-xs rounded-2xl border transition-all",
+                            isEditing
+                                ? "bg-scube-primary/20 border-scube-primary text-scube-primary"
+                                : "bg-white/[0.03] border-white/10 text-muted-foreground hover:bg-white/5"
+                        )}
+                    >
+                        <Edit3 size={18} />
+                        {isEditing ? "Finalize" : "Edit Mode"}
+                    </button>
+                    <button
+                        onClick={exportToCSV}
+                        className="btn-primary flex items-center justify-center gap-3 h-12 md:h-14 px-6 md:px-8 font-black uppercase tracking-widest text-[10px] md:text-xs w-full md:w-auto"
+                    >
+                        <Download size={18} />
+                        Export Ledger
+                    </button>
+                </div>
+            </div>
+
+            {/* Report Type Presets */}
+            <div className="flex flex-wrap gap-4 overflow-x-auto pb-2 custom-scrollbar">
+                {[
+                    { id: "DATE", label: "Date-wise", icon: Calendar },
+                    { id: "PROJECT", label: "Project-wise", icon: Building2 },
+                    { id: "BANK", label: "Bank-wise", icon: Landmark },
+                    { id: "CLIENT", label: "Client-wise", icon: Users },
+                    { id: "CUSTOM", label: "Custom Scope", icon: Compass },
+                ].map((tab) => (
+                    <button
+                        key={tab.id}
+                        onClick={() => {
+                            setReportType(tab.id as any);
+                            if (tab.id !== "CUSTOM") {
+                                setSelectedProject("ALL");
+                                setSelectedBank("ALL");
+                                setSelectedParty("ALL");
+                            }
+                        }}
+                        className={cn(
+                            "flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-xs uppercase tracking-widest transition-all",
+                            reportType === tab.id
+                                ? "bg-scube-primary text-white shadow-lg shadow-scube-primary/20"
+                                : "bg-white/[0.03] text-muted-foreground hover:bg-white/5"
+                        )}
+                    >
+                        <tab.icon size={14} />
+                        {tab.label}
+                    </button>
+                ))}
             </div>
 
             {/* Filters */}
-            <div className="card bg-white/[0.03] border-white/5 p-8">
-                <div className="flex items-center gap-3 mb-8">
-                    <div className="p-2 bg-scube-primary/10 rounded-lg text-scube-primary">
-                        <Filter size={18} />
-                    </div>
-                    <h2 className="text-lg font-bold font-display uppercase tracking-wider">Analysis Scope</h2>
-                </div>
+            <div className="card-minimal bg-secondary/30 dark:bg-white/[0.03] border border-border/40 dark:border-white/5 p-6 md:p-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                    <CustomDatePicker
+                        label="Commencement"
+                        value={startDate}
+                        onChange={(val: string) => setStartDate(val)}
+                        required
+                    />
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div className="space-y-3">
-                        <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest flex items-center gap-2">
-                            <Calendar size={12} className="text-scube-primary" />
-                            Commencement
-                        </label>
-                        <input
-                            type="date"
-                            value={startDate}
-                            onChange={(e) => setStartDate(e.target.value)}
-                            className="input-field w-full h-12 px-4 shadow-none appearance-none"
+                    <CustomDatePicker
+                        label="Termination"
+                        value={endDate}
+                        onChange={(val: string) => setEndDate(val)}
+                        required
+                    />
+
+                    {(reportType === "PROJECT" || reportType === "CUSTOM") && (
+                        <CustomSelect
+                            label="Project Portfolio"
+                            options={[
+                                { id: "ALL", name: "All Projects" },
+                                ...(data.projects || []).map(p => ({ id: p.id, name: p.name }))
+                            ]}
+                            value={selectedProject}
+                            onChange={(val: string) => setSelectedProject(val)}
                         />
-                    </div>
+                    )}
 
-                    <div className="space-y-3">
-                        <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest flex items-center gap-2">
-                            <Calendar size={12} className="text-scube-primary" />
-                            Termination
-                        </label>
-                        <input
-                            type="date"
-                            value={endDate}
-                            onChange={(e) => setEndDate(e.target.value)}
-                            className="input-field w-full h-12 px-4 shadow-none appearance-none"
+                    {(reportType === "BANK" || reportType === "CUSTOM") && (
+                        <CustomSelect
+                            label="Bank Repository"
+                            options={[
+                                { id: "ALL", name: "All Banks" },
+                                ...(data.banks || []).map(b => ({ id: b.id, name: `${b.bankName} (${b.accountNumber})` }))
+                            ]}
+                            value={selectedBank}
+                            onChange={(val: string) => setSelectedBank(val)}
                         />
-                    </div>
+                    )}
 
-                    <div className="space-y-3">
-                        <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest flex items-center gap-2">
-                            <Search size={12} className="text-scube-primary" />
-                            Project Portfolio
-                        </label>
-                        <div className="relative">
-                            <select
-                                value={selectedProject}
-                                onChange={(e) => setSelectedProject(e.target.value)}
-                                className="input-field w-full h-12 px-4 appearance-none cursor-pointer"
-                            >
-                                <option value="ALL">All Consolidated Projects</option>
-                                {projects.map(p => (
-                                    <option key={p.id} value={p.id}>{p.name}</option>
-                                ))}
-                            </select>
-                            <ChevronDown className="absolute right-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" size={16} />
-                        </div>
-                    </div>
+                    {(reportType === "CLIENT" || reportType === "CUSTOM") && (
+                        <CustomSelect
+                            label="Client Identification"
+                            options={[
+                                { id: "ALL", name: "All Clients" },
+                                ...(data.parties || []).map(p => ({ id: p.id, name: p.name }))
+                            ]}
+                            value={selectedParty}
+                            onChange={(val: string) => setSelectedParty(val)}
+                        />
+                    )}
                 </div>
             </div>
 
             {/* Summary Stats */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
                 {[
                     { label: "Gross Revenue", value: data.summary.totalRevenue, icon: TrendingUp, color: "text-emerald-500", bgColor: "bg-emerald-500/10" },
                     { label: "Total Outflow", value: data.summary.totalExpense, icon: TrendingDown, color: "text-rose-500", bgColor: "bg-rose-500/10" },
                     { label: "Net Performance", value: data.summary.netProfit, icon: DollarSign, color: "text-scube-primary", bgColor: "bg-scube-primary/10" },
                     { label: "Ledger Volume", value: data.summary.transactionCount, icon: FileText, color: "text-blue-500", bgColor: "bg-blue-500/10", isCount: true },
                 ].map((stat, idx) => (
-                    <div key={idx} className="card group hover:border-scube-primary/30 transition-all cursor-default">
+                    <div key={idx} className="card group hover:border-scube-primary/30 transition-all cursor-default p-5 md:p-6">
                         <div className="flex items-start justify-between">
-                            <div className="space-y-3">
-                                <p className="text-[10px] font-black text-muted-foreground uppercase tracking-widest">{stat.label}</p>
-                                <p className={`text-2xl font-black font-mono transition-colors ${stat.isCount ? "text-foreground" : (stat.value >= 0 ? stat.color : "text-rose-500")}`}>
+                            <div className="space-y-2 md:space-y-3">
+                                <p className="text-[9px] md:text-[10px] font-black text-muted-foreground uppercase tracking-widest">{stat.label}</p>
+                                <p className={`text-xl md:text-2xl font-black font-mono transition-colors ${stat.isCount ? "text-foreground" : (stat.value >= 0 ? stat.color : "text-rose-500")}`}>
                                     {stat.isCount ? stat.value : formatCurrency(stat.value)}
                                 </p>
                             </div>
-                            <div className={`p-3 rounded-xl ${stat.bgColor} ${stat.color} group-hover:scale-110 transition-transform`}>
-                                <stat.icon size={20} />
+                            <div className={`p-2.5 md:p-3 rounded-xl ${stat.bgColor} ${stat.color} group-hover:scale-110 transition-transform`}>
+                                <stat.icon size={18} className="md:w-5 md:h-5" />
                             </div>
                         </div>
                     </div>
@@ -264,9 +324,9 @@ export default function ReportsPage() {
             {/* Charts Section */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 {/* Monthly Trend */}
-                <div className="lg:col-span-2 card p-8">
+                <div className="lg:col-span-2 card bg-white dark:bg-[#0A0A0A] p-6 md:p-8">
                     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
-                        <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3">
+                        <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3 text-foreground">
                             <BarChart3 className="text-scube-primary" size={20} />
                             Fiscal Dynamics
                         </h3>
@@ -281,7 +341,7 @@ export default function ReportsPage() {
                             </div>
                         </div>
                     </div>
-                    <div className="h-[400px] w-full">
+                    <div className="h-[300px] md:h-[400px] w-full">
                         <ResponsiveContainer width="100%" height="100%">
                             <BarChart data={monthlyChartData}>
                                 <CartesianGrid strokeDasharray="3 3" stroke="#ffffff03" vertical={false} />
@@ -302,15 +362,15 @@ export default function ReportsPage() {
                                     tickFormatter={(val) => `${(val / 1000).toFixed(0)}k`}
                                 />
                                 <Tooltip
-                                    cursor={{ fill: "rgba(255,255,255,0.02)" }}
+                                    cursor={{ fill: "currentColor", opacity: 0.02 }}
                                     contentStyle={{
-                                        backgroundColor: "#121212",
-                                        border: "1px solid rgba(255,255,255,0.05)",
+                                        backgroundColor: "var(--card)",
+                                        border: "1px solid var(--border)",
                                         borderRadius: "16px",
-                                        boxShadow: "0 25px 50px -12px rgba(0,0,0,0.5)",
+                                        boxShadow: "0 25px 50px -12px rgba(0,0,0,0.1)",
                                     }}
                                     itemStyle={{ fontSize: "11px", fontWeight: "bold", textTransform: "uppercase" }}
-                                    labelStyle={{ fontWeight: "black", marginBottom: "8px", color: "#E69D00", fontSize: "12px" }}
+                                    labelStyle={{ fontWeight: "black", marginBottom: "8px", color: "var(--scube-primary)", fontSize: "12px" }}
                                 />
                                 <Bar dataKey="Revenue" fill="#E69D00" radius={[4, 4, 0, 0]} barSize={20} />
                                 <Bar dataKey="Expense" fill="#4D4D4D" radius={[4, 4, 0, 0]} barSize={20} />
@@ -320,12 +380,12 @@ export default function ReportsPage() {
                 </div>
 
                 {/* Category Allocation */}
-                <div className="card p-8">
-                    <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3 mb-10">
+                <div className="card bg-white dark:bg-[#0A0A0A] p-6 md:p-8">
+                    <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3 mb-10 text-foreground">
                         <PieChartIcon className="text-scube-primary" size={20} />
                         Allocation
                     </h3>
-                    <div className="h-[400px] w-full relative">
+                    <div className="h-[300px] md:h-[400px] w-full relative">
                         <ResponsiveContainer width="100%" height="100%">
                             <RePieChart>
                                 <Pie
@@ -348,9 +408,10 @@ export default function ReportsPage() {
                                 </Pie>
                                 <Tooltip
                                     contentStyle={{
-                                        backgroundColor: "#121212",
-                                        border: "1px solid rgba(255,255,255,0.05)",
+                                        backgroundColor: "var(--card)",
+                                        border: "1px solid var(--border)",
                                         borderRadius: "12px",
+                                        boxShadow: "0 10px 30px -10px rgba(0,0,0,0.1)",
                                     }}
                                     formatter={(value: any) => [formatCurrency(value), "Total"]}
                                 />
@@ -364,43 +425,49 @@ export default function ReportsPage() {
                 </div>
             </div>
 
-            {/* Project Performance Table */}
-            <div className="card border-none shadow-2xl overflow-hidden bg-white/[0.03] p-0">
-                <div className="p-8 border-b border-white/5 flex items-center justify-between">
-                    <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3">
+            {/* Operational Analytics Table */}
+            <div className="card border-border/40 dark:border-white/5 shadow-2xl overflow-hidden bg-white dark:bg-[#0A0A0A] p-0">
+                <div className="p-6 md:p-8 border-b border-border dark:border-white/5 flex items-center justify-between">
+                    <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3 text-foreground">
                         <ArrowUpRight className="text-scube-primary" size={20} />
-                        Portfolio Performance
+                        {reportType === "BANK" ? "Liquidity Analysis" : reportType === "CLIENT" ? "Client Ledger" : "Portfolio Performance"}
                     </h3>
                 </div>
 
                 <div className="overflow-x-auto">
                     <table className="w-full text-left">
                         <thead>
-                            <tr className="bg-white/[0.02]">
-                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">Asset Name</th>
+                            <tr className="bg-secondary/30 dark:bg-white/[0.02]">
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">
+                                    {reportType === "BANK" ? "Institution / Account" : reportType === "CLIENT" ? "Client / Party" : "Asset Identity"}
+                                </th>
                                 <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Aggregate Inflow</th>
-                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Operating Outflow</th>
-                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Net Yield</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Total Outflow</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Net Performance</th>
                             </tr>
                         </thead>
-                        <tbody className="divide-y divide-white/5">
-                            {data.projectBreakdown?.map((project: any, idx: number) => {
-                                const profit = project.revenue - project.expense;
+                        <tbody className="divide-y divide-border dark:divide-white/5">
+                            {(reportType === "BANK" ? data.bankBreakdown : data.projectBreakdown)?.map((item: any, idx: number) => {
+                                const label = reportType === "BANK" ? item.bank : item.project;
+                                const inflow = item.revenue ?? 0;
+                                const outflow = item.expense ?? 0;
+                                const profit = inflow - outflow;
+
                                 return (
-                                    <tr key={idx} className="hover:bg-white/[0.03] transition-colors group">
+                                    <tr key={idx} className="hover:bg-secondary/20 dark:hover:bg-white/[0.03] transition-colors group">
                                         <td className="px-8 py-6">
                                             <span className="text-sm font-bold text-foreground group-hover:text-scube-primary transition-colors cursor-default">
-                                                {project.project || "Unallocated Equity"}
+                                                {label || "Unallocated Entry"}
                                             </span>
                                         </td>
                                         <td className="px-8 py-6 text-right">
                                             <span className="text-sm font-black font-mono text-scube-primary tracking-tight">
-                                                {formatCurrency(project.revenue || 0)}
+                                                {formatCurrency(inflow)}
                                             </span>
                                         </td>
                                         <td className="px-8 py-6 text-right">
                                             <span className="text-sm font-black font-mono text-muted-foreground tracking-tight">
-                                                {formatCurrency(project.expense || 0)}
+                                                {formatCurrency(outflow)}
                                             </span>
                                         </td>
                                         <td className="px-8 py-6 text-right">
@@ -411,6 +478,93 @@ export default function ReportsPage() {
                                     </tr>
                                 );
                             })}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            {/* Detailed Transaction Ledger */}
+            <div className="card border-border/40 dark:border-white/5 shadow-2xl overflow-hidden bg-white dark:bg-[#0A0A0A] p-0">
+                <div className="p-6 md:p-8 border-b border-border dark:border-white/5 flex items-center justify-between">
+                    <h3 className="text-lg font-bold font-display uppercase tracking-wider flex items-center gap-3 text-foreground">
+                        <FileText className="text-scube-primary" size={20} />
+                        Detailed Fiscal Ledger
+                    </h3>
+                    <div className="text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">
+                        {data.transactions.length} Records Identified
+                    </div>
+                </div>
+
+                <div className="overflow-x-auto">
+                    <table className="w-full text-left">
+                        <thead>
+                            <tr className="bg-secondary/30 dark:bg-white/[0.02]">
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">Date</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">Identity / Entity</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">Category / Class</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic">Remarks / Notes</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-right">Magnitude</th>
+                                <th className="px-8 py-5 text-[10px] font-black text-muted-foreground uppercase tracking-widest italic text-center">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody className="divide-y divide-border dark:divide-white/5">
+                            {data.transactions.map((t: any) => (
+                                <tr key={t.id} className="hover:bg-secondary/20 dark:hover:bg-white/[0.03] transition-colors group">
+                                    <td className="px-8 py-6">
+                                        <div className="flex flex-col">
+                                            <span className="text-xs font-bold text-foreground">{formatDate(t.date)}</span>
+                                            <span className="text-[9px] font-black text-muted-foreground uppercase tracking-widest">{t.type === 'CREDIT' ? 'Inflow' : 'Outflow'}</span>
+                                        </div>
+                                    </td>
+                                    <td className="px-8 py-6">
+                                        <div className="flex flex-col">
+                                            <span className="text-sm font-bold text-foreground group-hover:text-scube-primary transition-colors cursor-default">
+                                                {t.project?.name || "Global Scope"}
+                                            </span>
+                                            <span className="text-[10px] font-medium text-muted-foreground italic">
+                                                {t.party?.name || "Unidentified Party"}
+                                            </span>
+                                        </div>
+                                    </td>
+                                    <td className="px-8 py-6">
+                                        <span className="text-xs font-bold text-foreground/80">
+                                            {t.category?.subCategoryName || "General Administrative"}
+                                        </span>
+                                    </td>
+                                    <td className="px-8 py-6 min-w-[300px]">
+                                        {isEditing ? (
+                                            <input
+                                                type="text"
+                                                value={remarks[t.id] || ""}
+                                                onChange={(e) => setRemarks({ ...remarks, [t.id]: e.target.value })}
+                                                placeholder="Enter notation..."
+                                                className="w-full bg-secondary/50 border border-border/50 rounded-lg px-4 py-2 text-xs focus:ring-1 focus:ring-scube-primary outline-none transition-all font-medium italic"
+                                            />
+                                        ) : (
+                                            <span className="text-xs text-muted-foreground/60 italic">
+                                                {remarks[t.id] || t.description || "No specific notation provided"}
+                                            </span>
+                                        )}
+                                    </td>
+                                    <td className="px-8 py-6 text-right">
+                                        <span className={`text-sm font-black font-mono tracking-tight ${t.type === 'CREDIT' ? "text-scube-primary" : "text-foreground"}`}>
+                                            {formatCurrency(t.amount)}
+                                        </span>
+                                    </td>
+                                    <td className="px-8 py-6 text-center">
+                                        <span className={cn(
+                                            "inline-flex px-2 py-1 rounded-md text-[9px] font-black uppercase tracking-widest border",
+                                            t.status === "APPROVED" || t.status === "PAID"
+                                                ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-500"
+                                                : t.status === "PENDING"
+                                                    ? "bg-amber-500/10 border-amber-500/20 text-amber-500"
+                                                    : "bg-rose-500/10 border-rose-500/20 text-rose-500"
+                                        )}>
+                                            {t.status}
+                                        </span>
+                                    </td>
+                                </tr>
+                            ))}
                         </tbody>
                     </table>
                 </div>

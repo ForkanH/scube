@@ -12,12 +12,17 @@ export async function GET() {
             return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
         }
 
-        const users = await prisma.user.findMany({
+        const users = await (prisma.user as any).findMany({
+            where: {
+                role: { not: "SUPER_ADMIN" }
+            },
             select: {
                 id: true,
                 name: true,
                 email: true,
                 role: true,
+                permissions: true,
+                servicePermissions: true,
                 createdAt: true,
             },
             orderBy: { createdAt: "desc" },
@@ -42,7 +47,7 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
         }
 
-        const { name, email, password, role } = await request.json();
+        const { name, email, password, role, permissions, servicePermissions } = await request.json();
 
         if (!name || !email || !password || !role) {
             return NextResponse.json({ error: "All fields are required" }, { status: 400 });
@@ -65,12 +70,14 @@ export async function POST(request: Request) {
         const hashedPassword = await bcrypt.hash(password, 10);
 
         // Create user
-        const user = await prisma.user.create({
+        const user = await (prisma.user as any).create({
             data: {
                 name,
                 email,
                 password: hashedPassword,
                 role,
+                permissions: permissions ? JSON.stringify(permissions) : null,
+                servicePermissions: servicePermissions ? JSON.stringify(servicePermissions) : null,
             },
         });
 
@@ -82,6 +89,8 @@ export async function POST(request: Request) {
                 name: user.name,
                 email: user.email,
                 role: user.role,
+                permissions: user.permissions,
+                servicePermissions: user.servicePermissions,
             },
         });
     } catch (error) {

@@ -19,9 +19,10 @@ model User {
   name        String
   email       String     @unique
   password    String
-  role        String     @default("EMPLOYEE")
-  permissions String?    // JSON string for specific project access
-  createdAt   DateTime   @default(now())
+  role               String     @default("EMPLOYEE")
+  permissions        String?    // JSON string for specific project access
+  servicePermissions String?    // JSON string for enabled/disabled services (e.g. Bank, Project)
+  createdAt          DateTime   @default(now())
   updatedAt   DateTime   @updatedAt
 
   // Relations

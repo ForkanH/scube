@@ -18,6 +18,8 @@ import {
     UserCircle,
     ClipboardCheck,
     X,
+    PanelLeftClose,
+    PanelLeftOpen,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import ThemeToggle from "./ThemeToggle";
@@ -27,6 +29,7 @@ interface NavItem {
     href: string;
     icon: React.ElementType;
     roles: string[];
+    section: string;
 }
 
 const navItems: NavItem[] = [
@@ -35,54 +38,70 @@ const navItems: NavItem[] = [
         href: "/dashboard",
         icon: LayoutDashboard,
         roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN", "EMPLOYEE", "CLIENT"],
+        section: "Overview",
     },
     {
         label: "Requisitions",
         href: "/dashboard/requisitions",
         icon: FileText,
         roles: ["SUPER_ADMIN", "ADMIN", "EMPLOYEE"],
+        section: "Finance Hub",
     },
     {
         label: "Revenue",
         href: "/dashboard/revenue",
         icon: Wallet,
         roles: ["SUPER_ADMIN", "ADMIN", "EMPLOYEE"],
-    },
-    {
-        label: "Pending Approvals",
-        href: "/dashboard/pending",
-        icon: ClipboardCheck,
-        roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN"],
-    },
-    {
-        label: "Projects",
-        href: "/dashboard/projects",
-        icon: Building2,
-        roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN", "EMPLOYEE", "CLIENT"],
+        section: "Finance Hub",
     },
     {
         label: "Banks",
         href: "/dashboard/banks",
         icon: Landmark,
         roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN"],
+        section: "Finance Hub",
     },
     {
-        label: "Users",
-        href: "/dashboard/users",
-        icon: Users,
+        label: "Vouchers",
+        href: "/dashboard/vouchers",
+        icon: FileText,
         roles: ["SUPER_ADMIN"],
+        section: "Finance Hub",
+    },
+    {
+        label: "Pending Approvals",
+        href: "/dashboard/pending",
+        icon: ClipboardCheck,
+        roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN"],
+        section: "Operations",
+    },
+    {
+        label: "Projects",
+        href: "/dashboard/projects",
+        icon: Building2,
+        roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN", "EMPLOYEE", "CLIENT"],
+        section: "Operations",
     },
     {
         label: "Reports",
         href: "/dashboard/reports",
         icon: BarChart3,
         roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN"],
+        section: "Operations",
+    },
+    {
+        label: "Users",
+        href: "/dashboard/users",
+        icon: Users,
+        roles: ["SUPER_ADMIN"],
+        section: "Control",
     },
     {
         label: "Settings",
         href: "/dashboard/settings",
         icon: Settings,
         roles: ["SUPER_ADMIN", "DIRECTOR", "ADMIN", "EMPLOYEE", "CLIENT"],
+        section: "Control",
     },
 ];
 
@@ -93,122 +112,252 @@ interface SidebarProps {
         role: string;
     };
     isMobile?: boolean;
+    isCollapsed?: boolean;
+    onToggleCollapse?: () => void;
     onClose?: () => void;
 }
 
-export default function Sidebar({ user, isMobile, onClose }: SidebarProps) {
+export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse, onClose }: SidebarProps) {
     const pathname = usePathname();
 
     const filteredNavItems = navItems.filter((item) =>
         item.roles.includes(user.role)
     );
 
+    // Group items by section
+    const sections = Array.from(new Set(filteredNavItems.map(item => item.section)));
+
     const handleLogout = async () => {
         await fetch("/api/auth/logout", { method: "POST" });
         window.location.href = "/login";
     };
 
-    const sidebarContent = (
-        <motion.aside
-            initial={isMobile ? { x: -300 } : { x: 0 }}
-            animate={{ x: 0 }}
-            exit={isMobile ? { x: -300 } : undefined}
-            transition={{ type: "spring", damping: 25, stiffness: 200 }}
+    return (
+        <aside
             className={cn(
-                "fixed left-0 top-0 h-full w-64 bg-[#121212] border-r border-[#333333] flex flex-col z-[60] shadow-2xl shadow-black/50",
-                !isMobile && "z-40"
+                "h-full w-full bg-white dark:bg-[#050505] border-r border-border dark:border-white/5 flex flex-col overflow-hidden transition-all duration-500 shadow-2xl dark:shadow-none",
+                isCollapsed ? "items-center" : ""
             )}
         >
-            {/* Logo */}
-            <div className="p-6 border-b border-[#333333] flex items-center justify-between">
-                <Link href="/dashboard" className="flex items-center gap-3">
-                    <Image
-                        src="/Logo/Scube icon.png"
-                        alt="SCube"
-                        width={40}
-                        height={40}
-                        className="rounded-lg shadow-lg"
-                    />
-                    <div>
-                        <h1 className="text-lg font-bold text-[#E0E0E0] font-display">SCUBE <span className="text-scube-primary uppercase">ERP</span></h1>
-                        <p className="text-[10px] text-scube-primary/60 uppercase tracking-widest font-black">Development</p>
+            {/* Minimalist Header */}
+            <div className={cn(
+                "flex items-center shrink-0 transition-all duration-500",
+                isCollapsed ? "p-4 h-24 flex-col justify-center gap-4" : "p-8 pb-6 justify-between h-24"
+            )}>
+                <Link href="/dashboard" className="flex items-center gap-4 group">
+                    <div className="relative shrink-0">
+                        <img
+                            src="/Logo/Scube icon.png"
+                            alt="S CUBE Insiders"
+                            className="h-9 w-9 relative z-10 transition-transform duration-500 group-hover:scale-110"
+                        />
+                        <div className="absolute inset-0 bg-scube-primary/20 blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
                     </div>
+                    {!isCollapsed && (
+                        <motion.div
+                            initial={{ opacity: 0, x: -10 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            exit={{ opacity: 0, x: -10 }}
+                            className="min-w-0"
+                        >
+                            <h1 className="text-xl font-display font-black tracking-brand text-foreground dark:text-white truncate leading-none">
+                                S CUBE <span className="text-scube-primary">Insiders</span>
+                            </h1>
+                            <p className="text-[7px] text-scube-primary/60 dark:text-scube-primary/40 uppercase tracking-widest-plus font-bold mt-1.5 ml-0.5">
+                                Excellence Defined
+                            </p>
+                        </motion.div>
+                    )}
                 </Link>
-                {isMobile && (
-                    <button onClick={onClose} className="p-2 hover:bg-white/5 rounded-lg text-muted-foreground lg:hidden">
-                        <X size={20} />
+
+                {/* Integration Toggle */}
+                {!isMobile && !isCollapsed && (
+                    <button
+                        onClick={onToggleCollapse}
+                        className="p-2.5 bg-secondary/30 dark:bg-white/[0.02] hover:bg-scube-primary/10 rounded-2xl text-muted-foreground/40 hover:text-scube-primary transition-all active:scale-90"
+                        aria-label="Collapse Sidebar"
+                    >
+                        <PanelLeftClose size={18} />
                     </button>
                 )}
             </div>
 
+            {/* Desktop Toggle (when collapsed) */}
+            {!isMobile && isCollapsed && (
+                <button
+                    onClick={onToggleCollapse}
+                    className="p-3 mb-6 bg-secondary/50 dark:bg-white/[0.03] hover:bg-scube-primary/20 rounded-2xl text-scube-primary transition-all active:scale-90 shadow-xl shadow-scube-primary/5"
+                    aria-label="Expand Sidebar"
+                >
+                    <PanelLeftOpen size={20} />
+                </button>
+            )}
+
             {/* Navigation */}
-            <nav className="flex-1 p-4 overflow-y-auto custom-scrollbar">
-                <ul className="space-y-1">
-                    {filteredNavItems.map((item) => {
-                        const isActive = pathname === item.href;
-                        return (
-                            <li key={item.href}>
-                                <Link
-                                    href={item.href}
-                                    onClick={isMobile ? onClose : undefined}
-                                    className={cn(
-                                        "flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 group text-sm",
-                                        isActive
-                                            ? "bg-scube-primary text-white shadow-lg shadow-scube-primary/20"
-                                            : "text-[#888888] hover:text-[#E0E0E0] hover:bg-white/5"
-                                    )}
-                                >
-                                    <item.icon size={18} />
-                                    <span className="flex-1 font-bold uppercase tracking-wider text-[11px]">{item.label}</span>
-                                    {isActive && (
-                                        <motion.div
-                                            layoutId="activeIndicator"
-                                            transition={{ type: "spring", stiffness: 300, damping: 30 }}
-                                        >
-                                            <ChevronRight size={14} />
-                                        </motion.div>
-                                    )}
-                                </Link>
-                            </li>
-                        );
-                    })}
-                </ul>
+            <nav className={cn(
+                "flex-1 overflow-y-auto scrollbar-hide w-full py-4",
+                isCollapsed ? "px-2" : "px-4"
+            )}>
+                <div className="space-y-8">
+                    {sections.map((sectionName) => (
+                        <div key={sectionName} className="space-y-2">
+                            {/* Section Header */}
+                            <AnimatePresence mode="wait">
+                                {!isCollapsed ? (
+                                    <motion.p
+                                        initial={{ opacity: 0, x: -10 }}
+                                        animate={{ opacity: 1, x: 0 }}
+                                        exit={{ opacity: 0, x: -10 }}
+                                        className="px-5 text-[9px] font-black text-scube-primary/40 uppercase tracking-[0.3em] mb-3"
+                                    >
+                                        {sectionName}
+                                    </motion.p>
+                                ) : (
+                                    <div className="h-px w-8 bg-border dark:bg-white/5 mx-auto mb-4 opacity-50" />
+                                )}
+                            </AnimatePresence>
+
+                            <ul className="space-y-1 w-full">
+                                {filteredNavItems
+                                    .filter(item => item.section === sectionName)
+                                    .map((item, idx) => {
+                                        const isActive = pathname === item.href;
+                                        return (
+                                            <li key={item.href} className="w-full relative px-1">
+                                                <Link
+                                                    href={item.href}
+                                                    className={cn(
+                                                        "flex items-center rounded-2xl transition-all duration-500 group relative overflow-hidden w-full",
+                                                        isCollapsed ? "justify-center h-12 w-12 mx-auto" : "gap-4 px-5 h-12",
+                                                        isActive
+                                                            ? "text-foreground dark:text-white"
+                                                            : "text-muted-foreground/50 dark:text-white/30 hover:text-foreground dark:hover:text-white"
+                                                    )}
+                                                    title={isCollapsed ? item.label : undefined}
+                                                >
+                                                    {/* Floating Active Indicator (Pill Style) */}
+                                                    {isActive && (
+                                                        <motion.div
+                                                            layoutId="navActive_Pill"
+                                                            className="absolute inset-0 bg-secondary dark:bg-white/[0.05] rounded-2xl border border-scube-primary/30 dark:border-scube-primary/20 -z-10 shadow-lg shadow-scube-primary/5"
+                                                            transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                                                        />
+                                                    )}
+
+                                                    <item.icon
+                                                        size={18}
+                                                        className={cn(
+                                                            "transition-all duration-500 shrink-0 z-10",
+                                                            isActive ? "text-scube-primary scale-110" : "group-hover:text-scube-primary group-hover:scale-110"
+                                                        )}
+                                                    />
+
+                                                    {!isCollapsed && (
+                                                        <motion.div
+                                                            initial={{ opacity: 0, x: -5 }}
+                                                            animate={{ opacity: 1, x: 0 }}
+                                                            transition={{ delay: idx * 0.05 }}
+                                                            className="flex-1 flex items-center justify-between min-w-0 z-10"
+                                                        >
+                                                            <span className="font-display font-black text-[11px] uppercase tracking-wider truncate">
+                                                                {item.label}
+                                                            </span>
+                                                            {isActive && (
+                                                                <motion.div
+                                                                    initial={{ scale: 0 }}
+                                                                    animate={{ scale: 1 }}
+                                                                    className="w-1.5 h-1.5 rounded-full bg-scube-primary shadow-lg shadow-scube-primary/50"
+                                                                />
+                                                            )}
+                                                        </motion.div>
+                                                    )}
+                                                </Link>
+                                            </li>
+                                        );
+                                    })}
+                            </ul>
+                        </div>
+                    ))}
+                </div>
             </nav>
 
             {/* Bottom Section */}
-            <div className="p-4 space-y-4 border-t border-[#333333]">
-                <div className="px-2">
-                    <ThemeToggle />
-                </div>
+            <div className={cn(
+                "border-t border-border dark:border-white/5 shrink-0 w-full transition-all duration-500 bg-white/50 dark:bg-[#050505]/50 backdrop-blur-md",
+                isCollapsed ? "p-2" : "p-4"
+            )}>
+                {/* Advanced User Control */}
+                <div className={cn(
+                    "rounded-[1.5rem] bg-secondary/30 dark:bg-white/[0.02] border border-border dark:border-white/5 transition-all duration-500 relative group overflow-hidden",
+                    isCollapsed ? "p-1" : "p-2"
+                )}>
+                    <div className={cn(
+                        "flex items-center transition-all duration-500",
+                        isCollapsed ? "flex-col py-1" : "gap-3"
+                    )}>
+                        {/* Status Pulse */}
+                        {!isCollapsed && (
+                            <div className="absolute top-2 right-2 w-1.5 h-1.5">
+                                <span className="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-20" />
+                                <span className="absolute inset-0 rounded-full bg-emerald-500 w-1.5 h-1.5" />
+                            </div>
+                        )}
 
-                {/* User Section */}
-                <div className="p-3 rounded-2xl bg-white/5 border border-white/5">
-                    <div className="flex items-center gap-3 mb-3">
-                        <div className="w-10 h-10 rounded-full bg-scube-primary/10 flex items-center justify-center border border-scube-primary/30">
-                            <UserCircle className="text-scube-primary" size={20} />
+                        {/* Interactive Avatar */}
+                        <div className="w-10 h-10 shrink-0 rounded-2xl bg-scube-primary/10 flex items-center justify-center border border-scube-primary/20 transition-all duration-500 group-hover:border-scube-primary/50 group-hover:rotate-6">
+                            <UserCircle className="text-scube-primary" size={22} />
                         </div>
-                        <div className="flex-1 min-w-0">
-                            <p className="text-xs font-bold text-[#E0E0E0] truncate">{user.name}</p>
-                            <p className="text-[9px] text-scube-primary/70 uppercase tracking-tighter font-black">
-                                {user.role.toLowerCase().replace("_", " ")}
-                            </p>
+
+                        {!isCollapsed && (
+                            <motion.div
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                className="flex-1 min-w-0"
+                            >
+                                <p className="text-[11px] font-black text-foreground dark:text-white truncate uppercase tracking-tight">{user.name}</p>
+                                <p className="text-[8px] text-scube-primary uppercase tracking-[0.2em] font-black leading-none mt-1 opacity-60">
+                                    {user.role.toLowerCase().replace("_", " ")}
+                                </p>
+                            </motion.div>
+                        )}
+
+                        {/* Dual Action Layer */}
+                        <div className={cn(
+                            "flex items-center transition-all duration-500",
+                            isCollapsed ? "flex-col gap-2 mt-2 w-full" : "gap-1"
+                        )}>
+                            <div className={cn(
+                                "transition-all duration-500",
+                                isCollapsed ? "scale-100" : "scale-75 origin-right"
+                            )}>
+                                <ThemeToggle />
+                            </div>
+                            <button
+                                onClick={handleLogout}
+                                className={cn(
+                                    "p-2.5 rounded-xl text-muted-foreground/30 hover:text-rose-500 hover:bg-rose-500/10 transition-all duration-500 border border-transparent active:scale-90",
+                                    isCollapsed ? "w-full flex justify-center" : ""
+                                )}
+                                title="Secure Logout"
+                            >
+                                <LogOut size={16} strokeWidth={2.5} />
+                            </button>
                         </div>
                     </div>
-                    <button
-                        onClick={handleLogout}
-                        className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl text-[10px] font-black uppercase tracking-widest text-[#888888] hover:text-red-400 hover:bg-red-400/10 transition-all duration-200 border border-transparent hover:border-red-400/20"
-                    >
-                        <LogOut size={14} />
-                        <span>Sign Out</span>
-                    </button>
                 </div>
             </div>
-        </motion.aside>
-    );
 
-    return isMobile ? (
-        <AnimatePresence>
-            {sidebarContent}
-        </AnimatePresence>
-    ) : sidebarContent;
+            {/* Mobile Sidebar Close (Visible only on mobile header toggle) */}
+            {isMobile && (
+                <div className="absolute bottom-6 right-6 lg:hidden">
+                    <button
+                        onClick={onClose}
+                        className="p-4 bg-scube-primary text-white rounded-full shadow-2xl shadow-scube-primary/40 active:scale-90 transition-transform"
+                    >
+                        <X size={24} />
+                    </button>
+                </div>
+            )}
+        </aside>
+    );
 }

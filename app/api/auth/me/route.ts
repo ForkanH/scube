@@ -16,6 +16,7 @@ export async function GET() {
                 name: session.name,
                 email: session.email,
                 role: session.role,
+                permissions: session.permissions,
             },
         });
     } catch (error) {

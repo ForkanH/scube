@@ -4,115 +4,184 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 30%; /* #4D4D4D */
+    --background: 210 20% 99%;
+    /* Premium Snow White */
+    --foreground: 220 20% 12%;
+    /* Deep Navy Charcoal */
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 30%;
+    --card-foreground: 220 20% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 30%;
+    --popover-foreground: 220 20% 12%;
 
-    /* SCube Brand Colors */
-    --scube-primary: 41 100% 45%;    /* #E69D00 */
-    --scube-secondary: 0 0% 30%;    /* #4D4D4D */
-    
+    /* SCube Brand Colors - Refined */
+    --scube-primary: 41 100% 45%;
+    /* #E69D00 */
+    --scube-secondary: 220 15% 25%;
+    /* Refined secondary for light mode */
+
     --primary: 41 100% 45%;
-    --primary-foreground: 0 0% 100%;
+    --primary-foreground: 210 20% 99%;
 
-    --secondary: 0 0% 96%;
-    --secondary-foreground: 0 0% 30%;
+    --secondary: 210 20% 96%;
+    /* Softer secondary */
+    --secondary-foreground: 220 20% 12%;
 
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
+    --muted: 210 15% 94%;
+    --muted-foreground: 220 10% 45%;
 
     --accent: 41 100% 45%;
-    --accent-foreground: 0 0% 100%;
+    --accent-foreground: 210 20% 99%;
 
     --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive-foreground: 210 20% 99%;
 
-    --border: 0 0% 90%;
-    --input: 0 0% 90%;
-    --ring: 41 100% 45%;
+    --border: 210 15% 90%;
+    /* More defined but subtle borders */
+    --input: 210 15% 90%;
+    --ring: 41 100% 48%;
 
-    --radius: 0.5rem; /* 8px */
+    --radius: 1rem;
+
+    /* Custom Shadow Variables to avoid Tailwind formatting issues in @apply */
+    --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.02);
+    --shadow-card: 0 20px 50px -12px rgba(0, 0, 0, 0.04);
+    --shadow-card-hover: 0 40px 80px -12px rgba(0, 0, 0, 0.08);
   }
 
   .dark {
-    --background: 0 0% 7%; /* #121212 */
-    --foreground: 0 0% 88%; /* #E0E0E0 */
+    --background: 240 10% 4%;
+    /* Near black with blue tint */
+    --foreground: 0 0% 95%;
 
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 88%;
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 95%;
 
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 88%;
+    --popover: 240 10% 6%;
+    --popover-foreground: 0 0% 95%;
 
     --primary: 41 100% 45%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 88%;
+    --secondary: 240 10% 10%;
+    --secondary-foreground: 0 0% 95%;
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 65%;
+    --muted: 240 10% 10%;
+    --muted-foreground: 240 5% 65%;
 
     --accent: 41 100% 45%;
-    --accent-foreground: 0 0% 88%;
+    --accent-foreground: 0 0% 95%;
 
     --destructive: 0 63% 31%;
-    --destructive-foreground: 0 0% 88%;
+    --destructive-foreground: 0 0% 95%;
 
-    --border: 0 0% 20%; /* #333333 */
-    --input: 0 0% 20%;
+    --border: 240 10% 12%;
+    /* Darker but subtle borders */
+    --input: 240 10% 12%;
     --ring: 41 100% 45%;
+
+    --shadow-glass: none;
+    --shadow-card: none;
+    --shadow-card-hover: none;
   }
 }
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-border selection:bg-primary/20;
   }
+
   body {
-    @apply bg-background text-foreground transition-colors duration-300;
+    @apply bg-background text-foreground antialiased transition-colors duration-500 font-sans font-medium text-[15px] leading-relaxed;
     font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-bold tracking-brand leading-tight;
+  }
+
+  h1 {
+    @apply text-4xl font-black;
+  }
+
+  h2 {
+    @apply text-2xl font-black;
   }
 }
 
 @layer components {
   .glass {
-    @apply bg-white/10 dark:bg-black/20 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-xl;
+    @apply bg-white/40 dark:bg-black/40 backdrop-blur-xl border border-white/20 dark:border-white/5;
+    box-shadow: var(--shadow-glass);
   }
-  
-  .glass-dark {
-    @apply bg-slate-900/80 dark:bg-slate-950/80 backdrop-blur-lg border border-white/10 shadow-2xl;
+
+  .glass-premium {
+    @apply bg-white/70 dark:bg-slate-950/60 backdrop-blur-2xl border border-white/40 dark:border-white/10 shadow-2xl;
   }
 
   .btn-primary {
-    @apply bg-primary hover:bg-primary/90 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-primary/20 active:scale-95;
+    @apply bg-primary hover:bg-primary/90 text-white font-display font-semibold py-3 px-8 rounded-2xl transition-all duration-300 active:scale-95 flex items-center justify-center gap-2 text-sm;
   }
 
   .btn-outline {
-    @apply border border-primary text-primary hover:bg-primary hover:text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 active:scale-95;
+    @apply border-2 border-primary/20 text-primary hover:bg-primary/5 font-display font-semibold py-3 px-8 rounded-2xl transition-all duration-300 active:scale-95 flex items-center justify-center gap-2 text-sm;
   }
 
   .input-field {
-    @apply w-full px-4 py-3 rounded-lg bg-white/5 dark:bg-black/20 border border-slate-200 dark:border-slate-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-200 text-foreground placeholder:text-muted-foreground;
+    @apply w-full px-5 py-4 rounded-2xl bg-secondary dark:bg-white/[0.03] border border-transparent focus:bg-background focus:border-primary/50 focus:ring-4 focus:ring-primary/10 outline-none transition-all duration-300 text-foreground placeholder:text-muted-foreground/30 font-sans font-medium text-sm;
   }
 
   .card {
-    @apply bg-white dark:bg-[#1A1A1A] border border-border dark:border-[#333333] rounded-lg p-6 shadow-sm hover:shadow-md transition-all duration-300;
+    @apply bg-white dark:bg-[#0A0A0A] border border-border/40 dark:border-white/5 rounded-[2.5rem] p-8 transition-all duration-700;
+    box-shadow: var(--shadow-card);
   }
 
-  .card-glass {
-    @apply glass rounded-lg p-6;
+  .card:hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .card-minimal {
+    @apply bg-secondary/30 dark:bg-white/[0.02] border border-transparent hover:border-border dark:hover:border-white/10 rounded-[2rem] p-6 transition-all duration-300;
   }
 }
 
-/* Scrollbar styling */
+/* Custom Utilities */
+.scube-gradient {
+  background: linear-gradient(135deg, #E69D00 0%, #FFB733 100%);
+}
+
+.scube-text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-br from-[#E69D00] via-[#FFB733] to-[#E69D00] animate-gradient;
+  background-size: 200% 200%;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 6s ease infinite;
+}
+
+/* Scrollbar refinement */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 
 ::-webkit-scrollbar-track {
@@ -120,14 +189,14 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-primary/30 rounded-full border-2 border-transparent bg-clip-padding hover:bg-primary/50 transition-colors;
+  @apply bg-muted-foreground/10 rounded-full border-4 border-transparent bg-clip-padding hover:bg-muted-foreground/20 transition-colors;
 }
 
-.scube-gradient {
-  background: linear-gradient(135deg, #E69D00 0%, #B37A00 100%);
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }
 
-.scube-text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#E69D00] to-[#B37A00] dark:from-primary dark:to-orange-200;
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
-

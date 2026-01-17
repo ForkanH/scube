@@ -193,7 +193,7 @@ export default function ProjectsPage() {
                 {isManagementAllowed && (
                     <button
                         onClick={() => handleOpenModal()}
-                        className="btn-primary h-12 px-6 flex items-center gap-2 shadow-lg shadow-scube-primary/20"
+                        className="btn-primary h-12 px-6 flex items-center gap-2"
                     >
                         <Plus size={20} />
                         Add Site Project
@@ -267,8 +267,8 @@ export default function ProjectsPage() {
                                         <div className="flex items-start justify-between mb-3">
                                             <span
                                                 className={`px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest border ${project.status === "Active"
-                                                        ? "bg-scube-primary/10 text-scube-primary border-scube-primary/20"
-                                                        : "bg-slate-500/10 text-muted-foreground border-slate-500/20"
+                                                    ? "bg-scube-primary/10 text-scube-primary border-scube-primary/20"
+                                                    : "bg-slate-500/10 text-muted-foreground border-slate-500/20"
                                                     }`}
                                             >
                                                 {project.status}
@@ -411,7 +411,7 @@ export default function ProjectsPage() {
                                     <button
                                         type="submit"
                                         disabled={saving}
-                                        className="flex-1 btn-primary h-12 flex items-center justify-center gap-2 font-black shadow-lg shadow-scube-primary/20"
+                                        className="flex-1 btn-primary h-12 flex items-center justify-center gap-2 font-black"
                                     >
                                         {saving ? <Loader2 className="animate-spin" size={20} /> : <Save size={20} />}
                                         {editingProject ? "Update Project" : "Launch Project"}
