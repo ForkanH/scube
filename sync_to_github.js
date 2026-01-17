@@ -33,14 +33,16 @@ async function pushToGithub() {
         await git.addRemote({ fs, dir, remote: 'origin', url });
 
         console.log('Pushing...');
-        // Note: For public repos, push might work if there's no auth needed or if environment has creds
-        // Usually requires auth. I'll attempt a push.
+        // We need to ensure the branch exists locally before pushing
+        // By default, isomorphic-git might not have 'main' yet.
+
         await git.push({
             fs,
             http,
             dir,
             remote: 'origin',
-            ref: 'main'
+            ref: 'main',
+            force: true // Useful for initial sync
         });
 
         console.log('Successfully pushed to GitHub!');
