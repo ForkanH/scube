@@ -1,0 +1,113 @@
+sub_category_id,category_id,category,sub_category,transaction_type
+SUB001,CAT001,Raw Materials,Local Sand,Expense
+SUB002,CAT001,Raw Materials,Cement,Expense
+SUB003,CAT001,Raw Materials,Bricks,Expense
+SUB004,CAT001,Raw Materials,Stone,Expense
+SUB005,CAT001,Raw Materials,Rebar,Expense
+SUB006,CAT001,Raw Materials,Brick Chips,Expense
+SUB007,CAT001,Raw Materials,Filling Sand,Expense
+SUB008,CAT001,Raw Materials,Sylhet Sand,Expense
+SUB009,CAT002,Labour Payment,Civil Contractor,Expense
+SUB010,CAT002,Labour Payment,Electric Contractor,Expense
+SUB011,CAT002,Labour Payment,Plumbing Contractor,Expense
+SUB012,CAT002,Labour Payment,Tiles Contractor,Expense
+SUB013,CAT002,Labour Payment,Mosaic Contractor,Expense
+SUB014,CAT002,Labour Payment,Paint Contractor,Expense
+SUB015,CAT002,Labour Payment,Ceramic Contractor,Expense
+SUB016,CAT002,Labour Payment,Deep Tubewel,Expense
+SUB017,CAT003,Grill Workshop,Window Grill,Expense
+SUB018,CAT003,Grill Workshop,Grill Repair,Expense
+SUB019,CAT003,Grill Workshop,Main Gate,Expense
+SUB020,CAT003,Grill Workshop,Grill Door Shutter,Expense
+SUB021,CAT003,Grill Workshop,Railing,Expense
+SUB022,CAT004,Door & Door Frame,Door Frame,Expense
+SUB023,CAT004,Door & Door Frame,Toilet & CAD Door,Expense
+SUB024,CAT005,Financial Activity,Loan Return,Expense
+SUB025,CAT005,Financial Activity,Loan Given,Expense
+SUB026,CAT005,Financial Activity,Loan Received,Expense
+SUB027,CAT005,Financial Activity,Loan Payback,Expense
+SUB028,CAT006,Profit Disbursement,Profit-Bablu,Expense
+SUB029,CAT006,Profit Disbursement,Profit-Tohfa,Expense
+SUB030,CAT006,Profit Disbursement,Profit-Rayhan,Expense
+SUB031,CAT007,Revenue Refund,Flat Revenue Refund,Expense
+SUB032,CAT008,Offic Cost,Office Rent,Expense
+SUB033,CAT008,Offic Cost,Office Misc Cost,Expense
+SUB034,CAT008,Offic Cost,Staff Salary,Expense
+SUB035,CAT008,Offic Cost,Office Interior Works,Expense
+SUB036,CAT008,Offic Cost,Previous Dues,Expense
+SUB037,CAT008,Offic Cost,Office Electric Meter,Expense
+SUB038,CAT008,Offic Cost,Office Stationary,Expense
+SUB039,CAT008,Offic Cost,Office Staff Salary,Expense
+SUB040,CAT008,Offic Cost,Office Wi-Fi,Expense
+SUB041,CAT009,Office Documentation,Trade License,Expense
+SUB042,CAT009,Office Documentation,Income Tax,Expense
+SUB043,CAT010,Legal & Documentation,Documentation,Expense
+SUB044,CAT011,Project Cost,EED PC,Expense
+SUB045,CAT011,Project Cost,Bank Guarantee,Expense
+SUB046,CAT011,Project Cost,Project Misc Cost,Expense
+SUB047,CAT011,Project Cost,Donation,Expense
+SUB048,CAT011,Project Cost,Shutter,Expense
+SUB049,CAT011,Project Cost,Tender Dropping,Expense
+SUB050,CAT011,Project Cost,Project Staff Salary,Expense
+SUB051,CAT011,Project Cost,Carrying & Unloading,Expense
+SUB052,CAT011,Project Cost,Media Payment,Expense
+SUB053,CAT011,Project Cost,Site Safety,Expense
+SUB054,CAT011,Project Cost,Daily Labour,Expense
+SUB055,CAT011,Project Cost,Electric Meter Recharge,Expense
+SUB056,CAT011,Project Cost,Site Visit,Expense
+SUB057,CAT011,Project Cost,House Keeping,Expense
+SUB058,CAT011,Project Cost,CDA Approval,Expense
+SUB059,CAT011,Project Cost,Project BG Extension,Expense
+SUB060,CAT012,Electric Materials,Electric Materials,Expense
+SUB061,CAT013,Plumbing Materials,Plumbing Materials,Expense
+SUB062,CAT014,Mosaic Materials,Mosaic Materials,Expense
+SUB063,CAT014,Mosaic Materials,Stone,Expense
+SUB064,CAT014,Mosaic Materials,White Cement,Expense
+SUB065,CAT014,Mosaic Materials,Glass,Expense
+SUB066,CAT014,Mosaic Materials,Muri Kona,Expense
+SUB067,CAT015,Tiles Materials,Tiles Materials,Expense
+SUB068,CAT016,Revenue,S CUBE Hillcrest Flat 3A,Income
+SUB069,CAT016,Revenue,S CUBE Hillcrest Flat 3B,Income
+SUB070,CAT016,Revenue,S CUBE Hillcrest Flat 5A,Income
+SUB071,CAT016,Revenue,S CUBE Hillcrest Flat 5B,Income
+SUB072,CAT016,Revenue,S CUBE Hillcrest Flat 7A,Income
+SUB073,CAT016,Revenue,S CUBE Hillcrest Flat 7B,Income
+SUB074,CAT016,Revenue,S CUBE Hillcrest Flat 8A,Income
+SUB075,CAT016,Revenue,S CUBE Hillcrest Flat 8B,Income
+SUB076,CAT016,Revenue,S CUBE Hillcrest Flat 9A,Income
+SUB077,CAT016,Revenue,S CUBE Hillcrest Flat 9B,Income
+SUB078,CAT016,Revenue,S CUBE Sophia Flat 3A,Income
+SUB079,CAT016,Revenue,S CUBE Sophia Flat 3B,Income
+SUB080,CAT016,Revenue,S CUBE Sophia Flat 3C,Income
+SUB081,CAT016,Revenue,S CUBE Sophia Flat 5A,Income
+SUB082,CAT016,Revenue,S CUBE Sophia Flat 5B,Income
+SUB083,CAT016,Revenue,S CUBE Sophia Flat 5C,Income
+SUB084,CAT016,Revenue,S CUBE Sophia Flat 7A,Income
+SUB085,CAT016,Revenue,S CUBE Sophia Flat 7B,Income
+SUB086,CAT016,Revenue,S CUBE Sophia Flat 7C,Income
+SUB087,CAT016,Revenue,S CUBE Sophia Flat 8A,Income
+SUB088,CAT016,Revenue,S CUBE Sophia Flat 8B,Income
+SUB089,CAT016,Revenue,S CUBE Sophia Flat 8C,Income
+SUB090,CAT016,Revenue,S CUBE Sophia Flat 9A,Income
+SUB091,CAT016,Revenue,S CUBE Sophia Flat 9B,Income
+SUB092,CAT016,Revenue,S CUBE Sophia Flat 9C,Income
+SUB093,CAT016,Revenue,S CUBE Islam Flat 3A,Income
+SUB094,CAT016,Revenue,S CUBE Islam Flat 3B,Income
+SUB095,CAT016,Revenue,S CUBE Islam Flat 5A,Income
+SUB096,CAT016,Revenue,S CUBE Islam Flat 5B,Income
+SUB097,CAT016,Revenue,S CUBE Islam Flat 6A,Income
+SUB098,CAT016,Revenue,S CUBE Islam Flat 7A,Income
+SUB099,CAT016,Revenue,S CUBE Islam Flat 7B,Income
+SUB100,CAT016,Revenue,S CUBE Islam Flat 8A,Income
+SUB101,CAT016,Revenue,CoxTSC PS,Income
+SUB102,CAT016,Revenue,Masumia Madrasha PS,Income
+SUB103,CAT016,Revenue,Mahmudabad PS,Income
+SUB104,CAT016,Revenue,Krishnakumari PS,Income
+SUB105,CAT016,Revenue,CoxTSC RA,Income
+SUB106,CAT016,Revenue,Masumia Madrasha RA,Income
+SUB107,CAT016,Revenue,Mahmudabad RA,Income
+SUB108,CAT016,Revenue,Krishnakumari RA,Income
+SUB109,CAT016,Revenue,CoxTSC BG,Income
+SUB110,CAT016,Revenue,Masumia Madrasha BG,Income
+SUB111,CAT016,Revenue,Mahmudabad BG,Income
+SUB112,CAT016,Revenue,Krishnakumari BG,Income

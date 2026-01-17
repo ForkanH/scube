@@ -1,0 +1,132 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// =====================
+// MODELS
+// =====================
+
+model User {
+  id          String     @id @default(cuid())
+  name        String
+  email       String     @unique
+  password    String
+  role        String     @default("EMPLOYEE")
+  permissions String?    // JSON string for specific project access
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  // Relations
+  createdTransactions  Transaction[] @relation("CreatedBy")
+  approvedTransactions Transaction[] @relation("ApprovedBy")
+  projects             UserProject[]
+}
+
+model Project {
+  id        String   @id
+  name      String
+  location  String
+  status    String   @default("Active")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  transactions Transaction[]
+  users        UserProject[]
+}
+
+model UserProject {
+  id        String   @id @default(cuid())
+  userId    String
+  projectId String
+  user      User     @relation(fields: [userId], references: [id])
+  project   Project  @relation(fields: [projectId], references: [id])
+
+  @@unique([userId, projectId])
+}
+
+model Bank {
+  id            String   @id
+  accountName   String
+  accountNumber String
+  bankName      String
+  balance       Float    @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  transactions Transaction[]
+}
+
+model Category {
+  id              String   @id
+  categoryId      String
+  categoryName    String
+  subCategoryName String
+  transactionType String // DEBIT or CREDIT
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Relations
+  transactions Transaction[]
+}
+
+model Party {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  type      String?  // Supplier, Contractor, Client
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  transactions Transaction[]
+}
+
+model Transaction {
+  id              String             @id @default(cuid())
+  rowId           String?            // Legacy ID from CSV
+  batchId         String?            // For batch processing
+  date            DateTime
+  description     String?
+  amount          Float
+  type            String             // DEBIT or CREDIT
+  status          String             @default("PENDING") // PENDING, APPROVED, PAID, REJECTED
+  transactionRef  String?            // Bank transaction ID
+  receiptUrl      String?            // Path to uploaded receipt
+  voucherNo       String?            // Generated voucher number
+  moneyReceiptNo  String?            // Generated money receipt number
+  remarks         String?
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+
+  // Foreign Keys
+  projectId    String?
+  categoryId   String?
+  bankId       String?
+  partyId      String?
+  createdById  String?
+  approvedById String?
+
+  // Relations
+  project    Project?  @relation(fields: [projectId], references: [id])
+  category   Category? @relation(fields: [categoryId], references: [id])
+  bank       Bank?     @relation(fields: [bankId], references: [id])
+  party      Party?    @relation(fields: [partyId], references: [id])
+  createdBy  User?     @relation("CreatedBy", fields: [createdById], references: [id])
+  approvedBy User?     @relation("ApprovedBy", fields: [approvedById], references: [id])
+
+  @@index([projectId])
+  @@index([categoryId])
+  @@index([bankId])
+  @@index([partyId])
+  @@index([status])
+  @@index([date])
+}

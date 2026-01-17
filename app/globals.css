@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 30%; /* #4D4D4D */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 30%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 30%;
+
+    /* SCube Brand Colors */
+    --scube-primary: 41 100% 45%;    /* #E69D00 */
+    --scube-secondary: 0 0% 30%;    /* #4D4D4D */
+    
+    --primary: 41 100% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 30%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 41 100% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 41 100% 45%;
+
+    --radius: 0.5rem; /* 8px */
+  }
+
+  .dark {
+    --background: 0 0% 7%; /* #121212 */
+    --foreground: 0 0% 88%; /* #E0E0E0 */
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 88%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 88%;
+
+    --primary: 41 100% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 88%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 41 100% 45%;
+    --accent-foreground: 0 0% 88%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 88%;
+
+    --border: 0 0% 20%; /* #333333 */
+    --input: 0 0% 20%;
+    --ring: 41 100% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/10 dark:bg-black/20 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-xl;
+  }
+  
+  .glass-dark {
+    @apply bg-slate-900/80 dark:bg-slate-950/80 backdrop-blur-lg border border-white/10 shadow-2xl;
+  }
+
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-primary/20 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border border-primary text-primary hover:bg-primary hover:text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg bg-white/5 dark:bg-black/20 border border-slate-200 dark:border-slate-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-200 text-foreground placeholder:text-muted-foreground;
+  }
+
+  .card {
+    @apply bg-white dark:bg-[#1A1A1A] border border-border dark:border-[#333333] rounded-lg p-6 shadow-sm hover:shadow-md transition-all duration-300;
+  }
+
+  .card-glass {
+    @apply glass rounded-lg p-6;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full border-2 border-transparent bg-clip-padding hover:bg-primary/50 transition-colors;
+}
+
+.scube-gradient {
+  background: linear-gradient(135deg, #E69D00 0%, #B37A00 100%);
+}
+
+.scube-text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#E69D00] to-[#B37A00] dark:from-primary dark:to-orange-200;
+}
+

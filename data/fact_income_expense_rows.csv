@@ -1,0 +1,1262 @@
+row_id,batch_id,entry_date,project,category,sub_category,party,credit_amount,debit_amount,money_receipt_no,voucher_no,transaction_id,remarks,voucher_link,type
+R_2508001,BCH2508001,01-Aug-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,4500,,V-08-25-001,IB25080114277208,Local Sand,,Debit
+R_2508002,BCH2508002,02-Aug-25,CoxTSC,Raw Materials,Cement,Faisal Alam,,12750,,V-08-25-002,IB25080236916333,Cement,,Debit
+R_2508003,BCH2508003,02-Aug-25,S CUBE Hillcrest,Raw Materials,Cement,Unknown,,7800,,V-08-25-003,IB25080263661661,Cement,,Debit
+R_2508004,BCH2508004,03-Aug-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,20000,,V-08-25-004,IB25080353745424,EED PC,,Debit
+R_2508005,BCH2508005,03-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 7B,Kazi Md Adel,1500000,,MR-08-25-01,,6906302,Hillcrest Flat 7B Total 15Lac,,Credit
+R_2508006,BCH2508006,04-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,15000,,V-08-25-005,IB25080398963348,Sophia Khoraki,,Debit
+R_2508007,BCH2508007,04-Aug-25,Mahmudabad,Project Cost,Bank Guarantee,Brothers Syndicate,,236150,,V-08-25-006,IB25080466486964,Bank Guarantee,,Debit
+R_2508008,BCH2508008,04-Aug-25,Krishna Kumari,Project Cost,Bank Guarantee,Brothers Syndicate,,246890,,V-08-25-007,IB25080451744442,Bank Guarantee,,Debit
+R_2508009,BCH2508009,04-Aug-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,90000,,V-08-25-008,IB25080413833111,Bricks,,Debit
+R_2508010,BCH2508010,04-Aug-25,Mahmudabad,Financial Activity,Loan Return,Omar Faruque Bablu,,200000,,V-08-25-009,IB25080430551751,Loan Return Bablu,,Debit
+R_2508011,BCH2508011,05-Aug-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,60000,,V-08-25-010,IB25080570568787,Shutter (Faisal),,Debit
+R_2508012,BCH2508012,06-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,16200,,V-08-25-011,IB25080640694563,Khoraki,,Debit
+R_2508013,BCH2508012,06-Aug-25,CoxTSC,Raw Materials,Cement,Faisal Alam,,12750,,V-08-25-012,IB25080640694563,Cement,,Debit
+R_2508014,BCH2508012,06-Aug-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,14500,,V-08-25-013,IB25080640694563,Civil Contractor Rubel Total 14.5K,,Debit
+R_2508015,BCH2508012,06-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Shahjahan,,50000,,V-08-25-014,IB25080640694563,Bricks,,Debit
+R_2508016,BCH2508012,06-Aug-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,25000,,V-08-25-015,IB25080640694563,Khoraki,,Debit
+R_2508017,BCH2508012,06-Aug-25,Krishna Kumari,Project Cost,Project Misc Cost,Unknown,,4000,,V-08-25-016,IB25080640694563,Water Pipe & Meter card,,Debit
+R_2508018,BCH2508013,06-Aug-25,S CUBE Sophia,Project Cost,Donation,DKKS,,15000,,V-08-25-017,IB25080675444604,Donation For Aug 2025 Total 15K,,Debit
+R_2508019,BCH2508014,07-Aug-25,S CUBE Sophia,Raw Materials,Cement,Royal Cement,,45500,,V-08-25-018,IB25080748258583,Cement,,Debit
+R_2508020,BCH2508014,07-Aug-25,Krishna Kumari,Raw Materials,Cement,Royal Cement,,22750,,V-08-25-019,IB25080748258583,Cement,,Debit
+R_2508021,BCH2508014,07-Aug-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,39000,,V-08-25-020,IB25080748258583,Khoraki,,Debit
+R_2508022,BCH2508014,07-Aug-25,Office,Office Cost,Office Rent,Tahera Begum,,33000,,V-08-25-021,IB25080748258583,Rent,,Debit
+R_2508023,BCH2508014,07-Aug-25,Office,Office Cost,Office Misc Cost,Unknown,,24500,,V-08-25-022,IB25080748258583,Limon Misc Cost,,Debit
+R_2508024,BCH2508015,07-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,44000,,V-08-25-023,IB25080799562282,Bricks (Faisal),,Debit
+R_2508025,BCH2508015,07-Aug-25,S CUBE Sophia,Project Cost,Shutter,Unknown,,28000,,V-08-25-024,IB25080799562282,Shutter,,Debit
+R_2508026,BCH2508016,08-Aug-25,Mahmudabad,Revenue,Mahmudabad PS,Shah Jabbaria,1946500,,MR-08-25-02,,Cash250801,Performance Security,,Credit
+R_2508027,BCH2508017,08-Aug-25,Mahmudabad,Project Cost,Tender Dropping,Abdullah Titu,,23250,,V-08-25-025,Cash250802,Tender Dropping,,Debit
+R_2508028,BCH2508017,08-Aug-25,Krishna Kumari,Project Cost,Tender Dropping,Abdullah Titu,,23250,,V-08-25-026,Cash250802,Tender Dropping,,Debit
+R_2508029,BCH2508018,08-Aug-25,Mahmudabad,Project Cost,EED PC,EED Ex-En Ctg,,200000,,V-08-25-027,Cash250803,CS (Rayhan),,Debit
+R_2508030,BCH2508019,11-Aug-25,S CUBE Hillcrest,Raw Materials,Bricks,Mohsin Reza,,50000,,V-08-25-028,499520153596,Bricks (Mohsin),,Debit
+R_2508031,BCH2508020,11-Aug-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,50000,,V-08-25-029,398784242305,Stone,,Debit
+R_2508032,BCH2508021,11-Aug-25,Office,Office Cost,Office Rent,Tahera Begum,,33000,,V-08-25-030,6882809,Rent,,Debit
+R_2508033,BCH2508021,11-Aug-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,40000,,V-08-25-031,6882809,Khoraki,,Debit
+R_2508034,BCH2508021,11-Aug-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,9000,,V-08-25-032,6882809,Khoraki,,Debit
+R_2508035,BCH2508021,11-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Arif,,30000,,V-08-25-033,6882809,Khoraki,,Debit
+R_2508036,BCH2508021,11-Aug-25,S CUBE Hillcrest,Raw Materials,Bricks,Unknown,,10000,,V-08-25-034,6882809,Bricks,,Debit
+R_2508037,BCH2508021,11-Aug-25,S CUBE Hillcrest,Raw Materials,Cement,Unknown,,5200,,V-08-25-035,6882809,Cement,,Debit
+R_2508038,BCH2508021,11-Aug-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,21500,,V-08-25-036,6882809,Khoraki,,Debit
+R_2508039,BCH2508021,11-Aug-25,Krishna Kumari,Raw Materials,Rebar,Unknown,,39000,,V-08-25-037,6882809,Rebar,,Debit
+R_2508040,BCH2508021,11-Aug-25,Krishna Kumari,Raw Materials,Local Sand,Unknown,,8800,,V-08-25-038,6882809,Sand (Didar),,Debit
+R_2508041,BCH2508021,11-Aug-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,12500,,V-08-25-039,6882809,Civil Contractor Rubel Total 27K,,Debit
+R_2508042,BCH2508021,11-Aug-25,S CUBE Sophia,Project Cost,Project Staff Salary,Unknown,,11000,,V-08-25-040,6882809,Sophia Gurd Salary,,Debit
+R_2508043,BCH2508021,11-Aug-25,Mahmudabad,Project Cost,EED PC,EED Ex-En Ctg,,30000,,V-08-25-041,6882809,EED PC,,Debit
+R_2508044,BCH2508022,11-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,32400,,V-08-25-042,696457584785,Khoraki,,Debit
+R_2508045,BCH2508023,12-Aug-25,S CUBE Sophia,Project Cost,Shutter,Unknown,,23000,,V-08-25-043,IB25081233517742,Shutter (Sophia),,Debit
+R_2508046,BCH2508024,12-Aug-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,50000,,V-08-25-044,906170820738,Bricks (Khokon),,Debit
+R_2508047,BCH2508025,12-Aug-25,S CUBE Hillcrest,Raw Materials,Bricks,Unknown,,40000,,V-08-25-045,IB25081278146744,Bricks (Mohsin),,Debit
+R_2508048,BCH2508026,13-Aug-25,CoxTSC,Raw Materials,Rebar,HM Steel Ltd.,,570500,,V-08-25-046,6882810,Rebar (CoxTSC),,Debit
+R_2508049,BCH2508027,13-Aug-25,Office,Office Cost,Staff Salary,Unknown,,114100,,V-08-25-047,6882811,Salary,,Debit
+R_2508050,BCH2508027,13-Aug-25,Krishna Kumari,Raw Materials,Cement,Unknown,,13000,,V-08-25-048,6882811,Cement 25 Bag,,Debit
+R_2508051,BCH2508027,13-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,12000,,V-08-25-049,6882811,Bricks Carrying,,Debit
+R_2508052,BCH2508027,13-Aug-25,Mahmudabad,Raw Materials,Cement,Unknown,,10400,,V-08-25-050,6882811,Cement 20 bag,,Debit
+R_2508053,BCH2508027,13-Aug-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,2500,,V-08-25-051,6882811,Water Pipe & Rebar Carrying,,Debit
+R_2508054,BCH2508027,13-Aug-25,Office,Office Cost,Office Misc Cost,Unknown,,3000,,V-08-25-052,6882811,Misc Office Cost,,Debit
+R_2508055,BCH2508028,14-Aug-25,Krishna Kumari,Door & Door Frame,Door Frame,Md. Hanif,,60000,,V-08-25-053,6882812,Door Frame Advance,,Debit
+R_2508056,BCH2508029,14-Aug-25,S CUBE Sophia,Project Cost,Shutter,Unknown,,42400,,V-08-25-054,6882813,Shutter Purchase,,Debit
+R_2508057,BCH2508029,14-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,15000,,V-08-25-055,6882813,Khoraki,,Debit
+R_2508058,BCH2508030,14-Aug-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,36500,,V-08-25-056,IB25081430546899,Khoraki,,Debit
+R_2508059,BCH2508030,14-Aug-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,10000,,V-08-25-057,IB25081430546899,Khoraki,,Debit
+R_2508060,BCH2508031,14-Aug-25,S CUBE Sophia,Raw Materials,Local Sand,Didar Alam,,19800,,V-08-25-058,588769117134,Sand Supply,,Debit
+R_2508061,BCH2508032,14-Aug-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,150000,,V-08-25-059,106217267358,Flat 7B Payback,,Debit
+R_2508062,BCH2508033,16-Aug-25,Krishna Kumari,Raw Materials,Brick Chips,Unknown,,22000,,V-08-25-060,IB25081622555364,bricks chips 200feet,,Debit
+R_2508063,BCH2508033,16-Aug-25,Krishna Kumari,Raw Materials,Cement,Unknown,,13000,,V-08-25-061,IB25081622555364,cement 25bag,,Debit
+R_2508064,BCH2508033,16-Aug-25,Mahmudabad,Raw Materials,Cement,Unknown,,10200,,V-08-25-062,IB25081622555364,cement 20bag,,Debit
+R_2508065,BCH2508033,16-Aug-25,S CUBE Hillcrest,Raw Materials,Cement,Unknown,,7800,,V-08-25-063,IB25081622555364,cement 15bag,,Debit
+R_2508066,BCH2508034,16-Aug-25,S CUBE Sophia,Project Cost,Carrying & Unloading,Unknown,,8000,,V-08-25-064,IB25081687833312,Bricks Carrying,,Debit
+R_2508067,BCH2508035,17-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Arif,,20000,,V-08-25-065,IB25081792318125,Khoraki,,Debit
+R_2508068,BCH2508035,17-Aug-25,Office,Office Cost,Office Interior Works,Sultan Mahmud Limon,,3000,,V-08-25-066,IB25081792318125,AC Repair,,Debit
+R_2508069,BCH2508035,17-Aug-25,Krishna Kumari,Project Cost,Project Misc Cost,Unknown,,5000,,V-08-25-067,IB25081792318125,Motor Repair,,Debit
+R_2508070,BCH2508035,17-Aug-25,Krishna Kumari,Project Cost,EED PC,Aakash Nath,,17000,,V-08-25-068,IB25081792318125,EED Expense (PC),,Debit
+R_2508071,BCH2508035,17-Aug-25,Krishna Kumari,Project Cost,Project Misc Cost,M A Hasnat,,4000,,V-08-25-069,IB25081792318125,Tender Schedule Hasnat,,Debit
+R_2508072,BCH2508035,17-Aug-25,Mahmudabad,Project Cost,Project Misc Cost,M A Hasnat,,4000,,V-08-25-070,IB25081792318125,Tender Schedule Hasnat,,Debit
+R_2508073,BCH2508036,17-Aug-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,30000,,V-08-25-071,154168565039,Bricks Supply,,Debit
+R_2508074,BCH2508037,17-Aug-25,Krishna Kumari,Grill Workshop,Window Grill,Akter Bhai,,50000,,V-08-25-072,IB25081729986705,KKumari Grill Akter Bhai Total 150k,,Debit
+R_2508075,BCH2508038,19-Aug-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,15000,,V-08-25-073,825476802280,Khoraki,,Debit
+R_2508076,BCH2508038,19-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,48000,,V-08-25-074,825476802280,Bricks Purchase 4k,,Debit
+R_2508077,BCH2508039,19-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,39500,,V-08-25-075,6882814,Khoraki,,Debit
+R_2508078,BCH2508039,19-Aug-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,16500,,V-08-25-076,6882814,Civil Contractor Rubel Total 43.5K,,Debit
+R_2508079,BCH2508039,19-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Arif,,32000,,V-08-25-077,6882814,Khoraki,,Debit
+R_2508080,BCH2508039,19-Aug-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,46000,,V-08-25-078,6882814,Khoraki,,Debit
+R_2508081,BCH2508040,19-Aug-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,2800,,V-08-25-079,IB25081952302236,Rebar Unloading,,Debit
+R_2508082,BCH2508040,19-Aug-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,5500,,V-08-25-080,IB25081952302236,Rebar Carrying,,Debit
+R_2508083,BCH2508040,19-Aug-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,3000,,V-08-25-081,IB25081952302236,Grill Unloading & Rebar,,Debit
+R_2508084,BCH2508040,19-Aug-25,Office,Office Cost,Office Misc Cost,Sultan Limon,,900,,V-08-25-082,IB25081952302236,Stamp Purchase,,Debit
+R_2508085,BCH2508040,19-Aug-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,4800,,V-08-25-083,IB25081952302236,Sand Purchase,,Debit
+R_2508086,BCH2508041,19-Aug-25,Mahmudabad,Raw Materials,Cement,SK Steel Mart,,10150,,V-08-25-084,411987579607,Cement 20 Bag,,Debit
+R_2508087,BCH2508041,19-Aug-25,Mahmudabad,Raw Materials,Cement,SK Steel Mart,,25850,,V-08-25-084,411987579607,Rebar 8mm 300 Kg,,Debit
+R_2508088,BCH2508042,19-Aug-25,Krishna Kumari,Raw Materials,Cement,Shah Cement,,45000,,V-08-25-086,460758475716,Cement 100 Bag,,Debit
+R_2508089,BCH2508042,19-Aug-25,Krishna Kumari,Raw Materials,Cement,Shah Cement,,22500,,V-08-25-086,460758475716,Cement 50 Bag,,Debit
+R_2508090,BCH2508043,19-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3A,Md. Rashed Hossen,2350000,,MR-08-25-03,,PO 7824820,Hillcrest Flat 3A Total 23.5Lac,,Credit
+R_2508091,BCH2508044,19-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,1000000,,MR-08-25-04,,PO 7824815,Hillcrest Flat 3B Total 10Lac,,Credit
+R_2508092,BCH2508045,19-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,2250000,,MR-08-25-05,,PO 3855837,Hillcrest Flat 3B Total 32.5Lac,,Credit
+R_2508093,BCH2508046,19-Aug-25,S CUBE Hillcrest,Project Cost,Media Payment,Sultan Limon,,25000,,V-08-25-088,IB25081939901791,Flat Sale Commission,,Debit
+R_2508094,BCH2508047,20-Aug-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,88000,,V-08-25-089,869016977452,Bricks,,Debit
+R_2508095,BCH2508048,21-Aug-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,37000,,V-08-25-090,6882815,Angle,,Debit
+R_2508096,BCH2508048,21-Aug-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,10000,,V-08-25-090,6882815,Khoraki,,Debit
+R_2508097,BCH2508048,21-Aug-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,2000,,V-08-25-090,6882815,Daily Labour,,Debit
+R_2508098,BCH2508048,21-Aug-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,24200,,V-08-25-090,6882815,Rebar,,Debit
+R_2508099,BCH2508048,21-Aug-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,8800,,V-08-25-090,6882815,Sand,,Debit
+R_2508100,BCH2508049,20-Aug-25,CoxTSC,Project Cost,EED PC,Bappa Dutta,,20000,,V-08-25-095,923905711282,Revise (Bappa),,Debit
+R_2508101,BCH2508050,20-Aug-25,S CUBE Hillcrest,Revenue Refund,Flat Revenue Refund,Nusrat Armin,,100000,,V-08-25-096,434538045400,Flat Payment Return,,Debit
+R_2508102,BCH2508051,20-Aug-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,50000,,V-08-25-097,292498851591,Bricks,,Debit
+R_2508103,BCH2508052,20-Aug-25,S CUBE Sophia,Project Cost,Project Staff Salary,Unknown,,7500,,V-08-25-098,IB25082035276451,Gurd Salary,,Debit
+R_2508104,BCH2508053,20-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,300000,,MR-08-25-06,,Cash250804,Performance Security,,Credit
+R_2508105,BCH2508054,20-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,300000,,MR-08-25-07,,Cash250805,Performance Security,,Credit
+R_2508106,BCH2508055,21-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,300000,,MR-08-25-08,,Cash250806,Performance Security,,Credit
+R_2508107,BCH2508056,21-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,300000,,MR-08-25-09,,Cash250807,Performance Security,,Credit
+R_2508108,BCH2508057,21-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,300000,,MR-08-25-10,,Cash250808,Performance Security,,Credit
+R_2508109,BCH2508058,21-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,100000,,MR-08-25-11,,Cash250809,Performance Security,,Credit
+R_2508110,BCH2508059,21-Aug-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,48500,,V-08-25-099,883719069868,Bricks & Sand,,Debit
+R_2508111,BCH2508059,21-Aug-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,41500,,V-08-25-099,883719069868,Khoraki,,Debit
+R_2508112,BCH2508060,21-Aug-25,CoxTSC,Raw Materials,Stone,Moin Shahriar,,30000,,V-08-25-101,189721802939,Stone Payment (Due),,Debit
+R_2508113,BCH2508061,21-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,25800,,V-08-25-102,6882816,Khoraki,,Debit
+R_2508114,BCH2508061,21-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,30000,,V-08-25-102,6882816,Office AC (Common),,Debit
+R_2508115,BCH2508061,21-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,18000,,V-08-25-102,6882816,Safety Net,,Debit
+R_2508116,BCH2508061,21-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,60000,,V-08-25-102,6882816,Door Frame Due,,Debit
+R_2508117,BCH2508061,21-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,12000,,V-08-25-102,6882816,Misc Carrying (Grill&B.Chips),,Debit
+R_2508118,BCH2508062,21-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3A,Md. Rashed Hossen,400000,,MR-08-25-12,,SB8126561,Hillcrest Flat 3A Total 27.5Lac,,Credit
+R_2508119,BCH2508063,21-Aug-25,Krishna Kumari,Raw Materials,Bricks,Unknown,,14000,,V-08-25-107,IB25082164320888,Bricks,,Debit
+R_2508120,BCH2508064,21-Aug-25,Office,Office Cost,Office Misc Cost,Unknown,,1000,,V-08-25-108,150040713821,Misc Cost,,Debit
+R_2508121,BCH2508065,22-Aug-25,Krishna Kumari,Grill Workshop,Window Grill,New Amanat Shah,,100000,,V-08-25-109,201450026863,KKumari Grill Shobuz Total 100k,,Debit
+R_2508122,BCH2508066,22-Aug-25,Krishna Kumari,Revenue,Krishnakumari PS,Shah Jabbaria,128000,,MR-08-25-13,,Cash250810,Performance Security,,Credit
+R_2508123,BCH2508067,23-Aug-25,S CUBE Hillcrest,Raw Materials,Rebar,Steel Plus,,227305,,V-08-25-110,582112000001204,Rebar,,Debit
+R_2508124,BCH2508068,24-Aug-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,150000,,V-08-25-111,372718812145,Flat 7B Payback,,Debit
+R_2508125,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,10000,,V-08-25-112,6882817,Electric Materials Total 10k,,Debit
+R_2508126,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,10000,,V-08-25-112,6882817,Electric Materials,,Debit
+R_2508127,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,15000,,V-08-25-112,6882817,Safety Canopy Labour Charge,,Debit
+R_2508128,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,15000,,V-08-25-112,6882817,"Office AC (Gas, Angle, Ins.)",,Debit
+R_2508129,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,2000,,V-08-25-112,6882817,"Foam, Broom Etc.",,Debit
+R_2508130,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,3300,,V-08-25-112,6882817,Meter Card,,Debit
+R_2508131,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,3800,,V-08-25-112,6882817,HolePass,,Debit
+R_2508132,BCH2508069,24-Aug-25,Krishna Kumari,Electric Materials,Electric Materials,Unknown,,2100,,V-08-25-112,6882817,Daily Labour,,Debit
+R_2508133,BCH2508070,24-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,12750,,V-08-25-120,649964168112,Cement,,Debit
+R_2508134,BCH2508070,24-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,46000,,V-08-25-120,649964168112,Bricks,,Debit
+R_2508135,BCH2508070,24-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,4500,,V-08-25-120,649964168112,Sand,,Debit
+R_2508136,BCH2508071,24-Aug-25,Krishna Kumari,Labour Payment,Electric Contractor,Md. Hasan,,15000,,V-08-25-123,IB25082477638780,Electric Contractor Payment,,Debit
+R_2508137,BCH2508071,24-Aug-25,Krishna Kumari,Labour Payment,Electric Contractor,Md. Hasan,,10000,,V-08-25-123,IB25082477638780,Electric Contractor Payment,,Debit
+R_2508138,BCH2508072,25-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Shahjahan,,44700,,V-08-25-125,807772216707,Bricks,,Debit
+R_2508139,BCH2508073,25-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,13000,,V-08-25-126,429830790425,Cement,,Debit
+R_2508140,BCH2508073,25-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,28000,,V-08-25-126,429830790425,Khoraki,,Debit
+R_2508141,BCH2508073,25-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,3880,,V-08-25-126,429830790425,Drawaing,,Debit
+R_2508142,BCH2508074,25-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,27500,,V-08-25-129,6882818,Khoraki,,Debit
+R_2508143,BCH2508074,25-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,33000,,V-08-25-129,6882818,Plumbing Materials,,Debit
+R_2508144,BCH2508074,25-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,37000,,V-08-25-129,6882818,Tin For Canopy,,Debit
+R_2508145,BCH2508074,25-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,27500,,V-08-25-129,6882818,Khoraki,,Debit
+R_2508146,BCH2508074,25-Aug-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,57000,,V-08-25-129,6882818,Khoraki,,Debit
+R_2508147,BCH2508075,25-Aug-25,Office,Profit Disbursement,Profit-Bablu,Omar Faruque Bablu,,120000,,V-08-25-134,992820687795,Profit,,Debit
+R_2508148,BCH2508076,25-Aug-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 9A,Bibi Arjan,500000,,MR-08-25-14,,SB No. 1305256,Hillcrest Flat 9A Total 5 Lac,,Credit
+R_2508149,BCH2508077,25-Aug-25,Mahmudabad,Office Cost,Previous Dues,Royal Cement,,50000,,V-08-25-135,844791233051,Previous Dues,,Debit
+R_2508150,BCH2508078,25-Aug-25,S CUBE Sophia,Project Cost,Shutter,Robin,,20000,,V-08-25-136,2592901037381,Shutter Rent Dues,,Debit
+R_2508151,BCH2508079,25-Aug-25,Krishna Kumari,Raw Materials,Local Sand,Didar Alam,,35000,,V-08-25-137,720738028482,Sand Supply,,Debit
+R_2508152,BCH2508079,25-Aug-25,Krishna Kumari,Raw Materials,Local Sand,Didar Alam,,13000,,V-08-25-137,720738028482,Sand Supply,,Debit
+R_2508153,BCH2508080,26-Aug-25,CoxTSC,Project Cost,Site Visit,Tusdid Sabur Tohfa,,20000,,V-08-25-139,242677279248,Site Visit,,Debit
+R_2508154,BCH2508081,26-Aug-25,S CUBE Hillcrest,Raw Materials,Bricks,Mohsin Reza,,102000,,V-08-25-140,175689902041,Bricks,,Debit
+R_2508155,BCH2508082,26-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Arif,,20000,,V-08-25-141,IB25082688823861,Khoraki,,Debit
+R_2508156,BCH2508082,26-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Arif,,10000,,V-08-25-141,IB25082688823861,Plumber,,Debit
+R_2508157,BCH2508083,26-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,12750,,V-08-25-143,165070083749,Cement,,Debit
+R_2508158,BCH2508084,27-Aug-25,Mahmudabad,Labour Payment,Civil Contractor,Abu Jafor,,40000,,V-08-25-144,872721550620,Khoraki,,Debit
+R_2508159,BCH2508085,27-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,150000,,V-08-25-145,260341329098,Bricks,,Debit
+R_2508160,BCH2508085,27-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,150000,,V-08-25-145,260341329098,Bricks,,Debit
+R_2508161,BCH2508086,27-Aug-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,50000,,V-08-25-147,858895371611,Grill Advance 50k,,Debit
+R_2508162,BCH2508087,28-Aug-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,300000,,V-08-25-148,101603039265,Flat 7B Payback,,Debit
+R_2508163,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,11000,,V-08-25-149,6882819,Bricks Carrying,,Debit
+R_2508164,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,2000,,V-08-25-149,6882819,Donation,,Debit
+R_2508165,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,9900,,V-08-25-149,6882819,Filling Sand,,Debit
+R_2508166,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,7000,,V-08-25-149,6882819,Daily Labour,,Debit
+R_2508167,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,4000,,V-08-25-149,6882819,E Meter Wifi,,Debit
+R_2508168,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,30600,,V-08-25-149,6882819,Khoraki,,Debit
+R_2508169,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,6600,,V-08-25-149,6882819,Sand,,Debit
+R_2508170,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,5000,,V-08-25-149,6882819,Electric Meter,,Debit
+R_2508171,BCH2508088,28-Aug-25,S CUBE Hillcrest,Project Cost,Carrying & Unloading,Unknown,,2700,,V-08-25-149,6882819,"Toilet Clean, Clump, Nail",,Debit
+R_2508172,BCH2508089,28-Aug-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,72700,,V-08-25-158,954160333598,Khoraki,,Debit
+R_2508173,BCH2508090,29-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Shahjahan,,52500,,V-08-25-159,428222947147,Bricks,,Debit
+R_2508174,BCH2508091,29-Aug-25,Office,Profit Disbursement,Profit-Tohfa,Tusdid Sabur Tohfa,,240000,,V-08-25-160,195232764690,Profit,,Debit
+R_2508175,BCH2508092,30-Aug-25,S CUBE Sophia,Raw Materials,Cement,Shah Cement,,67500,,V-08-25-161,485774257383,Cement,,Debit
+R_2508176,BCH2508093,30-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,12750,,V-08-25-162,506709822101,Cement,,Debit
+R_2508177,BCH2508093,30-Aug-25,CoxTSC,Raw Materials,Cement,Unknown,,700,,V-08-25-162,506709822101,Drawings,,Debit
+R_2508178,BCH2508094,30-Aug-25,Office,Office Cost,Office Interior Works,Unknown,,12000,,V-08-25-164,IB25083028236412,Paint,,Debit
+R_2508179,BCH2508094,30-Aug-25,Office,Office Cost,Office Interior Works,Unknown,,19800,,V-08-25-164,IB25083028236412,Filling Sand,,Debit
+R_2508180,BCH2508095,30-Aug-25,CoxTSC,Raw Materials,Cement,Royal Cement,,196000,,V-08-25-166,212635225372,Cement,,Debit
+R_2508181,BCH2508096,31-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-08-25-167,886847688647,Bricks,,Debit
+R_2508182,BCH2508096,31-Aug-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-08-25-167,886847688647,Bricks,,Debit
+R_2508183,BCH2508097,31-Aug-25,Krishna Kumari,Grill Workshop,Window Grill,New Amanat Shah,,120000,,V-08-25-169,754555722748,KKumari Grill Shobuz Total 220k,,Debit
+R_2508184,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,21000,,V-08-25-170,6882820,Bricks,,Debit
+R_2508185,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,9900,,V-08-25-170,6882820,Filling Sand,,Debit
+R_2508186,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,8800,,V-08-25-170,6882820,Local Sand,,Debit
+R_2508187,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,5600,,V-08-25-170,6882820,Local Sand,,Debit
+R_2508188,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,90000,,V-08-25-170,6882820,Electric Meter,,Debit
+R_2508189,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,64500,,V-08-25-170,6882820,Salary,,Debit
+R_2508190,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,1000,,V-08-25-170,6882820,TA/DA Mamun,,Debit
+R_2508191,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,6850,,V-08-25-170,6882820,Electric Materials,,Debit
+R_2508192,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,5000,,V-08-25-170,6882820,Electric Contractor Payment,,Debit
+R_2508193,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,2000,,V-08-25-170,6882820,Cement Unloading,,Debit
+R_2508194,BCH2508098,31-Aug-25,S CUBE Sophia,Raw Materials,Bricks,Unknown,,2000,,V-08-25-170,6882820,Cement Unloading,,Debit
+R_2508195,BCH2508099,31-Aug-25,CoxTSC,Door & Door Frame,Door Frame,Unknown,,30000,,V-08-25-181,6882821,Chowkaat Advance,,Debit
+R_2508196,BCH2508100,31-Aug-25,Office,Office Cost,Previous Dues,Abdul Mannan,,30000,,V-08-25-182,6882822,Jinan Tiles Dues,,Debit
+R_2509001,BCH2509001,01-Sep-25,S CUBE Sophia,Grill Workshop,Window Grill,Akter Bhai,,37200,,V-09-25-001,953320038100,Grill,,Debit
+R_2509002,BCH2509002,01-Sep-25,S CUBE Sophia,Labour Payment,Electric Contractor,Mansur Alam,,30000,,V-09-25-002,IB25090162851429,Electric Contractor Payment,,Debit
+R_2509003,BCH2509003,01-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,42500,,V-09-25-003,138270198011,Khoraki,,Debit
+R_2509004,BCH2509003,01-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,15400,,V-09-25-003,138270198011,Picket Breaking,,Debit
+R_2509005,BCH2509004,01-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,36600,,V-09-25-005,6882823,Khoraki,,Debit
+R_2509006,BCH2509004,01-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,73500,,V-09-25-005,6882823,Khoraki,,Debit
+R_2509007,BCH2509004,01-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,33500,,V-09-25-005,6882823,Khoraki,,Debit
+R_2509008,BCH2509004,01-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,5000,,V-09-25-005,6882823,Canopy Worker,,Debit
+R_2509009,BCH2509004,01-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,20000,,V-09-25-005,6882823,EED Misc Work,,Debit
+R_2509010,BCH2509005,02-Sep-25,S CUBE Hillcrest,Raw Materials,Cement,Royal Cement,,45500,,V-09-25-010,116222885970,Cement,,Debit
+R_2509011,BCH2509005,02-Sep-25,S CUBE Hillcrest,Raw Materials,Cement,Royal Cement,,45500,,V-09-25-010,116222885970,Cement,,Debit
+R_2509012,BCH2509005,02-Sep-25,S CUBE Hillcrest,Raw Materials,Cement,Royal Cement,,9000,,V-09-25-010,116222885970,Previous Dues,,Debit
+R_2509013,BCH2509006,02-Sep-25,CoxTSC,Raw Materials,Rebar,HM Steel Ltd.,,300000,,V-09-25-013,485254582280,Rebar Payment,,Debit
+R_2509014,BCH2509007,02-Sep-25,CoxTSC,Raw Materials,Rebar,HM Steel Ltd.,,200000,,V-09-25-014,IB25090275916571,Rebar Payment (Limon),,Debit
+R_2509015,BCH2509008,03-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,15000,,V-09-25-015,987029083593,Khoraki,,Debit
+R_2509016,BCH2509009,03-Sep-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,12000,,V-09-25-016,479214321396,Sand,,Debit
+R_2509017,BCH2509009,03-Sep-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,27000,,V-09-25-016,479214321396,Sand,,Debit
+R_2509018,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,3300,,V-09-25-018,6882825,Filling Sand,,Debit
+R_2509019,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,6000,,V-09-25-018,6882825,Shutter Purchase,,Debit
+R_2509020,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,3000,,V-09-25-018,6882825,Electric & Plumbing Misc,,Debit
+R_2509021,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,3000,,V-09-25-018,6882825,Security Salary Due,,Debit
+R_2509022,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,2000,,V-09-25-018,6882825,Misc Cost,,Debit
+R_2509023,BCH2509010,03-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,80000,,V-09-25-018,6882825,Bricks for Soling,,Debit
+R_2509024,BCH2509011,04-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,150000,,V-09-25-024,252269897513,Khoraki,,Debit
+R_2509025,BCH2509011,04-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-09-25-024,252269897513,Bricks,,Debit
+R_2509026,BCH2509012,04-Sep-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,200000,,V-09-25-026,506412198107,Flat 7B Payback,,Debit
+R_2509027,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,6600,,V-09-25-027,IB25090441669175,Filling Sand,,Debit
+R_2509028,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,32400,,V-09-25-027,IB25090441669175,Khoraki,,Debit
+R_2509029,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,6000,,V-09-25-027,IB25090441669175,Plumbing Contractor,,Debit
+R_2509030,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,7300,,V-09-25-027,IB25090441669175,Polythene,,Debit
+R_2509031,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,3000,,V-09-25-027,IB25090441669175,Rebar Carrying,,Debit
+R_2509032,BCH2509013,04-Sep-25,Krishna Kumari,Raw Materials,Filling Sand,Unknown,,7000,,V-09-25-027,IB25090441669175,Misc Cost,,Debit
+R_2509033,BCH2509014,06-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Abu Jafor,,20000,,V-09-25-033,358386554886,Khoraki,,Debit
+R_2509034,BCH2509015,06-Sep-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,9180,,V-09-25-034,IB25090677221158,Shower Mixture,,Debit
+R_2509035,BCH2509015,06-Sep-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,7000,,V-09-25-034,IB25090677221158,Electric Contractor,,Debit
+R_2509036,BCH2509015,06-Sep-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,7800,,V-09-25-034,IB25090677221158,Electric Materials,,Debit
+R_2509037,BCH2509015,06-Sep-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,3200,,V-09-25-034,IB25090677221158,Polythene,,Debit
+R_2509038,BCH2509016,07-Sep-25,CoxTSC,Raw Materials,Rebar,Unknown,,81300,,V-09-25-038,901628337656,Rebar Purchase,,Debit
+R_2509039,BCH2509017,07-Sep-25,Masumia Madrasha,Raw Materials,Cement,Shah Cement,,141000,,V-09-25-039,555749730535,Cement,,Debit
+R_2509040,BCH2509017,07-Sep-25,Masumia Madrasha,Raw Materials,Cement,Shah Cement,,122200,,V-09-25-039,555749730535,Cement,,Debit
+R_2509041,BCH2509018,07-Sep-25,Office,Office Documentation,Trade License,Abu Sayeed Shakil,,12000,,V-09-25-041,IB25090730502503,Trade License,,Debit
+R_2509042,BCH2509019,07-Sep-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,35000,,V-09-25-042,IB25090716543948,Safety Net & Angle,,Debit
+R_2509043,BCH2509020,07-Sep-25,Mahmudabad,Raw Materials,Bricks,Mohsin Reza,,94500,,V-09-25-043,859887758781,Bricks,,Debit
+R_2509044,BCH2509021,07-Sep-25,S CUBE Hillcrest,Grill Workshop,Window Grill,Unknown,,30000,,V-09-25-044,IB25090738632571,Grill,,Debit
+R_2509045,BCH2509022,08-Sep-25,Office,Office Cost,Previous Dues,Didar Alam,,250000,,V-09-25-045,920858232270,Previous Dues,,Debit
+R_2509046,BCH2509023,08-Sep-25,Office,Office Cost,Previous Dues,Didar Alam,,100000,,V-09-25-046,628638465984,Previous Dues,,Debit
+R_2509047,BCH2509024,08-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,42500,,V-09-25-047,265550321617,Khoraki,,Debit
+R_2509048,BCH2509024,08-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-09-25-047,265550321617,Bricks,,Debit
+R_2509049,BCH2509025,08-Sep-25,Mahmudabad,Raw Materials,Filling Sand,Soha Enterprise,,20000,,V-09-25-049,488053607317,Filling Sand,,Debit
+R_2509050,BCH2509026,08-Sep-25,Krishna Kumari,Project Cost,Site Safety,Sultan Limon,,17500,,V-09-25-050,IB25090941094655,Safety Canopy Tin,,Debit
+R_2509051,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,5600,,V-09-25-051,IB25090957806971,Sand,,Debit
+R_2509052,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,2500,,V-09-25-051,IB25090957806971,Grill Repair,,Debit
+R_2509053,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,2000,,V-09-25-051,IB25090957806971,Meter Card,,Debit
+R_2509054,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,2000,,V-09-25-051,IB25090957806971,Meter Card,,Debit
+R_2509055,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,2300,,V-09-25-051,IB25090957806971,Flat Compactor Carrying,,Debit
+R_2509056,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,14400,,V-09-25-051,IB25090957806971,Sand,,Debit
+R_2509057,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,1500,,V-09-25-051,IB25090957806971,Nails & Carrying,,Debit
+R_2509058,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,4590,,V-09-25-051,IB25090957806971,Polythene,,Debit
+R_2509059,BCH2509027,09-Sep-25,S CUBE Hillcrest,Raw Materials,Local Sand,Unknown,,5000,,V-09-25-051,IB25090957806971,Safety Canopy Worker,,Debit
+R_2509060,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,1100,,V-09-25-060,IB25090933993927,Rebar Cutting Blade,,Debit
+R_2509061,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,100,,V-09-25-060,IB25090933993927,Casting Cutting Blade,,Debit
+R_2509062,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,3750,,V-09-25-060,IB25090933993927,Bamboo Chalni,,Debit
+R_2509063,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,2150,,V-09-25-060,IB25090933993927,Sand Chalni,,Debit
+R_2509064,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,720,,V-09-25-060,IB25090933993927,Wire Brush,,Debit
+R_2509065,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,700,,V-09-25-060,IB25090933993927,Broom,,Debit
+R_2509066,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,600,,V-09-25-060,IB25090933993927,Foam,,Debit
+R_2509067,BCH2509028,09-Sep-25,S CUBE Sophia,Project Cost,Project Misc Cost,Unknown,,880,,V-09-25-060,IB25090933993927,Carrying & Others,,Debit
+R_2509068,BCH2509029,09-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Abu Jafor,,30000,,V-09-25-068,128641440191,Khoraki,,Debit
+R_2509069,BCH2509030,09-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5B,Md. Shakhawat Hossain,100000,,MR-09-25-01,,1159452,Hillcrest Flat 5B Total 1Lac,,Credit
+R_2509070,BCH2509031,10-Sep-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,300000,,V-09-25-069,522711512587,Stone Payment (Due),,Debit
+R_2509071,BCH2509032,10-Sep-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,195000,,V-09-25-070,979183364092,Stone Payment (Due),,Debit
+R_2509072,BCH2509033,10-Sep-25,CoxTSC,Project Cost,Carrying & Unloading,Unknown,,2080,,V-09-25-071,IB25091078861248,Cement Unloading,,Debit
+R_2509073,BCH2509033,10-Sep-25,CoxTSC,Project Cost,Carrying & Unloading,Unknown,,2400,,V-09-25-071,IB25091078861248,Cement Unloading,,Debit
+R_2509074,BCH2509033,10-Sep-25,CoxTSC,Project Cost,Carrying & Unloading,Unknown,,2400,,V-09-25-071,IB25091078861248,Cement Carrying,,Debit
+R_2509075,BCH2509033,10-Sep-25,CoxTSC,Project Cost,Carrying & Unloading,Unknown,,3000,,V-09-25-071,IB25091078861248,Electric Contractor,,Debit
+R_2509076,BCH2509033,10-Sep-25,CoxTSC,Project Cost,Carrying & Unloading,Unknown,,62000,,V-09-25-071,IB25091078861248,Sand,,Debit
+R_2509077,BCH2509034,11-Sep-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,39600,,V-09-25-076,IB25091097427851,Khoraki,,Debit
+R_2509078,BCH2509035,11-Sep-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,95000,,V-09-25-077,637718622737,Stone Payment (Due),,Debit
+R_2509079,BCH2509036,11-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-09-25-078,842377168925,Khoraki,,Debit
+R_2509080,BCH2509036,11-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,120000,,V-09-25-078,842377168925,Khoraki,,Debit
+R_2509081,BCH2509037,11-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,39000,,V-09-25-080,IB25091164813745,Khoraki,,Debit
+R_2509082,BCH2509037,11-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,36000,,V-09-25-080,IB25091164813745,Khoraki,,Debit
+R_2509083,BCH2509037,11-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,3000,,V-09-25-080,IB25091164813745,"Mobil & Turnbolt, Foam",,Debit
+R_2509084,BCH2509037,11-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,6000,,V-09-25-080,IB25091164813745,Electric Materials,,Debit
+R_2509085,BCH2509037,11-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,5000,,V-09-25-080,IB25091164813745,Stone Payment (Due),,Debit
+R_2509086,BCH2509038,13-Sep-25,CoxTSC,Raw Materials,Cement,Shah Cement,,207000,,V-09-25-085,414486996011,Cement,,Debit
+R_2509087,BCH2509039,13-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10000,,V-09-25-086,IB25091357815424,Khoraki (Rubel),,Debit
+R_2509088,BCH2509039,13-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,5000,,V-09-25-086,IB25091357815424,Misc Cost,,Debit
+R_2509089,BCH2509040,14-Sep-25,Office,Office Cost,Office Rent,Tahera Begum,,33000,,V-09-25-088,IB25091420175201,Office Rent August 2025,,Debit
+R_2509090,BCH2509041,14-Sep-25,S CUBE Hillcrest,Door & Door Frame,Door Frame,Md. Hanif,,20000,,V-09-25-089,IB25091429061194,Door Frame,,Debit
+R_2509091,BCH2509042,15-Sep-25,S CUBE Sophia,Raw Materials,Cement,Royal Cement,,45500,,V-09-25-090,216763503918,Cement,,Debit
+R_2509092,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,30000,,V-09-25-091,8177001,Khoraki,,Debit
+R_2509093,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,15000,,V-09-25-091,8177001,Khoraki,,Debit
+R_2509094,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,4000,,V-09-25-091,8177001,Misc Cost,,Debit
+R_2509095,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,48600,,V-09-25-091,8177001,Khoraki,,Debit
+R_2509096,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,5000,,V-09-25-091,8177001,Electric Meter,,Debit
+R_2509097,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,2200,,V-09-25-091,8177001,TA DA Cost Mamun,,Debit
+R_2509098,BCH2509043,15-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,2700,,V-09-25-091,8177001,Misc Cost,,Debit
+R_2509099,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,83500,,V-09-25-098,800508771379,Sylhet Sand,,Debit
+R_2509100,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,20000,,V-09-25-098,800508771379,Khoraki (Shutter),,Debit
+R_2509101,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,2035,,V-09-25-098,800508771379,Electric Materials,,Debit
+R_2509102,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,30000,,V-09-25-098,800508771379,Khoraki,,Debit
+R_2509103,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,3600,,V-09-25-098,800508771379,Cement Unloading,,Debit
+R_2509104,BCH2509044,15-Sep-25,CoxTSC,Raw Materials,Sylhet Sand,Faisal Alam,,250,,V-09-25-098,800508771379,Motor Repair,,Debit
+R_2509105,BCH2509045,15-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,50000,,V-09-25-104,IB25091531863734,Khoraki (30k Fazlu & 20k Ebrahim),,Debit
+R_2509106,BCH2509046,16-Sep-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,20000,,V-09-25-105,8177002,Media Payment Islam Total 20k,,Debit
+R_2509107,BCH2509047,16-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,12000,,V-09-25-106,IB25091646773133,Khoraki (Rubel),,Debit
+R_2509108,BCH2509047,16-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,56500,,V-09-25-106,IB25091646773133,Misc Cost,,Debit
+R_2509109,BCH2509048,16-Sep-25,Krishna Kumari,Project Cost,Shutter,Unknown,,30000,,V-09-25-108,IB25091646972798,Shutter,,Debit
+R_2509110,BCH2509049,17-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 8A,Raisa Sharmin Murtaza,1500000,,MR-09-25-01,,AI100-B-6568188,Hillcrest Flat 8A Total 16Lac,,Credit
+R_2509111,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,6600,,V-09-25-109,8177003,Sand,,Debit
+R_2509112,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,10000,,V-09-25-109,8177003,House Kipping (Dust Removal),,Debit
+R_2509113,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,3000,,V-09-25-109,8177003,Misc Cost Mamun,,Debit
+R_2509114,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,4000,,V-09-25-109,8177003,Document Collection,,Debit
+R_2509115,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,3200,,V-09-25-109,8177003,Electric Materials (Fan),,Debit
+R_2509116,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,7200,,V-09-25-109,8177003,Meter Card,,Debit
+R_2509117,BCH2509050,17-Sep-25,S CUBE Sophia,Raw Materials,Local Sand,Unknown,,2000,,V-09-25-109,8177003,Misc Cost,,Debit
+R_2509118,BCH2509051,17-Sep-25,Mahmudabad,Raw Materials,Filling Sand,Soha Enterprise,,25000,,V-09-25-116,763091271074,Supplier,,Debit
+R_2509119,BCH2509052,18-Sep-25,Krishna Kumari,Raw Materials,Cement,Shah Cement,,90000,,V-09-25-117,926253516347,Cement,,Debit
+R_2509120,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,20000,,V-09-25-118,8177004,Khoraki,,Debit
+R_2509121,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,17600,,V-09-25-118,8177004,Sand,,Debit
+R_2509122,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,43700,,V-09-25-118,8177004,Grill,,Debit
+R_2509123,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,107000,,V-09-25-118,8177004,Brick Chips,,Debit
+R_2509124,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,39000,,V-09-25-118,8177004,Khoraki,,Debit
+R_2509125,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2800,,V-09-25-118,8177004,Misc Cost (Mamun),,Debit
+R_2509126,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,3000,,V-09-25-118,8177004,Electric Contractor,,Debit
+R_2509127,BCH2509053,18-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,9000,,V-09-25-118,8177004,Carrying & Others,,Debit
+R_2509128,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,78000,,V-09-25-126,202509182352624,Khoraki,,Debit
+R_2509129,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-09-25-126,202509182352624,Khoraki (Casting),,Debit
+R_2509130,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,5000,,V-09-25-126,202509182352624,Electric Contractor,,Debit
+R_2509131,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,26000,,V-09-25-126,202509182352624,Sand,,Debit
+R_2509132,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,7500,,V-09-25-126,202509182352624,EED Misc Cost PC,,Debit
+R_2509133,BCH2509054,18-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,7500,,V-09-25-126,202509182352624,Motor Repair,,Debit
+R_2509134,BCH2509055,18-Sep-25,Office,Financial Activity,Loan Given,M A Hasnat,,5000,,V-09-25-132,406889005843,Loan,,Debit
+R_2509135,BCH2509056,18-Sep-25,Office,Financial Activity,Loan Given,Mahbubur Rashid,,80000,,V-09-25-133,202509182717061,Loan,,Debit
+R_2509136,BCH2509057,18-Sep-25,S CUBE Islam,Legal & Documentation,CDA Approval,Gauranga Das,,30000,,V-09-25-134,AI100-A-5939711,CDA Approval,,Debit
+R_2509137,BCH2509058,20-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,40000,,V-09-25-135,202509202849348,Khoraki (Casting),,Debit
+R_2509138,BCH2509059,20-Sep-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,40000,,V-09-25-136,202509202910417,Stone Payment,,Debit
+R_2509139,BCH2509060,21-Sep-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 5A,SM Sarwar Kamal,100000,,MR-09-25-02,,6942871,"SophiaFlat 5A Total 73,00,000 Tk. (Check)",,Credit
+R_2509140,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,38700,,V-09-25-137,AI100-A-5939712,Khoraki,,Debit
+R_2509141,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,21400,,V-09-25-137,AI100-A-5939712,Brick Chips,,Debit
+R_2509142,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,12000,,V-09-25-137,AI100-A-5939712,Rebar,,Debit
+R_2509143,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,3000,,V-09-25-137,AI100-A-5939712,Bamboo,,Debit
+R_2509144,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5000,,V-09-25-137,AI100-A-5939712,"Nails, GI Wire",,Debit
+R_2509145,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,3400,,V-09-25-137,AI100-A-5939712,Electric Materials (Fan),,Debit
+R_2509146,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,25000,,V-09-25-137,AI100-A-5939712,Roof Hoist Motor,,Debit
+R_2509147,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5000,,V-09-25-137,AI100-A-5939712,Electric Card,,Debit
+R_2509148,BCH2509061,21-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,10000,,V-09-25-137,AI100-A-5939712,House Kipping (Dust Removal),,Debit
+R_2509149,BCH2509062,21-Sep-25,Office,Financial Activity,Loan Received,Tusdid Sabur Tohfa,560000,,MR-09-25-03,,CCA9409030,Loan To S CUBE from Tohfa,,Credit
+R_2509150,BCH2509063,21-Sep-25,Office,Financial Activity,Loan Payback,M A Hasnat,5000,,MR-09-25-04,,CCA9409030(P),Loan Return From Hasnat,,Credit
+R_2509151,BCH2509064,22-Sep-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 8A,Faishal Abedin,100000,,MR-09-25-05,,MCE7387252,"SophiaFlat 8A Total 69,50,000 Tk.",,Credit
+R_2509152,BCH2509065,22-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3A,Md. Rashed Hossen,500000,,MR-09-25-06,,UCB-1394684,Hillcrest Flat 3A Total 32.5Lac,,Credit
+R_2509153,BCH2509066,22-Sep-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,75000,,V-09-25-146,612575339293,Supplier,,Debit
+R_2509154,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,1500,,V-09-25-147,AI100-A-5939713,HolePass,,Debit
+R_2509155,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,500,,V-09-25-147,AI100-A-5939713,Nails,,Debit
+R_2509156,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,37200,,V-09-25-147,AI100-A-5939713,Khoraki,,Debit
+R_2509157,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,13000,,V-09-25-147,AI100-A-5939713,Khoraki,,Debit
+R_2509158,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,10000,,V-09-25-147,AI100-A-5939713,Khoraki (Rebar),,Debit
+R_2509159,BCH2509067,22-Sep-25,S CUBE Hillcrest,Project Cost,Project Misc Cost,Unknown,,7060,,V-09-25-147,AI100-A-5939713,Misc Cost (Mamun),,Debit
+R_2509160,BCH2509068,22-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,16500,,V-09-25-153,858591703439,Khoraki,,Debit
+R_2509161,BCH2509069,22-Sep-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,100000,,V-09-25-154,202509222316453,Bricks,,Debit
+R_2509162,BCH2509070,22-Sep-25,Masumia Madrasha,Raw Materials,Rebar,HM Steel Ltd.,,200000,,V-09-25-155,20250922222327800,Rebar Payment,,Debit
+R_2509163,BCH2509071,22-Sep-25,Masumia Madrasha,Raw Materials,Rebar,HM Steel Ltd.,,300000,,V-09-25-156,20250922222322100,Rebar Payment,,Debit
+R_2509164,BCH2509072,22-Sep-25,Office,Financial Activity,Loan Payback,Mahbubur Rashid,80000,,MR-09-25-07,,526516248991,Loan Payback,,Credit
+R_2509165,BCH2509073,23-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,20000,,V-09-25-157,202509232325394,Khoraki,,Debit
+R_2509166,BCH2509074,23-Sep-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,100000,,V-09-25-158,202509242248111,Grill Supplier Payment Total 150k,,Debit
+R_2509167,BCH2509075,24-Sep-25,CoxTSC,Project Cost,EED PC,Bappa Dutta,,50000,,V-09-25-159,202509232525875,EED Misc Expense Bappa,,Debit
+R_2509168,BCH2509076,24-Sep-25,Krishna Kumari,Raw Materials,Stone,Mahdiya Trading,,50000,,V-09-25-160,20250924233324400,Stone,,Debit
+R_2509169,BCH2509077,24-Sep-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-09-25-161,202509242396053,Cement,,Debit
+R_2509170,BCH2509078,24-Sep-25,Office,Financial Activity,Loan Given,Mahbubur Rashid,,50000,,V-09-25-162,202509242425043,Loan,,Debit
+R_2509171,BCH2509079,24-Sep-25,Office,Office Cost,Office Interior Works,Fakhar Uddin,,8500,,V-09-25-163,128295812237,Sticker Print,,Debit
+R_2509172,BCH2509080,25-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,35700,,V-09-25-164,202509252262044,Khoraki,,Debit
+R_2509173,BCH2509080,25-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,27000,,V-09-25-164,202509252262044,Stone & Khoa,,Debit
+R_2509174,BCH2509080,25-Sep-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,400,,V-09-25-164,202509252262044,Misc Expense (Kader),,Debit
+R_2509175,BCH2509081,25-Sep-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,50000,,V-09-25-167,202509252277895,Grill Supplier Payment Total 200k,,Debit
+R_2509176,BCH2509082,25-Sep-25,Krishna Kumari,Raw Materials,Cement,Royal Cement,,45500,,V-09-25-168,202509252286896,Cement,,Debit
+R_2509177,BCH2509083,25-Sep-25,Office,Financial Activity,Loan Received,Tusdid Sabur Tohfa,10000,,MR-09-25-08,,252683981569,Deposit for Card Bill,,Credit
+R_2509178,BCH2509084,25-Sep-25,Office,Financial Activity,Loan Return,Tusdid Sabur Tohfa,,7000,,V-09-25-169,IB25092525322294,Loan Return To Tohfa from S CUBE,,Debit
+R_2509179,BCH2509085,25-Sep-25,Office,Financial Activity,Loan Payback,Tusdid Sabur Tohfa,,10000,,V-09-25-170,IB25092525322294(P),Card Payment from deposit,,Debit
+R_2509180,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,3200,,V-09-25-171,AI100-A-5939714,Water Bottle,,Debit
+R_2509181,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,2000,,V-09-25-171,AI100-A-5939714,EED Misc Cost MB Book,,Debit
+R_2509182,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,3000,,V-09-25-171,AI100-A-5939714,Materials Carrying,,Debit
+R_2509183,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,1500,,V-09-25-171,AI100-A-5939714,Water Pump Rent,,Debit
+R_2509184,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,4000,,V-09-25-171,AI100-A-5939714,Polythene,,Debit
+R_2509185,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,8000,,V-09-25-171,AI100-A-5939714,Bamboo,,Debit
+R_2509186,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,1200,,V-09-25-171,AI100-A-5939714,Motor,,Debit
+R_2509187,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,650,,V-09-25-171,AI100-A-5939714,Door Carrying,,Debit
+R_2509188,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,10000,,V-09-25-171,AI100-A-5939714,House Kipping (Dust Removal),,Debit
+R_2509189,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,10500,,V-09-25-171,AI100-A-5939714,Materials,,Debit
+R_2509190,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,3600,,V-09-25-171,AI100-A-5939714,Chemical,,Debit
+R_2509191,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,30000,,V-09-25-171,AI100-A-5939714,Khoraki,,Debit
+R_2509192,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,6600,,V-09-25-171,AI100-A-5939714,Sand,,Debit
+R_2509193,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,700,,V-09-25-171,AI100-A-5939714,BG Wire,,Debit
+R_2509194,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,36800,,V-09-25-171,AI100-A-5939714,Khoraki,,Debit
+R_2509195,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,17000,,V-09-25-171,AI100-A-5939714,Khoraki,,Debit
+R_2509196,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,2500,,V-09-25-171,AI100-A-5939714,EED Misc Cost (Casting Day),,Debit
+R_2509197,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,2000,,V-09-25-171,AI100-A-5939714,Plumbing Contractor,,Debit
+R_2509198,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,10100,,V-09-25-171,AI100-A-5939714,Shutter Purchase,,Debit
+R_2509199,BCH2509086,25-Sep-25,Office,Office Cost,Office Stationary,Unknown,,3300,,V-09-25-171,AI100-A-5939714,Plumbing Materials,,Debit
+R_2509200,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,4000,,V-09-25-191,AI100-A-5939715,Security Jahangir,,Debit
+R_2509201,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,1200,,V-09-25-191,AI100-A-5939715,Security Badsha,,Debit
+R_2509202,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,10000,,V-09-25-191,AI100-A-5939715,Security Nazrul,,Debit
+R_2509203,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,9500,,V-09-25-191,AI100-A-5939715,Security Sunny,,Debit
+R_2509204,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,7000,,V-09-25-191,AI100-A-5939715,Security Salam,,Debit
+R_2509205,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,5000,,V-09-25-191,AI100-A-5939715,Mamun,,Debit
+R_2509206,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,5000,,V-09-25-191,AI100-A-5939715,Mamun,,Debit
+R_2509207,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,12000,,V-09-25-191,AI100-A-5939715,MA Sabur,,Debit
+R_2509208,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,15500,,V-09-25-191,AI100-A-5939715,Asaduzzaman Masud,,Debit
+R_2509209,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,13000,,V-09-25-191,AI100-A-5939715,Abu Sayeed Shakil,,Debit
+R_2509210,BCH2509087,25-Sep-25,S CUBE Hillcrest,Project Cost,Project Staff Salary,Jahangir,,16000,,V-09-25-191,AI100-A-5939715,Sultan Limon,,Debit
+R_2509211,BCH2509088,26-Sep-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,50000,,V-09-25-202,202509272166878,Khoraki (Casting),,Debit
+R_2509212,BCH2509089,26-Sep-25,Office,Financial Activity,Loan Given,Mahbubur Rashid,,25000,,V-09-25-203,202509272202572,Loan,,Debit
+R_2509213,BCH2509090,27-Sep-25,Krishna Kumari,Raw Materials,Cement,Shah cement,,67500,,V-09-25-204,202509272753719,Cement,,Debit
+R_2509214,BCH2509091,27-Sep-25,S CUBE Hillcrest,Labour Payment,Plumbing Contractor,Bible Dutta,,30000,,V-09-25-205,202509272740711,Plumbing Contractor,,Debit
+R_2509215,BCH2509092,27-Sep-25,Office,Office Cost,Office Interior Works,Partical Point,,6000,,V-09-25-206,202509272776388,Wallpaper,,Debit
+R_2509216,BCH2509093,28-Sep-25,Masumia Madrasha,Raw Materials,Cement,Shah Cement,,115000,,V-09-25-207,202509282264859,Cement,,Debit
+R_2509217,BCH2509093,28-Sep-25,Masumia Madrasha,Raw Materials,Cement,Shah Cement,,92000,,V-09-25-207,202509282264859,Cement,,Debit
+R_2509218,BCH2509094,28-Sep-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-09-25-209,202509282266392,Khoraki (Floor Casting),,Debit
+R_2509219,BCH2509095,28-Sep-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,33000,,V-09-25-210,202509282268352,Khoraki,,Debit
+R_2509220,BCH2509096,28-Sep-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,30000,,V-09-25-211,202509282272224,Sub Assistant Engineer Akash,,Debit
+R_2509221,BCH2509096,28-Sep-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,26000,,V-09-25-211,202509282272224,Sand,,Debit
+R_2509222,BCH2509096,28-Sep-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,10000,,V-09-25-211,202509282272224,Plumbing Contractor,,Debit
+R_2509223,BCH2509096,28-Sep-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,12000,,V-09-25-211,202509282272224,Plumbing Materials,,Debit
+R_2509224,BCH2509097,28-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 7A,Chowdhury Kaikobad Hasnain,500000,,MR-09-25-09,,SCB 5620010,"Hillcrest Flat 7A Total 36,00,000 Tk.",,Credit
+R_2509225,BCH2509098,28-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5B,Md. Shakhawat Hossain,1500000,,MR-09-25-10,,MCU 0913521,Hillcrest Flat 5B Total 16Lac,,Credit
+R_2509226,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,1200,,V-09-25-215,202509282269823,Wifi Bill,,Debit
+R_2509227,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,1910,,V-09-25-215,202509282269823,Print Photo  Frame,,Debit
+R_2509228,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,3000,,V-09-25-215,202509282269823,Meter Card,,Debit
+R_2509229,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,1600,,V-09-25-215,202509282269823,Wallpaper,,Debit
+R_2509230,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,1000,,V-09-25-215,202509282269823,Wallpaper Fixing,,Debit
+R_2509231,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,230,,V-09-25-215,202509282269823,Other,,Debit
+R_2509232,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,4060,,V-09-25-215,202509282269823,Rebar Unloading,,Debit
+R_2509233,BCH2509099,28-Sep-25,Office,Office Cost,Office Wi-Fi,Link3,,3000,,V-09-25-215,202509282269823,Rebar Carrying,,Debit
+R_2509234,BCH2509100,28-Sep-25,S CUBE Hillcrest,Raw Materials,Bricks,Imam Hossain,,46000,,V-09-25-223,202509282211546,Bricks,,Debit
+R_2509235,BCH2509101,28-Sep-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,27700,,V-09-25-224,202509282716200,Stone,,Debit
+R_2509236,BCH2509101,28-Sep-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,16200,,V-09-25-224,202509282716200,Brick Chips,,Debit
+R_2509237,BCH2509101,28-Sep-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,11200,,V-09-25-224,202509282716200,Bricks Breaking,,Debit
+R_2509238,BCH2509101,28-Sep-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,10100,,V-09-25-224,202509282716200,Cement,,Debit
+R_2509239,BCH2509102,28-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 9A,Bibi Arjan,700000,,MR-09-25-11,,SB No. 1305258,Hillcrest Flat 9A Total 12 Lac,,Credit
+R_2509240,BCH2509103,29-Sep-25,S CUBE Hillcrest,Raw Materials,Bricks,Sultan Limon,,27000,,V-09-25-228,202509292321258,Bricks,,Debit
+R_2509241,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,23500,,V-09-25-229,AI100-A-5939716,Khoraki,,Debit
+R_2509242,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,33000,,V-09-25-229,AI100-A-5939716,Khoraki,,Debit
+R_2509243,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,56600,,V-09-25-229,AI100-A-5939716,Khoraki,,Debit
+R_2509244,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,2500,,V-09-25-229,AI100-A-5939716,Toilet Clean,,Debit
+R_2509245,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,33000,,V-09-25-229,AI100-A-5939716,Office Rent September 2025,,Debit
+R_2509246,BCH2509104,29-Sep-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,1000,,V-09-25-229,AI100-A-5939716,S CUBE Office Logo Jalicutt,,Debit
+R_2509247,BCH2509105,29-Sep-25,S CUBE Hillcrest,Project Cost,Media Payment,Alamgir Shipon,,100000,,V-09-25-235,202509292516229,3A-3B Flat Media Payment,,Debit
+R_2509248,BCH2509106,29-Sep-25,Krishna Kumari,Door & Door Frame,Door Frame,Md. Hanif,,70000,,V-09-25-236,AI100-A-5939717,Door Frame,,Debit
+R_2509249,BCH2509106,29-Sep-25,Krishna Kumari,Door & Door Frame,Door Frame,Md. Hanif,,70000,,V-09-25-236,AI100-A-5939717,Door Frame,,Debit
+R_2509250,BCH2509107,29-Sep-25,S CUBE Islam,Project Cost,Media Payment,Mr. Younus,,10000,,V-09-25-238,AI100-A-5939718,Media Payment,,Debit
+R_2509251,BCH2509108,29-Sep-25,Office,Office Cost,Previous Dues,Aramit Cement,,20000,,V-09-25-239,20250929292573600,Previous Dues,,Debit
+R_2509252,BCH2509109,30-Sep-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,81600,,V-09-25-240,202509302176645,Bricks,,Debit
+R_2509253,BCH2509110,30-Sep-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,150000,,V-09-25-241,202509302367218,Flat 7B Payback,,Debit
+R_2509254,BCH2509111,30-Sep-25,S CUBE Hillcrest,Project Cost,Media Payment,Md Ramiz Uddin,,20000,,V-09-25-242,20250930302389600,Media Payment,,Debit
+R_2509255,BCH2509112,30-Sep-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,6800,,V-09-25-243,202509302414612,Cement Unloading,,Debit
+R_2509256,BCH2509113,30-Sep-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,100000,,V-09-25-244,202509302630128,Supplier,,Debit
+R_2509257,BCH2509114,30-Sep-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,351600,,MR-09-25-12,,Cash250901,"Hillcrest Flat 5A Total 24,07,600 Tk.",,Credit
+R_2510001,BCH2510001,01-Oct-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,100000,,V-10-25-001,202510042194434,Bricks,,Debit
+R_2510002,BCH2510001,01-Oct-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-10-25-001,202510042194434,Khoraki (Floor Casting),,Debit
+R_2510003,BCH2510001,01-Oct-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,10000,,V-10-25-001,202510042194434,Khoraki,,Debit
+R_2510004,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,4500,,V-10-25-004,202510042351651,"BG Wire, Brush, Octane",,Debit
+R_2510005,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,13000,,V-10-25-004,202510042351651,Plumbing Contractor,,Debit
+R_2510006,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,3100,,V-10-25-004,202510042351651,Plumbing Materials,,Debit
+R_2510007,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,2700,,V-10-25-004,202510042351651,Bamboo Chalni,,Debit
+R_2510008,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,5000,,V-10-25-004,202510042351651,Bike Servicing,,Debit
+R_2510009,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,8000,,V-10-25-004,202510042351651,Tiles Unloading,,Debit
+R_2510010,BCH2510002,01-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,30000,,V-10-25-004,202510042351651,Shutter Purchase,,Debit
+R_2510011,BCH2510003,01-Oct-25,S CUBE Sophia,Project Cost,Donation,DKKS,,15000,,V-10-25-011,202510042369543,Donation For Sep 2025 Total 30k,,Debit
+R_2510012,BCH2510004,02-Oct-25,Office,Office Cost,Previous Dues,Abdul Mannan,,25000,,V-10-25-012,202510042897260,Previous Dues,,Debit
+R_2510013,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,7000,,V-10-25-013,2025100421009390,Salary Saifudin Guard,,Debit
+R_2510014,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,11800,,V-10-25-013,2025100421009390,Bricks & Sand Carrying,,Debit
+R_2510015,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,5000,,V-10-25-013,2025100421009390,Sand carrying,,Debit
+R_2510016,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,34000,,V-10-25-013,2025100421009390,khoraki raj,,Debit
+R_2510017,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,18000,,V-10-25-013,2025100421009390,khoraki rod,,Debit
+R_2510018,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,26400,,V-10-25-013,2025100421009390,khoraki,,Debit
+R_2510019,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,10000,,V-10-25-013,2025100421009390,Plumber Biplob,,Debit
+R_2510020,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,10000,,V-10-25-013,2025100421009390,Tiles Kobir Sophia Total 10k,,Debit
+R_2510021,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,5000,,V-10-25-013,2025100421009390,Basament Clean ( 7 Gari ),,Debit
+R_2510022,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,14100,,V-10-25-013,2025100421009390,Toilet Door / Cad Door,,Debit
+R_2510023,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,10200,,V-10-25-013,2025100421009390,Electric Materials,,Debit
+R_2510024,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,6000,,V-10-25-013,2025100421009390,Alauddin(Grill),,Debit
+R_2510025,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,5000,,V-10-25-013,2025100421009390,Mosic Glass(Avdvance),,Debit
+R_2510026,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,3000,,V-10-25-013,2025100421009390,Mamun bhai Misc cost,,Debit
+R_2510027,BCH2510005,02-Oct-25,Mahmudabad,Project Cost,Project Staff Salary,Saifudin,,1745,,V-10-25-013,2025100421009390,Mamun bhai misc cost,,Debit
+R_2510028,BCH2510006,02-Oct-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,85000,,V-10-25-028,2025100421010290,Khoraki,,Debit
+R_2510029,BCH2510007,03-Oct-25,Office,Office Cost,Office Misc Cost,Unknown,,20000,,V-10-25-029,2025100421503900,Misc Payment,,Debit
+R_2510030,BCH2510008,05-Oct-25,Krishna Kumari,Revenue,Krishnakumari RA,EED Ctg Office,2415000,,MR-10-25-01,,SJIBPLC/SND No. 0000681,Krishnakumari 1st RA,,Credit
+R_2510031,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,9000,,V-10-25-030,202510062285913,Local Sand Bill No. 164 (Small 2 trucks),,Debit
+R_2510032,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,12000,,V-10-25-030,202510062285913,Local Sand Bill No. 183 (Large 1 truck),,Debit
+R_2510033,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,24000,,V-10-25-030,202510062285913,Local Sand Bill No. 104 (Large 2 trucks),,Debit
+R_2510034,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,9000,,V-10-25-030,202510062285913,Local Sand Bill No. 165 (2 trucks),,Debit
+R_2510035,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,12500,,V-10-25-030,202510062285913,Local Sand Bill No. 166 (Large 1 truck),,Debit
+R_2510036,BCH2510009,06-Oct-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,16500,,V-10-25-030,202510062285913,Khoraki,,Debit
+R_2510037,BCH2510010,06-Oct-25,S CUBE Hillcrest,Raw Materials,Cement,Royal Cement,,45500,,V-10-25-036,202510062287105,Cement,,Debit
+R_2510038,BCH2510010,06-Oct-25,S CUBE Hillcrest,Raw Materials,Cement,Royal Cement,,45500,,V-10-25-036,202510062287105,Cement,,Debit
+R_2510039,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,6740,,V-10-25-038,202510062425515,Wood 12 cft(520/-) aam,,Debit
+R_2510040,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,4950,,V-10-25-038,202510062425515,Wood 10cft(370)and bamboo,,Debit
+R_2510041,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,16000,,V-10-25-038,202510062425515,khoreaki (Fazlu),,Debit
+R_2510042,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,10500,,V-10-25-038,202510062425515,khoreaki (Ebrahim),,Debit
+R_2510043,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,1900,,V-10-25-038,202510062425515,Office Lunch,,Debit
+R_2510044,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,29000,,V-10-25-038,202510062425515,Khoraki,,Debit
+R_2510045,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,24500,,V-10-25-038,202510062425515,Khoraki,,Debit
+R_2510046,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,5000,,V-10-25-038,202510062425515,EE Meter,,Debit
+R_2510047,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,1650,,V-10-25-038,202510062425515,C/stop cock,,Debit
+R_2510048,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,35400,,V-10-25-038,202510062425515,Khoraki,,Debit
+R_2510049,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,410,,V-10-25-038,202510062425515,Misc Cost,,Debit
+R_2510050,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,8800,,V-10-25-038,202510062425515,Sand 2 gari(400cft),,Debit
+R_2510051,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,10000,,V-10-25-038,202510062425515,Bricks carrying-8000nos,,Debit
+R_2510052,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,22500,,V-10-25-038,202510062425515,290 Cft Muri Kona @75Tk.,,Debit
+R_2510053,BCH2510011,06-Oct-25,Krishna Kumari,Project Cost,Shutter,Unknown,,18000,,V-10-25-038,202510062425515,Glass,,Debit
+R_2510054,BCH2510012,07-Oct-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,32900,,V-10-25-053,20251072192142,Rebar 400 Kg,,Debit
+R_2510055,BCH2510013,07-Oct-25,CoxTSC,Electric Materials,Electric Materials,Nurul Absar,,15670,,V-10-25-054,20251007077292400,Electric Materials,,Debit
+R_2510056,BCH2510014,07-Oct-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,20000,,V-10-25-055,202510072308488,Mosaic Rubel KKumari Total 20k,,Debit
+R_2510057,BCH2510015,07-Oct-25,CoxTSC,Project Cost,Project Staff Salary,Kader,,12000,,V-10-25-056,202510072339414,Staff Salary Gurd Kader,,Debit
+R_2510058,BCH2510015,07-Oct-25,CoxTSC,Project Cost,Project Staff Salary,Kader,,12000,,V-10-25-056,202510072339414,Staff Salary Gurd Sophia 9Name: Unknown),,Debit
+R_2510059,BCH2510016,08-Oct-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,150000,,V-10-25-058,20251008082169400,Stone,,Debit
+R_2510060,BCH2510017,08-Oct-25,Mahmudabad,Project Cost,Project Misc Cost,Unknown,,3600,,V-10-25-059,202510082170138,Chemical Admixture,,Debit
+R_2510061,BCH2510018,08-Oct-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,136500,,V-10-25-060,202510082172707,Cement,,Debit
+R_2510062,BCH2510019,08-Oct-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 9C,Hasan Murad,100000,,MR-10-25-02,,Cash251001,"SophiaFlat 9C Total 26,00,000 Tk.",,Credit
+R_2510063,BCH2510020,08-Oct-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,100000,,V-10-25-061,496203309963,Flat 7B Payback,,Debit
+R_2510064,BCH2510021,08-Oct-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,30000,,V-10-25-062,202510082257136,Civil Contractor Rubel,,Debit
+R_2510065,BCH2510022,08-Oct-25,Mahmudabad,Grill Workshop,Window Grill,New Amanat Shah,,110000,,V-10-25-063,202510082334471,Mahmudabad Grill Total 110k,,Debit
+R_2510066,BCH2510023,09-Oct-25,S CUBE Hillcrest,Raw Materials,Bricks,Imam Hossain,,89600,,V-10-25-064,202510092269799,Bricks,,Debit
+R_2510067,BCH2510024,09-Oct-25,Office,Office Cost,Previous Dues,Build Aid,,100000,,V-10-25-065,202510092274323,Previous Dues,,Debit
+R_2510068,BCH2510025,09-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,50000,,V-10-25-066,202510092278838,khoraki (Ebrahim),,Debit
+R_2510069,BCH2510025,09-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,37000,,V-10-25-066,202510092278838,khoraki (Fazlu),,Debit
+R_2510070,BCH2510025,09-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,17000,,V-10-25-066,202510092278838,khoraki (Ebrahim),,Debit
+R_2510071,BCH2510025,09-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,2500,,V-10-25-066,202510092278838,EED Misc Cost (Casting),,Debit
+R_2510072,BCH2510025,09-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,3000,,V-10-25-066,202510092278838,"Misc Cost (Nail, Belcha etc)",,Debit
+R_2510073,BCH2510026,09-Oct-25,S CUBE Sophia,Raw Materials,Local Sand,Didar Alam,,19800,,V-10-25-071,20251009092489300,Sand,,Debit
+R_2510074,BCH2510027,09-Oct-25,S CUBE Sophia,Labour Payment,Civil Contractor,Md. Jewel,,26400,,V-10-25-072,202510092490838,Khoraki,,Debit
+R_2510075,BCH2510028,09-Oct-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,102500,,V-10-25-073,202510092271739,Khoraki,,Debit
+R_2510076,BCH2510029,11-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,42680,,V-10-25-074,202510112612906,Stone Bill No. 185,,Debit
+R_2510077,BCH2510030,11-Oct-25,CoxTSC,Raw Materials,Cement,NGS Cement,,102300,,V-10-25-075,2025101112857370,Cement,,Debit
+R_2510078,BCH2510031,12-Oct-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,91800,,V-10-25-076,20251012294139,Bricks,,Debit
+R_2510079,BCH2510032,12-Oct-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,100000,,V-10-25-077,202510122122649,Bricks,,Debit
+R_2510080,BCH2510033,12-Oct-25,Masumia Madrasha,Project Cost,Project BG Extension,Hasnat Corporation,,100000,,V-10-25-078,202510122126700,Masumia BG Extention,,Debit
+R_2510081,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,11500,,V-10-25-079,202510122571001,khoraki (Ebrahim),,Debit
+R_2510082,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,15000,,V-10-25-079,202510122571001,khoraki (Fazlu),,Debit
+R_2510083,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,10000,,V-10-25-079,202510122571001,khoraki Carrying (Ebrahim),,Debit
+R_2510084,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,15000,,V-10-25-079,202510122571001,Mosaic Rubel KKumari Total 35k,,Debit
+R_2510085,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,6000,,V-10-25-079,202510122571001,Plumbing Contractor,,Debit
+R_2510086,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,16500,,V-10-25-079,202510122571001,Water Pump Motor,,Debit
+R_2510087,BCH2510034,12-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,8500,,V-10-25-079,202510122571001,Water Pump Motor,,Debit
+R_2510088,BCH2510035,13-Oct-25,CoxTSC,Project Cost,EED PC,EED AG CoxBazar,,20000,,V-10-25-086,202510132307052,EED Misc Cost AG,,Debit
+R_2510089,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,2000,,V-10-25-087,202510132422212,EED Misc Cost MB Book,,Debit
+R_2510090,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,2500,,V-10-25-087,202510132422212,Water Pipe,,Debit
+R_2510091,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,2000,,V-10-25-087,202510132422212,Misc Cost (Site Donation),,Debit
+R_2510092,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,2000,,V-10-25-087,202510132422212,Water Pump Motor Fitting Materials,,Debit
+R_2510093,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,26000,,V-10-25-087,202510132422212,Khoraki,,Debit
+R_2510094,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,40000,,V-10-25-087,202510132422212,Khoraki,,Debit
+R_2510095,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,10000,,V-10-25-087,202510132422212,Plumbing Contractor,,Debit
+R_2510096,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,1900,,V-10-25-087,202510132422212,SDB Box,,Debit
+R_2510097,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,800,,V-10-25-087,202510132422212,Cement Carrying,,Debit
+R_2510098,BCH2510036,13-Oct-25,Mahmudabad,Project Cost,EED PC,EED Ctg Office,,8400,,V-10-25-087,202510132422212,Sand,,Debit
+R_2510099,BCH2510037,13-Oct-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-10-25-097,20251013132423800,Cement,,Debit
+R_2510100,BCH2510038,14-Oct-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 7A,Nikaruzzaman,100000,,MR-10-25-03,,528620097621,"SophiaFlat 7A Total 71,83,600 Tk.",,Credit
+R_2510101,BCH2510039,14-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,25840,,V-10-25-098,20251014281399,Stone Bill No. 186,,Debit
+R_2510102,BCH2510040,14-Oct-25,Office,Office Cost,Previous Dues,Diamond Cement,,20000,,V-10-25-099,20251014142149600,Previous Dues,,Debit
+R_2510103,BCH2510041,14-Oct-25,S CUBE Sophia,Project Cost,Electric Meter Recharge,BPDB,,5000,,V-10-25-100,202510142321411,Electric Meter,,Debit
+R_2510104,BCH2510041,14-Oct-25,S CUBE Sophia,Project Cost,Electric Meter Recharge,BPDB,,39000,,V-10-25-100,202510142321411,Khoraki,,Debit
+R_2510105,BCH2510041,14-Oct-25,S CUBE Sophia,Project Cost,Electric Meter Recharge,BPDB,,3500,,V-10-25-100,202510142321411,Gear Box Repair,,Debit
+R_2510106,BCH2510041,14-Oct-25,S CUBE Sophia,Project Cost,Electric Meter Recharge,BPDB,,9000,,V-10-25-100,202510142321411,Roof Hoist Motor Repair,,Debit
+R_2510107,BCH2510042,14-Oct-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,15670,,V-10-25-104,202510142323149,Rebar,,Debit
+R_2510108,BCH2510043,14-Oct-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,24150,,V-10-25-105,202510142372661,Plumbing Materials,,Debit
+R_2510109,BCH2510044,14-Oct-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,18500,,V-10-25-106,20251015291066,Khoraki,,Debit
+R_2510110,BCH2510045,15-Oct-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,5000,,V-10-25-107,2025101515792340,Plumber Rabbi Total 5k,,Debit
+R_2510111,BCH2510046,15-Oct-25,Krishna Kumari,Project Cost,EED PC,EED Ex-En Ctg,,45000,,V-10-25-108,202510152185842,EED Misc Cost ExEn AG,,Debit
+R_2510112,BCH2510047,15-Oct-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-10-25-109,202510152287925,Cement,,Debit
+R_2510113,BCH2510048,15-Oct-25,Krishna Kumari,Project Cost,Electric Meter Recharge,BPDB,,13200,,V-10-25-110,202510152343305,Electric Meter,,Debit
+R_2510114,BCH2510048,15-Oct-25,Krishna Kumari,Project Cost,Electric Meter Recharge,BPDB,,5500,,V-10-25-110,202510152343305,Khoraki,,Debit
+R_2510115,BCH2510048,15-Oct-25,Krishna Kumari,Project Cost,Electric Meter Recharge,BPDB,,3000,,V-10-25-110,202510152343305,Gear Box Repair,,Debit
+R_2510116,BCH2510048,15-Oct-25,Krishna Kumari,Project Cost,Electric Meter Recharge,BPDB,,8000,,V-10-25-110,202510152343305,Misc Cost,,Debit
+R_2510117,BCH2510048,15-Oct-25,Krishna Kumari,Project Cost,Electric Meter Recharge,BPDB,,10000,,V-10-25-110,202510152343305,Roof Hoist Motor Repair,,Debit
+R_2510118,BCH2510049,15-Oct-25,CoxTSC,Revenue,CoxTSC RA,Hasnat Corporation,3875000,,MR-10-25-04,,SJIBPLC/ACD No. 0000749,Bill,,Credit
+R_2510119,BCH2510050,15-Oct-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,100000,,V-10-25-115,202510152391168,Grill Supplier Payment Total 300k,,Debit
+R_2510120,BCH2510051,15-Oct-25,CoxTSC,Raw Materials,Rebar,HM Steel Ltd.,,500000,,V-10-25-116,20251015152468800,Rebar,,Debit
+R_2510121,BCH2510052,15-Oct-25,CoxTSC,Raw Materials,Rebar,HM Steel Ltd.,,192000,,V-10-25-117,20251015152470100,Rebar,,Debit
+R_2510122,BCH2510053,15-Oct-25,Mahmudabad,Raw Materials,Rebar,HM Steel Ltd.,,320000,,V-10-25-118,20251015152471100,Rebar,,Debit
+R_2510123,BCH2510054,15-Oct-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 8A,Raisa Sharmin Murtaza,300000,,MR-10-25-05,,OC100-A-0064135,Hillcrest Flat 8A Total 19Lac,,Credit
+R_2510124,BCH2510055,16-Oct-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,300000,,V-10-25-119,202510162167779,Khoraki,,Debit
+R_2510125,BCH2510056,16-Oct-25,CoxTSC,Project Cost,EED PC,Bappa Dutta,,60000,,V-10-25-120,202510162176648,EED PC Bappa 60 (1.5% of 38.75Lac),,Debit
+R_2510126,BCH2510057,16-Oct-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,5000,,V-10-25-121,202510161671721000,Plumber Rabbi Total 10k,,Debit
+R_2510127,BCH2510058,16-Oct-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,101000,,V-10-25-122,202510162174872,Khoraki,,Debit
+R_2510128,BCH2510059,16-Oct-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,100000,,V-10-25-123,689650603703,Flat 7B Payback,,Debit
+R_2510129,BCH2510060,16-Oct-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,100000,,V-10-25-124,202510162225477,Grill Supplier Payment Total 400k,,Debit
+R_2510130,BCH2510061,16-Oct-25,Office,Office Cost,Office Interior Works,Rahat Islam,,30000,,V-10-25-125,202510162227328,Office Interior,,Debit
+R_2510131,BCH2510062,16-Oct-25,Office,Financial Activity,Loan Return,Johir rayhan,,100000,,V-10-25-126,202510162201404,Loan Return,,Debit
+R_2510132,BCH2510063,16-Oct-25,Office,Financial Activity,Loan Return,Tusdid Sabur Tohfa,,100000,,V-10-25-127,202510162203727,Loan Return,,Debit
+R_2510133,BCH2510064,16-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,20000,,V-10-25-128,202510182182412,Khoraki (Fazlu),,Debit
+R_2510134,BCH2510064,16-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,14000,,V-10-25-128,202510182182412,Khoraki Carrying (Fazlu),,Debit
+R_2510135,BCH2510064,16-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,16500,,V-10-25-128,202510182182412,Khoraki (Ibrahim),,Debit
+R_2510136,BCH2510064,16-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,26400,,V-10-25-128,202510182182412,Khoraki,,Debit
+R_2510137,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,25840,,V-10-25-132,202510182572137,Stone (Bill No. 167),,Debit
+R_2510138,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,12500,,V-10-25-132,202510182572137,Sand (Bill No. 187),,Debit
+R_2510139,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,14000,,V-10-25-132,202510182572137,Sand (Bill No. 168),,Debit
+R_2510140,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,24625,,V-10-25-132,202510182572137,Stone (Bill No. 203),,Debit
+R_2510141,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,4500,,V-10-25-132,202510182572137,Sand (Bill No. 169),,Debit
+R_2510142,BCH2510065,18-Oct-25,CoxTSC,Raw Materials,Stone,Faisal Alam,,21340,,V-10-25-132,202510182572137,Stone (Bill No. 209),,Debit
+R_2510143,BCH2510066,18-Oct-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,200000,,V-10-25-138,202510182572388,Bricks,,Debit
+R_2510144,BCH2510067,19-Oct-25,Mahmudabad,Raw Materials,Stone,Unknown,,49400,,V-10-25-139,202510192278560,Stone,,Debit
+R_2510145,BCH2510067,19-Oct-25,Mahmudabad,Raw Materials,Stone,Unknown,,20000,,V-10-25-139,202510192278560,Khoraki,,Debit
+R_2510146,BCH2510067,19-Oct-25,Mahmudabad,Raw Materials,Stone,Unknown,,3600,,V-10-25-139,202510192278560,Mamun Cash in Hand,,Debit
+R_2510147,BCH2510068,19-Oct-25,CoxTSC,Labour Payment,Electric Contractor,Shofiq,,10000,,V-10-25-142,202510192397578,Electric Contractor,,Debit
+R_2510148,BCH2510068,19-Oct-25,CoxTSC,Labour Payment,Electric Contractor,Shofiq,,3500,,V-10-25-142,202510192397578,EED Misc Cost Mamun,,Debit
+R_2510149,BCH2510068,19-Oct-25,CoxTSC,Labour Payment,Electric Contractor,Shofiq,,450,,V-10-25-142,202510192397578,Kader,,Debit
+R_2510150,BCH2510069,19-Oct-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,24200,,V-10-25-145,202510192438311,Rebar,,Debit
+R_2510151,BCH2510070,19-Oct-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 8B,Bibi Hurain,100000,,MR-10-25-06,,Cash251002,"SophiaFlat 8B Total 109,00,000 Tk.",,Credit
+R_2510152,BCH2510071,19-Oct-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Omar Faruque Bablu,,61500,,V-10-25-146,Cash251003,Plumbing and Door Materials,,Debit
+R_2510153,BCH2510072,20-Oct-25,Masumia Madrasha,Raw Materials,Rebar,Sayed Traders,,30000,,V-10-25-147,202510202111928,Rebar,,Debit
+R_2510154,BCH2510073,20-Oct-25,Masumia Madrasha,Project Cost,Project BG Extension,Hasnat Corporation,,300000,,V-10-25-148,202510202150141,BG Extension,,Debit
+R_2510155,BCH2510074,20-Oct-25,Masumia Madrasha,Project Cost,Project BG Extension,Hasnat Corporation,,132000,,V-10-25-149,202510202150947,BG Extension,,Debit
+R_2510156,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,22000,,V-10-25-150,202510202308079,Khoraki (Fazlu),,Debit
+R_2510157,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,16000,,V-10-25-150,202510202308079,Khoraki (Ibrahim),,Debit
+R_2510158,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,39000,,V-10-25-150,202510202308079,Khoraki,,Debit
+R_2510159,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,36000,,V-10-25-150,202510202308079,Khoraki,,Debit
+R_2510160,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,25200,,V-10-25-150,202510202308079,Khoraki,,Debit
+R_2510161,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,30000,,V-10-25-150,202510202308079,Mosaic Rubel KKumari Total 65k,,Debit
+R_2510162,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,43500,,V-10-25-150,202510202308079,Shutter Materials,,Debit
+R_2510163,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,7000,,V-10-25-150,202510202308079,Housekeeping (Basement),,Debit
+R_2510164,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,1790,,V-10-25-150,202510202308079,Cement Unloading,,Debit
+R_2510165,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2540,,V-10-25-150,202510202308079,Light Wire Lock,,Debit
+R_2510166,BCH2510075,20-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,3600,,V-10-25-150,202510202308079,Rebar (Ring for Railing),,Debit
+R_2510167,BCH2510076,21-Oct-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-10-25-161,20251021212301700,Cement,,Debit
+R_2510168,BCH2510077,21-Oct-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,22000,,V-10-25-162,202510212303504,Khoraki,,Debit
+R_2510169,BCH2510078,21-Oct-25,Office,Office Cost,Office Interior Works,Rahat Islam,,30000,,V-10-25-163,202510212304538,Office Interior,,Debit
+R_2510170,BCH2510079,21-Oct-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,100000,,V-10-25-164,202510212305942,Bricks,,Debit
+R_2510171,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,15000,,V-10-25-165,202510222328245,Hillcreast Electric Contractor Total 15k,,Debit
+R_2510172,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,10000,,V-10-25-165,202510222328245,Canopy Angle Grill Workshop,,Debit
+R_2510173,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,8500,,V-10-25-165,202510222328245,Grill,,Debit
+R_2510174,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,4500,,V-10-25-165,202510222328245,Holepass,,Debit
+R_2510175,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,4500,,V-10-25-165,202510222328245,Holepass,,Debit
+R_2510176,BCH2510080,22-Oct-25,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rahman,,17000,,V-10-25-165,202510222328245,Canopy Tin,,Debit
+R_2510177,BCH2510081,23-Oct-25,Office,Office Cost,Previous Dues,Mohsin Reza,,50000,,V-10-25-171,20251023284908,Previous Dues,,Debit
+R_2510178,BCH2510082,23-Oct-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,60500,,V-10-25-172,202510232361592,Khoraki,,Debit
+R_2510179,BCH2510083,23-Oct-25,Office,Office Cost,Previous Dues,Moin Shahriar,,25000,,V-10-25-173,202510232364264,Previous Dues,,Debit
+R_2510180,BCH2510084,23-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,20000,,V-10-25-174,202510232366680,Khoraki Contractor Fazlu,,Debit
+R_2510181,BCH2510084,23-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,10000,,V-10-25-174,202510232366680,Khoraki Contractor Ibrahim,,Debit
+R_2510182,BCH2510084,23-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,18600,,V-10-25-174,202510232366680,Contractor Jewel,,Debit
+R_2510183,BCH2510085,25-Oct-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,200000,,V-10-25-177,202510252579877,Bricks,,Debit
+R_2510184,BCH2510086,25-Oct-25,Krishna Kumari,Mosaic Materials,Mosaic Materials,Fasion Mosaic,,189400,,V-10-25-178,20251025252710200,Mosaic Materials,,Debit
+R_2510185,BCH2510087,25-Oct-25,Krishna Kumari,Raw Materials,Local Sand,Unknown,,6500,,V-10-25-179,202510252712677,Sand,,Debit
+R_2510186,BCH2510087,25-Oct-25,Krishna Kumari,Raw Materials,Local Sand,Unknown,,8500,,V-10-25-179,202510252712677,100 Cft Muri Kona @85Tk.,,Debit
+R_2510187,BCH2510088,26-Oct-25,Mahmudabad,Revenue,Mahmudabad RA,Brother's Sydicate,1910250,,MR-10-25-07,,AC50-A-0095510,Mahmudabad 1st RA,,Credit
+R_2510188,BCH2510089,26-Oct-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3A,Md. Rashed Hossen,250000,,MR-10-25-08,,SB8126566,Hillcrest Flat 3A Total 35Lac,,Credit
+R_2510189,BCH2510090,26-Oct-25,Krishna Kumari,Raw Materials,Rebar,Steel Plus,,24750,,V-10-25-181,202510262269063,Rebar,,Debit
+R_2510190,BCH2510090,26-Oct-25,Krishna Kumari,Raw Materials,Rebar,Steel Plus,,165000,,V-10-25-181,202510262269063,Rebar,,Debit
+R_2510191,BCH2510091,26-Oct-25,Mahmudabad,Raw Materials,Stone,Mahdiya Trading,,138645,,V-10-25-183,20251026262486200,Stone,,Debit
+R_2510192,BCH2510092,26-Oct-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,24600,,V-10-25-184,202510262481253,Rebar,,Debit
+R_2510193,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,9000,,V-10-25-185,202510262479753,Mosaic Material Carrying,,Debit
+R_2510194,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,3500,,V-10-25-185,202510262479753,Electric Meter,,Debit
+R_2510195,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,2000,,V-10-25-185,202510262479753,Electric Meter,,Debit
+R_2510196,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,2000,,V-10-25-185,202510262479753,Electric Meter,,Debit
+R_2510197,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,3500,,V-10-25-185,202510262479753,Security Guard,,Debit
+R_2510198,BCH2510093,26-Oct-25,Krishna Kumari,Project Cost,Carrying & Unloading,Unknown,,7000,,V-10-25-185,202510262479753,Sand Carrying,,Debit
+R_2510199,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,46500,,V-10-25-191,202510272250483,Khoraki,,Debit
+R_2510200,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,27000,,V-10-25-191,202510272250483,Khoraki,,Debit
+R_2510201,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,16800,,V-10-25-191,202510272250483,Khoraki Jewel,,Debit
+R_2510202,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,15000,,V-10-25-191,202510272250483,Khoraki Contractor Fazlu,,Debit
+R_2510203,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,16000,,V-10-25-191,202510272250483,Khoraki Contractor Ibrahim,,Debit
+R_2510204,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10000,,V-10-25-191,202510272250483,Mosaic Rubel KKumari Total 75k,,Debit
+R_2510205,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,1050,,V-10-25-191,202510272250483,Office Nasta & Printing,,Debit
+R_2510206,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2200,,V-10-25-191,202510272250483,Safety Chot,,Debit
+R_2510207,BCH2510094,27-Oct-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10000,,V-10-25-191,202510272250483,Tiles Kobir Sophia Total 20k,,Debit
+R_2510208,BCH2510095,27-Oct-25,Office,Office Cost,Office Interior Works,Rahat Islam,,30000,,V-10-25-200,202510272252255,Office Interior,,Debit
+R_2510209,BCH2510096,27-Oct-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,21500,,V-10-25-201,202510272347589,Khoraki,,Debit
+R_2510210,BCH2510097,28-Oct-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-10-25-202,20251028290972,Cement,,Debit
+R_2510211,BCH2510098,28-Oct-25,Mahmudabad,Grill Workshop,Window Grill,New Amanat Shah,,220000,,V-10-25-203,202510282327146,Mahmudabad Grill Total 330k,,Debit
+R_2510212,BCH2510099,28-Oct-25,Krishna Kumari,Project Cost,EED PC,Biddut Dey,,30000,,V-10-25-204,202510282329389,PC SAE Biddut,,Debit
+R_2510213,BCH2510099,28-Oct-25,Krishna Kumari,Project Cost,EED PC,Biddut Dey,,30000,,V-10-25-204,202510282329389,Sub Assistant Engineer Akash,,Debit
+R_2510214,BCH2510099,28-Oct-25,Krishna Kumari,Project Cost,EED PC,Biddut Dey,,15000,,V-10-25-204,202510282329389,Assistant Engineer Satta Babu,,Debit
+R_2510215,BCH2510099,28-Oct-25,Krishna Kumari,Project Cost,EED PC,Biddut Dey,,15000,,V-10-25-204,202510282329389,PC AE Khairul,,Debit
+R_2510216,BCH2510100,29-Oct-25,CoxTSC,Raw Materials,Cement,Shah Cement,,115000,,V-10-25-208,202510292124590,Cement,,Debit
+R_2510217,BCH2510100,29-Oct-25,CoxTSC,Raw Materials,Cement,Shah Cement,,92000,,V-10-25-208,202510292124590,Cement,,Debit
+R_2510218,BCH2510101,29-Oct-25,CoxTSC,Raw Materials,Cement,Unknown,,10200,,V-10-25-210,202510292125660,Cement,,Debit
+R_2510219,BCH2510102,29-Oct-25,Masumia Madrasha,Raw Materials,Cement,Sayed Traders,,7810,,V-10-25-211,202510292130691,Cement,,Debit
+R_2510220,BCH2510103,29-Oct-25,Office,Financial Activity,Loan Given,Mahbubur Rashid,,150000,,V-10-25-212,202510292172271,Loan to Dr. Ashiq,,Debit
+R_2510221,BCH2510104,29-Oct-25,Office,Financial Activity,Loan Payback,Mahbubur Rashid,75000,,MR-10-25-09,,530217240411,Loan Return from Dr. Ashiq,,Credit
+R_2510222,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,500,,V-10-25-213,202510292403076,EED Misc Cost Mamun,,Debit
+R_2510223,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,1600,,V-10-25-213,202510292403076,Daily Labour,,Debit
+R_2510224,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,3270,,V-10-25-213,202510292403076,Sanitary Materials,,Debit
+R_2510225,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,14000,,V-10-25-213,202510292403076,Plumber Rabbi Total 24k,,Debit
+R_2510226,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,45630,,V-10-25-213,202510292403076,Stone,,Debit
+R_2510227,BCH2510105,29-Oct-25,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,5000,,V-10-25-213,202510292403076,Sub Assistant Engineer Akash,,Debit
+R_2510228,BCH2510106,29-Oct-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 9A,Bibi Arjan,600000,,MR-10-25-10,,SB No. 1305259,Hillcrest Flat 9A Total 18 Lac,,Credit
+R_2510229,BCH2510107,30-Oct-25,Office,Office Cost,Previous Dues,S CUBE UCB,,100000,,V-10-25-219,202510302200202,Previous Dues,,Debit
+R_2510230,BCH2510108,30-Oct-25,S CUBE Sophia,Project Cost,Donation,DKKS,,15000,,V-10-25-220,202510302201420,Donation For Oct 2025 Total 45k,,Debit
+R_2510231,BCH2510109,30-Oct-25,S CUBE Hillcrest,Grill Workshop,Main Gate,Rustam Ali Suman,,30500,,V-10-25-221,202510302205009,Hillcrest Gate,,Debit
+R_2510232,BCH2510110,30-Oct-25,Office,Office Cost,Office Rent,Tahera Begum,,33000,,V-10-25-222,202510302497990,Office Rent Oct 2025,,Debit
+R_2510233,BCH2510110,30-Oct-25,Office,Office Cost,Office Rent,Tahera Begum,,5000,,V-10-25-222,202510302497990,Meter Card,,Debit
+R_2510234,BCH2510110,30-Oct-25,Office,Office Cost,Office Rent,Tahera Begum,,500,,V-10-25-222,202510302497990,Nails,,Debit
+R_2510235,BCH2510111,30-Oct-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,92000,,V-10-25-225,202510302202961,Bricks,,Debit
+R_2510236,BCH2510111,30-Oct-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,90000,,V-10-25-225,202510302202961,Khoraki,,Debit
+R_2510237,BCH2510112,30-Oct-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,250000,,MR-10-25-11,,Cash251004,Hillcrest Flat 3B Total 35Lac,,Credit
+R_2510238,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,15000,,V-10-25-227,Cash251005,Khoraki Contractor Ibrahim,,Debit
+R_2510239,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,13000,,V-10-25-227,Cash251005,Khoraki Contractor Fazlu,,Debit
+R_2510240,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,16200,,V-10-25-227,Cash251005,Khoraki Jewel,,Debit
+R_2510241,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,4000,,V-10-25-227,Cash251005,GI Wire,,Debit
+R_2510242,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,3000,,V-10-25-227,Cash251005,Misc Cost Machine Carrying,,Debit
+R_2510243,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,2200,,V-10-25-227,Cash251005,Office Misc Cost Wifi Bill and Others,,Debit
+R_2510244,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,6600,,V-10-25-227,Cash251005,Sand,,Debit
+R_2510245,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,10000,,V-10-25-227,Cash251005,Electric Contractor Khoraki,,Debit
+R_2510246,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,50000,,V-10-25-227,Cash251005,Khoraki Contractor Ibrahim,,Debit
+R_2510247,BCH2510113,30-Oct-25,Mahmudabad,Labour Payment,Civil Contractor,Ebrahim,,130000,,V-10-25-227,Cash251005,Khoraki Contractor Fazlu,,Debit
+R_2511001,BCH2511001,01-Nov-25,Mahmudabad,Grill Workshop,Window Grill,New Amanat Shah,,9000,,V-11-25-001,202511012719666,Mahmudabad Grill Total 339k,,Debit
+R_2511002,BCH2511002,01-Nov-25,CoxTSC,Door & Door Frame,Door Frame,Shamsul Alam,,50000,,V-11-25-002,202511012733986,Door Frame,,Debit
+R_2511003,BCH2511003,01-Nov-25,S CUBE Hillcrest,Raw Materials,Rebar,Steel Plus,,270950,,V-11-25-003,202511012732046,Rebar,,Debit
+R_2511004,BCH2511004,01-Nov-25,Office,Office Cost,Office Interior Works,Rahat Islam,,30000,,V-11-25-004,202511012735958,Office Interior,,Debit
+R_2511005,BCH2511005,02-Nov-25,Krishna Kumari,Project Cost,Shutter,Unknown,,34500,,V-11-25-005,202511022128486,Shutter Materials,,Debit
+R_2511006,BCH2511006,03-Nov-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,25350,,V-11-25-006,202511032124818,Rebar,,Debit
+R_2511007,BCH2511007,03-Nov-25,S CUBE Sophia,Plumbing Materials,Plumbing Materials,Unknown,,33500,,V-11-25-007,202511032246454,Plumbing Materials,,Debit
+R_2511008,BCH2511008,03-Nov-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-11-25-008,2025103032247610,Cement,,Debit
+R_2511009,BCH2511009,03-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-009,202511032251903,Khoraki,,Debit
+R_2511010,BCH2511010,03-Nov-25,Masumia Madrasha,Project Cost,EED PC,EED AG CoxBazar,,14000,,V-11-25-010,202511032291003,EED Misc Cost,,Debit
+R_2511011,BCH2511010,03-Nov-25,Masumia Madrasha,Project Cost,EED PC,EED AG CoxBazar,,10000,,V-11-25-010,202511032291003,EED Misc Cost (Revise),,Debit
+R_2511012,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,44500,,V-11-25-012,202511032425206,Khoraki Contractor Rubel,,Debit
+R_2511013,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,12000,,V-11-25-012,202511032425206,Khoraki Contractor Ibrahim,,Debit
+R_2511014,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,17000,,V-11-25-012,202511032425206,Khoraki Contractor Fazlu,,Debit
+R_2511015,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10500,,V-11-25-012,202511032425206,Khoraki Contractor Fazlu (Carrying),,Debit
+R_2511016,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,6600,,V-11-25-012,202511032425206,Khoraki Jewel,,Debit
+R_2511017,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,15000,,V-11-25-012,202511032425206,Mosaic Rubel KKumari Total 90k,,Debit
+R_2511018,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10500,,V-11-25-012,202511032425206,Mosaic Rubel KKumari Total 100.5k (Carrying),,Debit
+R_2511019,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,6600,,V-11-25-012,202511032425206,Sand,,Debit
+R_2511020,BCH2511011,03-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,3800,,V-11-25-012,202511032425206,Office Misc Cost,,Debit
+R_2511021,BCH2511012,04-Nov-25,Mahmudabad,Mosaic Materials,Mosaic Materials,Hasnat Corporation,,124000,,V-11-25-021,202511042194373,Mosaic Materials,,Debit
+R_2511022,BCH2511013,04-Nov-25,Mahmudabad,Raw Materials,Stone,Unknown,,48000,,V-11-25-022,202511042195882,Stone,,Debit
+R_2511023,BCH2511013,04-Nov-25,Mahmudabad,Raw Materials,Stone,Unknown,,27000,,V-11-25-022,202511042195882,Stone,,Debit
+R_2511024,BCH2511014,04-Nov-25,S CUBE Hillcrest,Raw Materials,Cement,Shah Cement,,90000,,V-11-25-024,20251042197745,Cement,,Debit
+R_2511025,BCH2511015,04-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,39500,,V-11-25-025,202511042319527,Civil Contractor Rubel Total 418.0K,,Debit
+R_2511026,BCH2511015,04-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,8500,,V-11-25-025,202511042319527,Mosaic Materials Carrying,,Debit
+R_2511027,BCH2511015,04-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,8000,,V-11-25-025,202511042319527,Mosaic Rubel KKumari Total 108.5k (Carrying),,Debit
+R_2511028,BCH2511015,04-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,7700,,V-11-25-025,202511042319527,Electric Materials,,Debit
+R_2511029,BCH2511016,05-Nov-25,S CUBE Hillcrest,Raw Materials,Brick Chips,Unknown,,137500,,V-11-25-029,202511052189854,Brick Chips,,Debit
+R_2511030,BCH2511016,05-Nov-25,S CUBE Hillcrest,Raw Materials,Brick Chips,Unknown,,7500,,V-11-25-029,202511052189854,Stone,,Debit
+R_2511031,BCH2511017,05-Nov-25,S CUBE Sophia,Labour Payment,Tiles Contractor,Kobir,,12000,,V-11-25-031,202511052192407,Tiles Kobir Sophia Total 32k,,Debit
+R_2511032,BCH2511018,05-Nov-25,S CUBE Sophia,Labour Payment,Plumbing Contractor,Biplob,,20000,,V-11-25-032,202511052194885,Khoraki Plumbing Contractor,,Debit
+R_2511033,BCH2511019,05-Nov-25,Mahmudabad,Plumbing Materials,Plumbing Materials,Unknown,,55000,,V-11-25-033,202511052196322,Plumbing Materials,,Debit
+R_2511034,BCH2511020,05-Nov-25,Masumia Madrasha,Raw Materials,Rebar,HM Steel Ltd.,,500000,,V-11-25-034,20251105052654000,Rebar,,Debit
+R_2511035,BCH2511021,05-Nov-25,Masumia Madrasha,Raw Materials,Rebar,HM Steel Ltd.,,164500,,V-11-25-035,20251105052656000,Rebar,,Debit
+R_2511036,BCH2511022,05-Nov-25,Masumia Madrasha,Revenue,Masumia Madrasha RA,Hasnat Corporation,2591000,,MR-11-25-01,,SJIBPLC/ACD No. 0000768,Bill,,Credit
+R_2511037,BCH2511023,05-Nov-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 3A,Azizul Hoque,100000,,MR-11-25-02,,SB1579802,"SophiaFlat 3A Total 71,00,000 Tk.",,Credit
+R_2511038,BCH2511024,06-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,300000,,V-11-25-036,202511062140561,Khoraki,,Debit
+R_2511039,BCH2511025,06-Nov-25,Masumia Madrasha,Project Cost,EED PC,Bappa Dutta,,40000,,V-11-25-037,202511062141533,EED Misc Cost Bappa,,Debit
+R_2511040,BCH2511026,06-Nov-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,100000,,V-11-25-038,202511062204820,Grill Supplier Payment Total 500k,,Debit
+R_2511041,BCH2511027,06-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,24000,,V-11-25-039,202511062205527,Khoraki,,Debit
+R_2511042,BCH2511027,06-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,70000,,V-11-25-039,202511062205527,Khoraki,,Debit
+R_2511043,BCH2511028,06-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Zasim Uddin,,15600,,V-11-25-041,202511062207073,Brick Chips,,Debit
+R_2511044,BCH2511029,06-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,4000,,V-11-25-042,202511062210691,Unloading (Cement),,Debit
+R_2511045,BCH2511029,06-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,2000,,V-11-25-042,202511062210691,Electric Meter,,Debit
+R_2511046,BCH2511029,06-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,2150,,V-11-25-042,202511062210691,TA DA Mamun,,Debit
+R_2511047,BCH2511029,06-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,1660,,V-11-25-042,202511062210691,Plumbing Materials,,Debit
+R_2511048,BCH2511029,06-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Unknown,,2000,,V-11-25-042,202511062210691,Grill Door Shutter,,Debit
+R_2511049,BCH2511030,06-Nov-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,46180,,V-11-25-047,202511062307386,Rebar,,Debit
+R_2511050,BCH2511031,06-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,48000,,V-11-25-048,202511062367640,Civil Contractor Rubel Total 466.0K,,Debit
+R_2511051,BCH2511031,06-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,33600,,V-11-25-048,202511062367640,Sand,,Debit
+R_2511052,BCH2511031,06-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Rubel,,25000,,V-11-25-048,202511062367640,Donation,,Debit
+R_2511053,BCH2511032,06-Nov-25,Office,Office Cost,Office Interior Works,Rahat Islam,,30000,,V-11-25-051,202511062389742,Office Interior,,Debit
+R_2511054,BCH2511033,06-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Md. Shobuz,,15000,,V-11-25-052,20251106067388600,Khoraki Total 15k,,Debit
+R_2511055,BCH2511034,07-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-11-25-053,202511082122150,Khoraki,,Debit
+R_2511056,BCH2511035,07-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,18000,,V-11-25-054,202511082769354,Khoraki Contractor Fazlu,,Debit
+R_2511057,BCH2511035,07-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,15000,,V-11-25-054,202511082769354,Khoraki Contractor Ibrahim,,Debit
+R_2511058,BCH2511035,07-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,20900,,V-11-25-054,202511082769354,Mosaic Materials (Glass),,Debit
+R_2511059,BCH2511036,08-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Faisal Alam,,16200,,V-11-25-057,202511082770187,Brick Chips,,Debit
+R_2511060,BCH2511036,08-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Faisal Alam,,23260,,V-11-25-057,202511082770187,Stone-Sand,,Debit
+R_2511061,BCH2511036,08-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Faisal Alam,,25200,,V-11-25-057,202511082770187,Sand,,Debit
+R_2511062,BCH2511036,08-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Faisal Alam,,4500,,V-11-25-057,202511082770187,Sand,,Debit
+R_2511063,BCH2511036,08-Nov-25,Masumia Madrasha,Raw Materials,Brick Chips,Faisal Alam,,9800,,V-11-25-057,202511082770187,Khoraki Electric Contractor Rohomot,,Debit
+R_2511064,BCH2511037,08-Nov-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,50000,,V-11-25-062,202511082770888,Bricks,,Debit
+R_2511065,BCH2511038,09-Nov-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-11-25-063,202511092109789,Cement,,Debit
+R_2511066,BCH2511039,09-Nov-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,51000,,V-11-25-064,202511092111356,Bricks,,Debit
+R_2511067,BCH2511040,09-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5B,Md. Shakhawat Hossain,1500000,,MR-11-25-03,,BI25-A-0538253,Hillcrest Flat 5B Total 31Lac,,Credit
+R_2511068,BCH2511041,10-Nov-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,9000,,V-11-25-065,202511102110363,Bricks,,Debit
+R_2511069,BCH2511042,10-Nov-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,50000,,V-11-25-066,202511102111914,Grill Supplier Payment Total 550k,,Debit
+R_2511070,BCH2511043,10-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,26000,,V-11-25-067,202511102112744,Khoraki,,Debit
+R_2511071,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,52500,,V-11-25-068,202511102115116,Khoraki Contractor Rubel,,Debit
+R_2511072,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,12000,,V-11-25-068,202511102115116,Mosaic Rubel KKumari Total 120.5k,,Debit
+R_2511073,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2565,,V-11-25-068,202511102115116,Rebar Unloading,,Debit
+R_2511074,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,3000,,V-11-25-068,202511102115116,Meter Card,,Debit
+R_2511075,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2880,,V-11-25-068,202511102115116,"Chemial-1200, Nails-1070, Bucket-510",,Debit
+R_2511076,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,13200,,V-11-25-068,202511102115116,Sand,,Debit
+R_2511077,BCH2511044,10-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10500,,V-11-25-068,202511102115116,Tiles Carrying,,Debit
+R_2511078,BCH2511045,10-Nov-25,S CUBE Hillcrest,Revenue Refund,Flat Revenue Refund,Masudul Hoque,,300000,,V-11-25-075,202511102116860,Flat Payback,,Debit
+R_2511079,BCH2511046,10-Nov-25,S CUBE Hillcrest,Revenue Refund,Flat Revenue Refund,Masudul Hoque,,300000,,V-11-25-076,202511102122372,Flat Payback,,Debit
+R_2511080,BCH2511047,10-Nov-25,S CUBE Sophia,Labour Payment,Civil Contractor,Redwanul Islam Rayhan,,6000,,V-11-25-077,20251110107438500,Civil Contractor Redwan Total 6k,,Debit
+R_2511081,BCH2511048,11-Nov-25,Masumia Madrasha,Project Cost,Carrying & Unloading,Mostafizur Rahman,,5500,,V-11-25-078,20251111117474500,Extra Truck Rent,,Debit
+R_2511082,BCH2511049,11-Nov-25,S CUBE Hillcrest,Revenue Refund,Flat Revenue Refund,Masudul Hoque,,300000,,V-11-25-079,202511112475141,Flat Payback,,Debit
+R_2511083,BCH2511050,11-Nov-25,S CUBE Hillcrest,Revenue Refund,Flat Revenue Refund,Masudul Hoque,,300000,,V-11-25-080,202511112479022,Flat Payback,,Debit
+R_2511084,BCH2511051,12-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-081,202511122201538,Khoraki,,Debit
+R_2511085,BCH2511052,12-Nov-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-11-25-082,20251112122216600,Cement,,Debit
+R_2511086,BCH2511053,12-Nov-25,S CUBE Sophia,Labour Payment,Tiles Contractor,Kobir,,15600,,V-11-25-083,202511122219127,Tiles Kobir Sophia Total 47.6k,,Debit
+R_2511087,BCH2511054,12-Nov-25,Office,Office Cost,Office Misc Cost,Forkan Habib,,5000,,V-11-25-084,202511127221423,n8n Automation Consultancy Total 40k,,Debit
+R_2511088,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,10000,,V-11-25-085,202511132185364,Media Payment Islam Total 30k,,Debit
+R_2511089,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,600,,V-11-25-085,202511132185364,Khoraki Mosaic Contractor Rubel,,Debit
+R_2511090,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,500,,V-11-25-085,202511132185364,Rebar Unloading,,Debit
+R_2511091,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,5000,,V-11-25-085,202511132185364,Meter Card,,Debit
+R_2511092,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,10000,,V-11-25-085,202511132185364,Khoraki Contractor Rabbi,,Debit
+R_2511093,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,950,,V-11-25-085,202511132185364,Misc Cost,,Debit
+R_2511094,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,400,,V-11-25-085,202511132185364,Lock,,Debit
+R_2511095,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,12000,,V-11-25-085,202511132185364,Salary Kader,,Debit
+R_2511096,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,7000,,V-11-25-085,202511132185364,Salary Gurd,,Debit
+R_2511097,BCH2511055,13-Nov-25,S CUBE Islam,Project Cost,Media Payment,Md. Younus,,550,,V-11-25-085,202511132185364,Tiles Carrying,,Debit
+R_2511098,BCH2511056,13-Nov-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,300000,,V-11-25-095,20251113132395000,Stone,,Debit
+R_2511099,BCH2511057,13-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,30000,,V-11-25-096,202511132396024,Khoraki Contractor Rubel,,Debit
+R_2511100,BCH2511057,13-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,14000,,V-11-25-096,202511132396024,Khoraki Mosaic Contractor Rubel,,Debit
+R_2511101,BCH2511057,13-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,25000,,V-11-25-096,202511132396024,Salary Kader,,Debit
+R_2511102,BCH2511057,13-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,11350,,V-11-25-096,202511132396024,Salary Gurd,,Debit
+R_2511103,BCH2511057,13-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,1150,,V-11-25-096,202511132396024,Tiles Carrying,,Debit
+R_2511104,BCH2511058,13-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,67000,,V-11-25-101,202511132182472,Civil Contractor,,Debit
+R_2511105,BCH2511059,14-Nov-25,S CUBE Sophia,Labour Payment,Civil Contractor,Redwanul Islam Rayhan,,5000,,V-11-25-102,20251115147170000,Civil Contractor Redwan Total 11k,,Debit
+R_2511106,BCH2511060,16-Nov-25,Mahmudabad,Project Cost,Project Staff Salary,Sunny,,7000,,V-11-25-103,202511162287993,Guard,,Debit
+R_2511107,BCH2511060,16-Nov-25,Mahmudabad,Project Cost,Project Staff Salary,Sunny,,10000,,V-11-25-103,202511162287993,Guard,,Debit
+R_2511108,BCH2511060,16-Nov-25,Mahmudabad,Project Cost,Project Staff Salary,Sunny,,4000,,V-11-25-103,202511162287993,Guard,,Debit
+R_2511109,BCH2511060,16-Nov-25,Mahmudabad,Project Cost,Project Staff Salary,Sunny,,6000,,V-11-25-103,202511162287993,Office Peon,,Debit
+R_2511110,BCH2511061,17-Nov-25,S CUBE Sophia,Raw Materials,Cement,NGS Cement,,45000,,V-11-25-107,2025111717289460,Cement,,Debit
+R_2511111,BCH2511062,17-Nov-25,CoxTSC,Door & Door Frame,Door Frame,Shamsul Alam,,50000,,V-11-25-108,20251117293599,Door Frame,,Debit
+R_2511112,BCH2511063,17-Nov-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,300000,,V-11-25-109,20251117172116300,Stone,,Debit
+R_2511113,BCH2511064,17-Nov-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,80000,,V-11-25-110,202511172116975,Bricks,,Debit
+R_2511114,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,70000,,V-11-25-111,205011172293917,Khoraki Contractor Rubel,,Debit
+R_2511115,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,16000,,V-11-25-111,205011172293917,Khoraki Contractor Fazlu,,Debit
+R_2511116,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,10000,,V-11-25-111,205011172293917,Khoraki Contractor Ebrahim,,Debit
+R_2511117,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,14000,,V-11-25-111,205011172293917,Khoraki Contractor Rubel,,Debit
+R_2511118,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,1950,,V-11-25-111,205011172293917,Daily Labour,,Debit
+R_2511119,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2400,,V-11-25-111,205011172293917,Rabish Removal,,Debit
+R_2511120,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,4000,,V-11-25-111,205011172293917,Assistant Engineer Satta Babu,,Debit
+R_2511121,BCH2511065,17-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,2000,,V-11-25-111,205011172293917,Bill Type,,Debit
+R_2511122,BCH2511066,17-Nov-25,S CUBE Sophia,Labour Payment,Civil Contractor,Redwanul Islam Rayhan,,7500,,V-11-25-119,2025111717296470,Civil Contractor Redwan Total 18.5,,Debit
+R_2511123,BCH2511067,17-Nov-25,S CUBE Sophia,Labour Payment,Plumbing Contractor,Biplob,,8500,,V-11-25-120,202511172297760,Khoraki Plumbing Contractor,,Debit
+R_2511124,BCH2511068,17-Nov-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,14500,,V-11-25-121,202511172299376,Mosaic Rubel KKumari Total 135k,,Debit
+R_2511125,BCH2511069,18-Nov-25,Mahmudabad,Project Cost,EED PC,EED Ex-En Ctg,,36000,,V-11-25-122,20251118268872,Ex-En 1.9% 36k,,Debit
+R_2511126,BCH2511070,18-Nov-25,CoxTSC,Plumbing Materials,Plumbing Materials,K M Trading,,164421,,V-11-25-123,20251118278232,CoxTSC Plumbing Materials,,Debit
+R_2511127,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,34500,,V-11-25-124,202511182154037,Khoraki,,Debit
+R_2511128,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-124,202511182154037,Payment from 48k Brick Contract,,Debit
+R_2511129,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-124,202511182154037,Payment from 48k Brick Contract,,Debit
+R_2511130,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-124,202511182154037,Masumia Door Frame Total 50k,,Debit
+R_2511131,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-11-25-124,202511182154037,Masumia Grill,,Debit
+R_2511132,BCH2511071,18-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,10000,,V-11-25-124,202511182154037,Masumia Revise Advance,,Debit
+R_2511133,BCH2511072,18-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 7B,Kazi Md Adel,500000,,MR-11-25-04,,TBL/SBD No. B 4647641,Hillcrest Flat 7B Total 20Lac,,Credit
+R_2511134,BCH2511073,18-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 7B,Kazi Md Adel,200000,,MR-11-25-05,,CA 1830060,Hillcrest Flat 7B Total 22Lac,,Credit
+R_2511135,BCH2511074,18-Nov-25,Krishna Kumari,Tiles Materials,Tiles Materials,Karnafully Agency,,351600,,V-11-25-130,Cash251101,Tiles Materials (Krishnakumari),,Debit
+R_2511136,BCH2511075,18-Nov-25,Krishna Kumari,Raw Materials,Rebar,Steel Plus,,39280,,V-11-25-131,202511182256644,Rebar,,Debit
+R_2511137,BCH2511076,19-Nov-25,Office,Financial Activity,Loan Received,Tusdid Sabur Tohfa,443000,,MR-11-25-06,,Cash251102,Loan To S CUBE from Tohfa Total (4.53+4.43),,Credit
+R_2511138,BCH2511077,19-Nov-25,CoxTSC,Project Cost,Project Misc Cost,M A Hasnat,,443000,,V-11-25-132,Cash251103,Previous Dues,,Debit
+R_2511139,BCH2511078,19-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,250000,,MR-11-25-07,,OBL/SB A5465608,Hillcrest Flat 3B Total 37.5Lac,,Credit
+R_2511140,BCH2511078,19-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,250000,,MR-11-25-07,,OBL/SB A5465608,Hillcrest Flat 3A Total 37.5Lac,,Credit
+R_2511141,BCH2511079,19-Nov-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,477280,,MR-11-25-09,,Cash251104,"Hillcrest Flat 5A Total 28,84,880 Tk.",,Credit
+R_2511142,BCH2511080,19-Nov-25,Mahmudabad,Tiles Materials,Tiles Materials,Karnafully Agency,,477280,,V-11-25-133,Cash251105,Tiles Materials (Mahmudabad),,Debit
+R_2511143,BCH2511081,19-Nov-25,CoxTSC,Raw Materials,Rebar,Akhi Enterprise,,123700,,V-11-25-134,202511192149707,Rebar,,Debit
+R_2511144,BCH2511082,19-Nov-25,Masumia Madrasha,Electric Materials,Electric Materials,Lighting Gallery,,10750,,V-11-25-135,202511192151298,Electric Materials,,Debit
+R_2511145,BCH2511083,19-Nov-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-11-25-136,202511092175181,Cement,,Debit
+R_2511146,BCH2511084,19-Nov-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-11-25-137,20251119192176200,Cement,,Debit
+R_2511147,BCH2511085,19-Nov-25,Office,Financial Activity,Loan Given,M A Hasnat,,10000,,V-11-25-138,202511092230411,Loan,,Debit
+R_2511148,BCH2511086,19-Nov-25,S CUBE Hillcrest,Project Cost,Media Payment,Alamgir Shipon,,10000,,V-11-25-139,20251119197617000,3A-3B Flat Media Payment,,Debit
+R_2511149,BCH2511087,20-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,68000,,V-11-25-140,202511202192690,Civil Contractor,,Debit
+R_2511150,BCH2511088,20-Nov-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,8400,,V-11-25-141,202511202243233,Local Sand,,Debit
+R_2511151,BCH2511088,20-Nov-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,9000,,V-11-25-141,202511202243233,Local Sand,,Debit
+R_2511152,BCH2511088,20-Nov-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,16800,,V-11-25-141,202511202243233,Local Sand,,Debit
+R_2511153,BCH2511088,20-Nov-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,2195,,V-11-25-141,202511202243233,Holepass & Nails,,Debit
+R_2511154,BCH2511088,20-Nov-25,CoxTSC,Raw Materials,Local Sand,Faisal Alam,,200,,V-11-25-141,202511202243233,Plumbing Materials Carrying,,Debit
+R_2511155,BCH2511089,20-Nov-25,Krishna Kumari,Project Cost,EED PC,Khairul,,5000,,V-11-25-146,202511202244724,EED PC AE Khairul,,Debit
+R_2511156,BCH2511089,20-Nov-25,Krishna Kumari,Project Cost,EED PC,Khairul,,15000,,V-11-25-146,202511202244724,Khoraki Contractor Fazlu,,Debit
+R_2511157,BCH2511089,20-Nov-25,Krishna Kumari,Project Cost,EED PC,Khairul,,13200,,V-11-25-146,202511202244724,Local Sand,,Debit
+R_2511158,BCH2511089,20-Nov-25,Krishna Kumari,Project Cost,EED PC,Khairul,,800,,V-11-25-146,202511202244724,Plumbing Materials Transport,,Debit
+R_2511159,BCH2511090,21-Nov-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,100000,,V-11-25-150,202511222228986,Payment from 48k Brick Contract,,Debit
+R_2511160,BCH2511091,21-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,100000,,V-11-25-151,202511222229967,Rubel Payment (Limon),,Debit
+R_2511161,BCH2511092,22-Nov-25,Masumia Madrasha,Labour Payment,Electric Contractor,Md. Hasan,,7000,,V-11-25-152,20251122227574500,Electric Contractor Hasan,,Debit
+R_2511162,BCH2511093,22-Nov-25,Mahmudabad,Raw Materials,Bricks,Mohsin Reza,,103500,,V-11-25-153,202511222669717,Bricks,,Debit
+R_2511163,BCH2511094,22-Nov-25,Masumia Madrasha,Raw Materials,Cement,NGS Cement,,102300,,V-11-25-154,20251122222678400,Cement,,Debit
+R_2511164,BCH2511095,22-Nov-25,Mahmudabad,Grill Workshop,Window Grill,New Amanat Shah,,50000,,V-11-25-155,202511222683573,Mahmudabad Grill Total 389k,,Debit
+R_2511165,BCH2511096,23-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,2000,,V-11-25-156,20251123297989,Sanitary Materials Unloading,,Debit
+R_2511166,BCH2511096,23-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,1800,,V-11-25-156,20251123297989,Polythene Purchase,,Debit
+R_2511167,BCH2511096,23-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,2600,,V-11-25-156,20251123297989,Chemical Purchase,,Debit
+R_2511168,BCH2511096,23-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,2050,,V-11-25-156,20251123297989,Cement Unloading,,Debit
+R_2511169,BCH2511096,23-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,1550,,V-11-25-156,20251123297989,Office Meter Recharge,,Debit
+R_2511170,BCH2511097,23-Nov-25,Office,Financial Activity,Loan Payback,M A Hasnat,10000,,MR-11-25-10,,196470569208,Loan Payback,,Credit
+R_2511171,BCH2511098,23-Nov-25,CoxTSC,Raw Materials,Rebar,Akhi Enterprise,,19700,,V-11-25-161,20251123299452,Rebar,,Debit
+R_2511172,BCH2511099,23-Nov-25,Masumia Madrasha,Project Cost,Project Misc Cost,Faisal Alam,,11200,,V-11-25-162,202511232100144,Masumia Bricks Breaking (Picket),,Debit
+R_2511173,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,5000,,V-11-25-163,20501124284011,Bamboo,,Debit
+R_2511174,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,4600,,V-11-25-163,20501124284011,Chalni,,Debit
+R_2511175,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,1100,,V-11-25-163,20501124284011,Rope (Roshi),,Debit
+R_2511176,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,1800,,V-11-25-163,20501124284011,Carrying,,Debit
+R_2511177,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,15000,,V-11-25-163,20501124284011,Bamboo,,Debit
+R_2511178,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,5750,,V-11-25-163,20501124284011,Chalni,,Debit
+R_2511179,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,2200,,V-11-25-163,20501124284011,Rope (Roshi),,Debit
+R_2511180,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,5000,,V-11-25-163,20501124284011,Carrying,,Debit
+R_2511181,BCH2511100,24-Nov-25,Krishna Kumari,Project Cost,Shutter,Sultan Limon,,1450,,V-11-25-163,20501124284011,Office Meter Recharge,,Debit
+R_2511182,BCH2511101,24-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,39000,,V-11-25-172,20251124284554,Khoraki,,Debit
+R_2511183,BCH2511102,24-Nov-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,17500,,V-11-25-173,202511242349360,Mosaic Rubel KKumari Total 152.5k,,Debit
+R_2511184,BCH2511103,24-Nov-25,S CUBE Sophia,Labour Payment,Civil Contractor,Redwanul Islam Rayhan,,4800,,V-11-25-174,20251124247351200,Civil Contractor Redwan Total 23.3k,,Debit
+R_2511185,BCH2511104,24-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,66000,,V-11-25-175,202511242609608,Khoraki Contractor Rubel,,Debit
+R_2511186,BCH2511104,24-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,28000,,V-11-25-175,202511242609608,Plumbing Materials Transport,,Debit
+R_2511187,BCH2511105,25-Nov-25,CoxTSC,Raw Materials,Cement,NGS Cement,,204600,,V-11-25-177,20251125252164300,Cement,,Debit
+R_2511188,BCH2511106,25-Nov-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-11-25-178,202511252166062,Khoraki,,Debit
+R_2511189,BCH2511107,26-Nov-25,Mahmudabad,Revenue,Mahmudabad RA,Brother's Sydicate,2494500,,MR-11-25-11,,AC50-A-0095512,Mahmudabad 2nd RA,,Credit
+R_2511190,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,5710,,V-11-25-179,202511262334470,Tiles Unloading,,Debit
+R_2511191,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,4100,,V-11-25-179,202511262334470,Polythene Purchase,,Debit
+R_2511192,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,2760,,V-11-25-179,202511262334470,TA DA & Others,,Debit
+R_2511193,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,3500,,V-11-25-179,202511262334470,Cement Unloading,,Debit
+R_2511194,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,3155,,V-11-25-179,202511262334470,Chot Purchase,,Debit
+R_2511195,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,20000,,V-11-25-179,202511262334470,Mosaic Glass (Nurul Absar-01819647959),,Debit
+R_2511196,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,4200,,V-11-25-179,202511262334470,Sand Carrying,,Debit
+R_2511197,BCH2511108,26-Nov-25,CoxTSC,Project Cost,Carrying & Unloading,Mamun,,7000,,V-11-25-179,202511262334470,Grill Repair Akter Bhai's Grill,,Debit
+R_2511198,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,5000,,V-11-25-187,202511262336573,CoxTSC,,Debit
+R_2511199,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,5000,,V-11-25-187,202511262336573,Masumia,,Debit
+R_2511200,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,12000,,V-11-25-187,202511262336573,Office,,Debit
+R_2511201,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,15500,,V-11-25-187,202511262336573,Office,,Debit
+R_2511202,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,13000,,V-11-25-187,202511262336573,Office,,Debit
+R_2511203,BCH2511109,26-Nov-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,16000,,V-11-25-187,202511262336573,Office,,Debit
+R_2511204,BCH2511110,26-Nov-25,CoxTSC,Raw Materials,Rebar,Akhi Enterprise,,9000,,V-11-25-193,202511262352250,Rebar,,Debit
+R_2511205,BCH2511111,26-Nov-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-11-25-194,202511262354999,Payment from 48k Brick Contract,,Debit
+R_2511206,BCH2511111,26-Nov-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,5000,,V-11-25-194,202511262354999,Masumia Revise Advance,,Debit
+R_2511207,BCH2511111,26-Nov-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-11-25-194,202511262354999,Payment from 48k Brick Contract,,Debit
+R_2511208,BCH2511112,26-Nov-25,CoxTSC,Plumbing Materials,Plumbing Materials,Mamun & Brothers,,26150,,V-11-25-197,202511262357983,Plumbing Materials (Comode & Urinals),,Debit
+R_2511209,BCH2511113,26-Nov-25,Masumia Madrasha,Project Cost,Electric Meter Recharge,BPDB,,12000,,V-11-25-198,202511262359972,From April 2025 to October 2025,,Debit
+R_2511210,BCH2511114,27-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,160000,,V-11-25-199,202511272257974,CoxTSC Khoraki,,Debit
+R_2511211,BCH2511115,27-Nov-25,Mahmudabad,Grill Workshop,Window Grill,New Amanat Shah,,68000,,V-11-25-200,202511272359948,Mahmudabad Grill Total 457k,,Debit
+R_2511212,BCH2511116,28-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,20000,,V-11-25-201,202511292140032,Khoraki Total  45.305Lac,,Debit
+R_2511213,BCH2511116,28-Nov-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,10000,,V-11-25-201,202511292140032,Khoraki,,Debit
+R_2511214,BCH2511117,28-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,15000,,V-11-25-203,202511292231051,Fazlu Khoraki,,Debit
+R_2511215,BCH2511117,28-Nov-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5000,,V-11-25-203,202511292231051,Hasan Khoraki,,Debit
+R_2511216,BCH2511118,29-Nov-25,S CUBE Hillcrest,Grill Workshop,Railing,Rustam Ali Suman,,20000,,V-11-25-205,202511292482762,Grill Supplier,,Debit
+R_2511217,BCH2511119,29-Nov-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-11-25-206,20251129292483300,Cement,,Debit
+R_2511218,BCH2511120,30-Nov-25,Krishna Kumari,Raw Materials,Bricks,Mohsin Reza,,99900,,V-11-25-207,202511302214992,Bricks,,Debit
+R_2511219,BCH2511121,30-Nov-25,CoxTSC,Raw Materials,Cement,NGS Cement,,102300,,V-11-25-208,20251130302212600,Cement,,Debit
+R_2511220,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,7310,,V-11-25-209,202511302216115,CoxTSC Casting TA DA,,Debit
+R_2511221,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,6000,,V-11-25-209,202511302216115,Chot er Bosta,,Debit
+R_2511222,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,400,,V-11-25-209,202511302216115,Banner Print,,Debit
+R_2511223,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,33000,,V-11-25-209,202511302216115,Office Rent Nov 2025,,Debit
+R_2511224,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,13200,,V-11-25-209,202511302216115,Office,,Debit
+R_2511225,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,1200,,V-11-25-209,202511302216115,Office Wi Fi Bill,,Debit
+R_2511226,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,1220,,V-11-25-209,202511302216115,Gas Bottle Recharge,,Debit
+R_2511227,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,6170,,V-11-25-209,202511302216115,Security Bedding Stuff,,Debit
+R_2511228,BCH2511122,30-Nov-25,CoxTSC,Project Cost,Project Misc Cost,Mamun,,500,,V-11-25-209,202511302216115,Office,,Debit
+R_2511229,BCH2511123,30-Nov-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,50000,,V-11-25-218,202511302218975,Payment from 48k Brick Contract,,Debit
+R_2511230,BCH2511124,30-Nov-25,Krishna Kumari,Grill Workshop,Window Grill,New Amanat Shah,,21000,,V-11-25-219,202511302220707,KKumari Grill Shobuz Total 241k,,Debit
+R_2511231,BCH2511125,30-Nov-25,Office,Office Cost,Office Misc Cost,Tusdid Sabur Tohfa,,25000,,V-11-25-220,202511302223381,n8n Hosting,,Debit
+R_2511232,BCH2511126,30-Nov-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,30000,,V-11-25-221,202511307228153,Civil Contractor Total 30K,,Debit
+R_2511233,BCH2511127,30-Nov-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,155000,,V-11-25-222,202511302237087,Rubel Payment (Limon),,Debit
+R_2511234,BCH2511128,30-Nov-25,Mahmudabad,Raw Materials,Rebar,SK Steel Mart,,17600,,V-11-25-223,202511302238889,Rebar,,Debit
+R_2511235,BCH2511129,30-Nov-25,Krishna Kumari,Revenue,Krishnakumari RA,Brother's Sydicate,1827750,,MR-11-25-12,,AC50-A-0095520,Krishnakumari 2nd RA,,Credit
+R_2512001,BCH2512001,01-Dec-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-12-25-001,20251201299643,Cement,,Debit
+R_2512002,BCH2512002,01-Dec-25,CoxTSC,Mosaic Materials,Glass,Glass Collection,,37000,,V-12-25-002,202512012101768,Mosaic Glass (Nurul Absar-01819647959),,Debit
+R_2512003,BCH2512002,01-Dec-25,CoxTSC,Mosaic Materials,Glass,Glass Collection,,9000,,V-12-25-002,202512012101768,Glass Carrying,,Debit
+R_2512004,BCH2512003,01-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,20000,,V-12-25-004,202512012106690,Mosaic Rubel Total CoxTSC 20k,https://drive.google.com/file/d/1xZE50vr2aYJ1VZMSpZR99bmclM23nAAt/view?usp=drivesdk,Debit
+R_2512005,BCH2512004,01-Dec-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,10500,,V-12-25-005,20251201017107700,Plumber Rabbi Total 34.5k,,Debit
+R_2512006,BCH2512005,01-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,29000,,V-12-25-006,202512012108634,Khoraki,,Debit
+R_2512007,BCH2512006,01-Dec-25,CoxTSC,Project Cost,EED PC,EED AG CoxBazar,,20000,,V-12-25-007,202512012193118,EED PC AG,,Debit
+R_2512008,BCH2512006,01-Dec-25,CoxTSC,Project Cost,EED PC,EED AG CoxBazar,,9000,,V-12-25-007,202512012193118,EED PC AG,,Debit
+R_2512009,BCH2512007,01-Dec-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,50000,,V-12-25-009,202512012193959,Sub Assistant Engineer Akash,,Debit
+R_2512010,BCH2512007,01-Dec-25,Mahmudabad,Project Cost,EED PC,Aakash Nath,,25000,,V-12-25-009,202512012193959,Assistant Engineer Satta Babu,,Debit
+R_2512011,BCH2512008,02-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,10000,,V-12-25-011,202512027259927,Civil Contractor Total 40K,,Debit
+R_2512012,BCH2512009,02-Dec-25,Krishna Kumari,Raw Materials,Rebar,HM Steel Ltd.,,320000,,V-12-25-012,20251202022262100,Rebar,,Debit
+R_2512013,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,18000,,V-12-25-013,202512022263757,Weekly Fooding,,Debit
+R_2512014,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,14500,,V-12-25-013,202512022263757,Carrying,,Debit
+R_2512015,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,8500,,V-12-25-013,202512022263757,Mosaic Rubel KKumari Total 161k,,Debit
+R_2512016,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,28340,,V-12-25-013,202512022263757,300 Cft Muri Kona @85Tk. & 2840Tk. Carrying,,Debit
+R_2512017,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,500,,V-12-25-013,202512022263757,Bill Type,,Debit
+R_2512018,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,500,,V-12-25-013,202512022263757,Bill Check,,Debit
+R_2512019,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,500,,V-12-25-013,202512022263757,Bill Type,,Debit
+R_2512020,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2000,,V-12-25-013,202512022263757,Electric Meter Recharge Total 2k Dec 25,,Debit
+R_2512021,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,1760,,V-12-25-013,202512022263757,Cement Unloading 220 Bag,,Debit
+R_2512022,BCH2512010,02-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2000,,V-12-25-013,202512022263757,Electric Meter Recharge Total 2k Dec 25,,Debit
+R_2512023,BCH2512011,02-Dec-25,Mahmudabad,Mosaic Materials,White Cement,Siam Bangla Industries Ltd.,,144000,,V-12-25-023,20251202022267700,150Bag White Cement @960 Tk. per Bag,,Debit
+R_2512024,BCH2512011,02-Dec-25,Mahmudabad,Mosaic Materials,White Cement,Siam Bangla Industries Ltd.,,144000,,V-12-25-023,20251202022267700,150Bag White Cement @960 Tk. per Bag,,Debit
+R_2512025,BCH2512012,02-Dec-25,Mahmudabad,Raw Materials,Bricks,Soha Enterprise,,69650,,V-12-25-025,202512022270159,Supplier,,Debit
+R_2512026,BCH2512013,02-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 9A,Bibi Arjan,400000,,MR-12-25-01,,SB No. 1305260,Hillcrest Flat 9A Total 22 Lac,,Credit
+R_2512027,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,57000,,V-12-25-026,202512032172461,Weekly Fooding,,Debit
+R_2512028,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,14000,,V-12-25-026,202512032172461,Carrying,,Debit
+R_2512029,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,23000,,V-12-25-026,202512032172461,100 Cft Stone @ 190 Tk.,,Debit
+R_2512030,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,6700,,V-12-25-026,202512032172461,Water Motot Purchase,,Debit
+R_2512031,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,350,,V-12-25-026,202512032172461,Misc Plumbing Materials,,Debit
+R_2512032,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,5000,,V-12-25-026,202512032172461,Commode Extra Payment,,Debit
+R_2512033,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,12000,,V-12-25-026,202512032172461,Misc Shutter Materials,,Debit
+R_2512034,BCH2512014,03-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,1100,,V-12-25-026,202512032172461,Water Pump Motor Materials,,Debit
+R_2512035,BCH2512015,03-Dec-25,Krishna Kumari,Raw Materials,Rebar,Steel Plus,,17000,,V-12-25-034,202512032174300,Rebar 3 Bundle,,Debit
+R_2512036,BCH2512016,03-Dec-25,Mahmudabad,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,6000,,V-12-25-035,20251203037175600,Plumber Rabbi,,Debit
+R_2512037,BCH2512017,03-Dec-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,75000,,V-12-25-036,202512032176343,Payment from 48k Brick Contract,,Debit
+R_2512038,BCH2512017,03-Dec-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,175000,,V-12-25-036,202512032176343,Payment from 48k Brick Contract,,Debit
+R_2512039,BCH2512018,03-Dec-25,CoxTSC,Electric Materials,Electric Materials,Lighting Gallery,,8000,,V-12-25-038,202512032197622,Electric Materials,,Debit
+R_2512040,BCH2512019,03-Dec-25,CoxTSC,Revenue,CoxTSC RA,Hasnat Corporation,3500000,,MR-12-25-02,,SJIBPLC/ACD No. 0000783,Bill,,Credit
+R_2512041,BCH2512020,03-Dec-25,S CUBE Hillcrest,Plumbing Materials,Plumbing Materials,Sultan Limon,,92500,,V-12-25-039,202512032241850,Hillcrest Plumbing Materials 1st Purchase,,Debit
+R_2512042,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,31500,,V-12-25-040,202512042223802,7 Truck Local Sand,,Debit
+R_2512043,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,27000,,V-12-25-040,202512042223802,200 Cft Sylhet Sand,,Debit
+R_2512044,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,76500,,V-12-25-040,202512042223802,17 Truck Local Sand,,Debit
+R_2512045,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,50440,,V-12-25-040,202512042223802,388 Cft Sylhet Sand,,Debit
+R_2512046,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,50000,,V-12-25-040,202512042223802,Safety Canopy Total 160k,,Debit
+R_2512047,BCH2512021,04-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,60000,,V-12-25-040,202512042223802,Khoraki Total  45.325Lac,,Debit
+R_2512048,BCH2512022,04-Dec-25,Office,Office Cost,Office Misc Cost,Forkan Habib,,15000,,V-12-25-046,202512047160026,n8n Automation Consultancy Total 40k,,Debit
+R_2512049,BCH2512023,04-Dec-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,150000,,V-12-25-047,202512042266619,Grill Supplier Payment Total 700k,,Debit
+R_2512050,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,10000,,V-12-25-048,202512042287920,Krishnakumari Guard (01918833718),,Debit
+R_2512051,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,7000,,V-12-25-048,202512042287920,Mahmudabad Guard (01828497879),,Debit
+R_2512052,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,7000,,V-12-25-048,202512042287920,Masumia Guard (01517839468),,Debit
+R_2512053,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,12000,,V-12-25-048,202512042287920,CoxTSC Guard (01852882245),,Debit
+R_2512054,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,6000,,V-12-25-048,202512042287920,Office Peon (01342383345),,Debit
+R_2512055,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,13000,,V-12-25-048,202512042287920,Sophia Guard (01869421928),,Debit
+R_2512056,BCH2512024,04-Dec-25,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,4000,,V-12-25-048,202512042287920,Hillcrest Guard (01843952700),,Debit
+R_2512057,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,16200,,V-12-25-055,20251207287683,Hillcrest 600 Cft Local Sand @ 27Tk.,,Debit
+R_2512058,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,15000,,V-12-25-055,20251207287683,Mahmudabad Khoraki 15k,,Debit
+R_2512059,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,5000,,V-12-25-055,20251207287683,Office Donation 5k SACSU,,Debit
+R_2512060,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,1500,,V-12-25-055,20251207287683,White Cement Unload 150 Bag @10 Tk./Bag,,Debit
+R_2512061,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,1500,,V-12-25-055,20251207287683,White Cement Unload 150 Bag @10 Tk./Bag,,Debit
+R_2512062,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,450,,V-12-25-055,20251207287683,TA DA for Grill and Door Frame Measurement,,Debit
+R_2512063,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,1800,,V-12-25-055,20251207287683,Drum for Mosaic Work,,Debit
+R_2512064,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,1050,,V-12-25-055,20251207287683,Plumbing Materials Transport (Commode),,Debit
+R_2512065,BCH2512025,07-Dec-25,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,1500,,V-12-25-055,20251207287683,Electric Meter Recharge Total 1.5k Dec 25,voucher_link,Debit
+R_2512066,BCH2512026,07-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,300000,,V-12-25-064,202512072285726,Khoraki Total  48.325Lac,,Debit
+R_2512067,BCH2512027,07-Dec-25,S CUBE Hillcrest,Raw Materials,Cement,Shah Cement,,67500,,V-12-25-065,2025107295537,Cement 150 Bag,,Debit
+R_2512068,BCH2512028,07-Dec-25,S CUBE Hillcrest,Raw Materials,Rebar,Steel Plus,,202500,,V-12-25-066,20251072166734,Rebar 2.5 Ton @ 80k/Ton AKS (Column),,Debit
+R_2512069,BCH2512029,08-Dec-25,Office,Financial Activity,Loan Given,M A Hasnat,,100000,,V-12-25-067,20251208283096,Loan (Return by 11/12/2025),,Debit
+R_2512070,BCH2512030,08-Dec-25,Masumia Madrasha,Revenue,Masumia Madrasha RA,Hasnat Corporation,1500000,,MR-12-25-03,,SJIBPLC/ACD No. 0000784,Running Bill,,Credit
+R_2512071,BCH2512031,08-Dec-25,Mahmudabad,Raw Materials,Bricks,Mohsin Reza,,92000,,V-12-25-068,202512082102037,Bricks 8000 Pc. @11.5Tk./Pc.,,Debit
+R_2512072,BCH2512032,08-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,12650,,V-12-25-069,202512087255056,Civil Contractor Total 52.650K,,Debit
+R_2512073,BCH2512033,08-Dec-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,9000,,V-12-25-070,202512087256901,Plumber Rabbi Total 43.5k,,Debit
+R_2512074,BCH2512034,08-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,200000,,V-12-25-071,202512082258449,Khoraki Total 50.325Lac,,Debit
+R_2512075,BCH2512034,08-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,53000,,V-12-25-071,202512082258449,Khoraki Total 1724.6 K,,Debit
+R_2512076,BCH2512035,08-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,9000,,V-12-25-073,202512082263474,2 Truck Local Sand (Bill No. 175),,Debit
+R_2512077,BCH2512035,08-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,9000,,V-12-25-073,202512082263474,2 Truck Local Sand  (Bill No. 75),,Debit
+R_2512078,BCH2512035,08-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,11340,,V-12-25-073,202512082263474,126 Cft Muri Kona (Bill No. 48),,Debit
+R_2512079,BCH2512035,08-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,17280,,V-12-25-073,202512082263474,128 Cft Brick Chips (Bill No. 49),,Debit
+R_2512080,BCH2512035,08-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,50000,,V-12-25-073,202512082263474,Bill No. 028 Total 115.482K Paid 100k,,Debit
+R_2512081,BCH2512036,08-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,30000,,V-12-25-078,202512082260185,Jashim Sophia Total 30K out of 1170k,,Debit
+R_2512082,BCH2512036,08-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,10000,,V-12-25-078,202512082260185,Fazlu Khoraki 10k For Outer Plaster Advance,,Debit
+R_2512083,BCH2512036,08-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,5000,,V-12-25-078,202512082260185,Hillcrest Rest Working Drawing Total 15k,,Debit
+R_2512084,BCH2512036,08-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,20000,,V-12-25-078,202512082260185,Civil Contractor Total 72.650K,,Debit
+R_2512085,BCH2512037,09-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,22500,,V-12-25-082,202512092117208,Mosaic Rubel Total CoxTSC 42.5k,,Debit
+R_2512086,BCH2512038,09-Dec-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-12-25-083,202512092115403,From 36000 Pc. Bricks Contract Total 50k,,Debit
+R_2512087,BCH2512038,09-Dec-25,CoxTSC,Raw Materials,Bricks,Faisal Alam,,50000,,V-12-25-083,202512092115403,Window Grill Total 1 Lac,,Debit
+R_2512088,BCH2512039,09-Dec-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-12-25-085,20251209092212300,Cement 100 Bag,,Debit
+R_2512089,BCH2512040,09-Dec-25,CoxTSC,Raw Materials,Rebar,Unique Builders,,32790,,V-12-25-086,202512092213936,395.6 Kg @ 82Tk.,,Debit
+R_2512090,BCH2512041,10-Dec-25,Masumia Madrasha,Raw Materials,Cement,NGS Cement,,102300,,V-12-25-087,20251210102150000,Cement @465tK.,,Debit
+R_2512091,BCH2512042,10-Dec-25,Masumia Madrasha,Raw Materials,Bricks,Faisal Alam,,50000,,V-12-25-088,202512102325702,From 36000 Pc. Bricks Contract Total 100k,,Debit
+R_2512092,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,40000,,V-12-25-089,202512102421889,Rubel Total Payment 881.7K,,Debit
+R_2512093,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,13000,,V-12-25-089,202512102421889,Fazlu Khoraki Total 702.5K,,Debit
+R_2512094,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,3050,,V-12-25-089,202512102421889,Misc Materials,,Debit
+R_2512095,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,34700,,V-12-25-089,202512102421889,Ex-En 1.9% 34.7k,,Debit
+R_2512096,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,47000,,V-12-25-089,202512102421889,Ex-En 1.9% 47k,,Debit
+R_2512097,BCH2512043,10-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,52400,,V-12-25-089,202512102421889,Stone 12Ton @4200Tk./Ton+Rent 2000Tk.,,Debit
+R_2512098,BCH2512044,10-Dec-25,S CUBE Hillcrest,Raw Materials,Bricks,Mohsin Reza,,99900,,V-12-25-095,202512102462617,Bricks 9000 Pc. @11.1Tk./Pc.,,Debit
+R_2512099,BCH2512045,11-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,200000,,V-12-25-096,202512112330296,Khoraki Total 52.325Lac,,Debit
+R_2512100,BCH2512045,11-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,9000,,V-12-25-096,202512112330296,Khoraki Total 116.8k,,Debit
+R_2512101,BCH2512045,11-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,42500,,V-12-25-096,202512112330296,Khoraki Total 52.75Lac,,Debit
+R_2512102,BCH2512046,11-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,20000,,V-12-25-099,202512112332100,Mosaic Rubel Total CoxTSC 62.5k,,Debit
+R_2512103,BCH2512047,11-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,16000,,V-12-25-100,2025121123333400,Fazlu Khoraki Total 718.5K,,Debit
+R_2512104,BCH2512048,11-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,449920,,MR-12-25-04,,Cash251201,"Hillcrest Flat 5A Total 33,34,800 Tk.",,Credit
+R_2512105,BCH2512049,11-Dec-25,CoxTSC,Tiles Materials,Tiles Materials,Karnafully Agency,,449920,,V-12-25-101,Cash251202,Tiles Materials (CoxTSC Wall Tiles),,Debit
+R_2512106,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,11500,,V-12-25-102,202512132651486,Civil Contractor Total 84.150K,,Debit
+R_2512107,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,12500,,V-12-25-102,202512132651486,Civil Contractor Total 96.650K,,Debit
+R_2512108,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,10000,,V-12-25-102,202512132651486,Fazlu Khoraki Total 728.5K,,Debit
+R_2512109,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,11000,,V-12-25-102,202512132651486,Rubel Total Payment 892.7K,,Debit
+R_2512110,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,11000,,V-12-25-102,202512132651486,Donation 9K for Bricks 2k for Stone,,Debit
+R_2512111,BCH2512050,13-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,11000,,V-12-25-102,202512132651486,100 Cft Khoa @110Tk./Cft,,Debit
+R_2512112,BCH2512051,14-Dec-25,S CUBE Sophia,Revenue Refund,Flat Revenue Refund,Sharmin Akter,,200000,,V-12-25-108,202512142218679,Flat 7B Payback Total 27 Lac Due 54.2Lac,,Debit
+R_2512113,BCH2512052,14-Dec-25,Krishna Kumari,Electric Materials,Electric Materials,Nabi Light House,,36900,,V-12-25-109,202512142261152,Electric Materials Total 46.9k,,Debit
+R_2512114,BCH2512053,14-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,6000,,V-12-25-110,202512142304533,Civil Contractor Total 102.650K,,Debit
+R_2512115,BCH2512053,14-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,5000,,V-12-25-110,202512142304533,"Nails, Holepass, Misc Others",,Debit
+R_2512116,BCH2512053,14-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,61200,,V-12-25-110,202512142304533,Total Paid 251.2k Due 0k,,Debit
+R_2512117,BCH2512053,14-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,88800,,V-12-25-110,202512142304533,Total Paid 158.8k Due 93.8k,,Debit
+R_2512118,BCH2512054,15-Dec-25,CoxTSC,Project Cost,EED PC,Bappa Dutta,,60000,,V-12-25-114,20251215290264,EED PC Bappa 60 (1.5% of 38.75Lac),,Debit
+R_2512119,BCH2512054,15-Dec-25,CoxTSC,Project Cost,EED PC,Bappa Dutta,,20000,,V-12-25-114,20251215290264,EED PC Bappa 20 (1.5% of 15Lac),,Debit
+R_2512120,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,9000,,V-12-25-116,202512152262907,Local Sand 2 Truck (Bill No. 176),,Debit
+R_2512121,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,5600,,V-12-25-116,202512152262907,Local Sand 2 Truck (Bill No. 106),,Debit
+R_2512122,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,16800,,V-12-25-116,202512152262907,Brick Chips 120 Cft (Bil No. 51),,Debit
+R_2512123,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,43930,,V-12-25-116,202512152262907,Stone 191 Cft (Bill No. 177),,Debit
+R_2512124,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,57000,,V-12-25-116,202512152262907,Khoraki Total 1781.6 K,,Debit
+R_2512125,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,15795,,V-12-25-116,202512152262907,Brick Chips 117 Cft (Bill No. 46),,Debit
+R_2512126,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,4500,,V-12-25-116,202512152262907,Local Sand 1 Truck (Bill No. 37),,Debit
+R_2512127,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,5600,,V-12-25-116,202512152262907,Local Sand 2 Truck (Bill No. 102),,Debit
+R_2512128,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,25000,,V-12-25-116,202512152262907,From 36000 Pc. Bricks Contract Total 125k,,Debit
+R_2512129,BCH2512055,15-Dec-25,Masumia Madrasha,Raw Materials,Local Sand,Faisal Alam,,75000,,V-12-25-116,202512152262907,From 36000 Pc. Bricks Contract Total 200k,,Debit
+R_2512130,BCH2512056,15-Dec-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,7000,,V-12-25-126,20251215157264200,Plumber Rabbi Total 50.5k,,Debit
+R_2512131,BCH2512057,15-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,11500,,V-12-25-127,202512152265746,Mosaic Rubel Total CoxTSC 74k,,Debit
+R_2512132,BCH2512058,15-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,20000,,V-12-25-128,202512152283089,Fazlu Khoraki Total 748.5K,,Debit
+R_2512133,BCH2512058,15-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,28600,,V-12-25-128,202512152283089,Civil Contractor Total 131.250K,,Debit
+R_2512134,BCH2512058,15-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,13200,,V-12-25-128,202512152283089,Local Sand 600 Cft,,Debit
+R_2512135,BCH2512059,17-Dec-25,Masumia Madrasha,Raw Materials,Rebar,Sayed Traders,,24760,,V-12-25-131,202512172462479,Rebar 300 Kg,,Debit
+R_2512136,BCH2512060,17-Dec-25,Masumia Madrasha,Project Cost,Project Misc Cost,Mamun,,360,,V-12-25-132,202512172464786,Misc Cost Mamun,,Debit
+R_2512137,BCH2512060,17-Dec-25,Masumia Madrasha,Project Cost,Project Misc Cost,Mamun,,2000,,V-12-25-132,202512172464786,220 Bag Cement Unloading,,Debit
+R_2512138,BCH2512060,17-Dec-25,Masumia Madrasha,Project Cost,Project Misc Cost,Mamun,,1640,,V-12-25-132,202512172464786,TA DA Mamun,,Debit
+R_2512139,BCH2512060,17-Dec-25,Masumia Madrasha,Project Cost,Project Misc Cost,Mamun,,200,,V-12-25-132,202512172464786,TA for Grill Weighting,,Debit
+R_2512140,BCH2512061,17-Dec-25,CoxTSC,Grill Workshop,Window Grill,Rajib Karmakar,,50000,,V-12-25-136,202512172467843,Grill Supplier Payment Total 750k,,Debit
+R_2512141,BCH2512062,17-Dec-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-12-25-137,20251217172469700,Cement @450TK.,,Debit
+R_2512142,BCH2512063,17-Dec-25,Krishna Kumari,Grill Workshop,Window Grill,New Amanat Shah,,40000,,V-12-25-138,202512172595065,KKumari Grill Shobuz Total 281k,,Debit
+R_2512143,BCH2512064,17-Dec-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-12-25-139,202512172473741,Cement @455Tk.,,Debit
+R_2512144,BCH2512065,17-Dec-25,Krishna Kumari,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,5000,,V-12-25-140,20251217177593700,Plumber Rabbi Total 34k,,Debit
+R_2512145,BCH2512066,17-Dec-25,Krishna Kumari,Labour Payment,Electric Contractor,Md. Hasan,,5000,,V-12-25-141,20251217177592600,Hasan KKumari Total 46k,,Debit
+R_2512146,BCH2512067,17-Dec-25,CoxTSC,Electric Materials,Electric Materials,Link Electric,,15000,,V-12-25-142,202512172771022,Electric Materials (Bill No. 476),,Debit
+R_2512147,BCH2512068,18-Dec-25,Krishna Kumari,Labour Payment,Civil Contractor,Rubel,,57000,,V-12-25-143,20251218280383,Rubel Total Payment 949.7K,,Debit
+R_2512148,BCH2512069,18-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,58000,,V-12-25-144,202512182323507,Khoraki Total 53.33Lac,,Debit
+R_2512149,BCH2512069,18-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-12-25-144,202512182323507,Window Grill Total 2.5 Lac,,Debit
+R_2512150,BCH2512070,18-Dec-25,Krishna Kumari,Mosaic Materials,Stone,Anisa Traders,,137600,,V-12-25-146,202512182360470,Krishnakumari 430 Bag Stone,,Debit
+R_2512151,BCH2512071,18-Dec-25,S CUBE Hillcrest,Grill Workshop,Railing,Rustam Ali Suman,,20000,,V-12-25-147,202512182512184,Verandah Railing Hillcrest Total 40k,,Debit
+R_2512152,BCH2512072,19-Dec-25,Masumia Madrasha,Door & Door Frame,Door Frame,Shamsul Alam,,110000,,V-12-25-148,202512202150156,Masumia Door Frame Total 160k,,Debit
+R_2512153,BCH2512073,20-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,10000,,V-12-25-149,202512202465837,Fazlu Khoraki Total 758.5K,,Debit
+R_2512154,BCH2512073,20-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,4300,,V-12-25-149,202512202465837,Mosaic Stone Unloading 10Tk/Bag,,Debit
+R_2512155,BCH2512073,20-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2575,,V-12-25-149,202512202465837,Flexible Pipe 250 ft @10.30Tk./ft,,Debit
+R_2512156,BCH2512073,20-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,18000,,V-12-25-149,202512202465837,Mosaic Stone Transport 18.5k,,Debit
+R_2512157,BCH2512074,20-Dec-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,11000,,V-12-25-153,202512202468078,Mosaic Rubel KKumari Total 172k,,Debit
+R_2512158,BCH2512074,20-Dec-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,10000,,V-12-25-153,202512202468078,Mosaic Rubel Mahmudabad Total 10k,,Debit
+R_2512159,BCH2512075,20-Dec-25,CoxTSC,Raw Materials,Stone,Mahdiya Trading,,200000,,V-12-25-155,20251220202714800,Stone Due Bill (Still Due 222k),,Debit
+R_2512160,BCH2512076,21-Dec-25,Masumia Madrasha,Raw Materials,Rebar,HM Steel Ltd.,,300000,,V-12-25-156,20251221266967,Rebar Previous Due (Still 207k Due),,Debit
+R_2512161,BCH2512077,21-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,210000,,MR-12-25-05,,Cash251203,"Hillcrest Flat 5A Total 35,44,800 Tk.",,Credit
+R_2512162,BCH2512078,21-Dec-25,S CUBE Hillcrest,Tiles Materials,Tiles Materials,Karnafully Agency,,210000,,V-12-25-157,Cash251204,Tiles Materials (Hillcrest Flat 3A-3B Tiles),,Debit
+R_2512163,BCH2512079,21-Dec-25,CoxTSC,Raw Materials,Cement,NGS Cement,,102300,,V-12-25-158,2025122121268310,Cement 220 Bag @465Tk./Bag,,Debit
+R_2512164,BCH2512080,22-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,22000,,V-12-25-159,202512222149072,Mosaic Rubel Total CoxTSC 96k,,Debit
+R_2512165,BCH2512081,22-Dec-25,CoxTSC,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,16000,,V-12-25-160,20251222227151000,Plumber Rabbi CoxTSC Total 66.5k,,Debit
+R_2512166,BCH2512082,22-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,62500,,V-12-25-161,202512222153731,Khoraki Total 1844.1 K,,Debit
+R_2512167,BCH2512082,22-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,20000,,V-12-25-161,202512222153731,Total 70k Paid,,Debit
+R_2512168,BCH2512082,22-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-12-25-161,202512222153731,Door Frame 49k Due,,Debit
+R_2512169,BCH2512082,22-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,5000,,V-12-25-161,202512222153731,Khoraki Total 121.8k,,Debit
+R_2512170,BCH2512082,22-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,8000,,V-12-25-161,202512222153731,Revise Print,,Debit
+R_2512171,BCH2512083,22-Dec-25,Krishna Kumari,Labour Payment,Electric Contractor,Md. Hasan,,5000,,V-12-25-166,20251222227266800,Hasan KKumari Total 51k,,Debit
+R_2512172,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,12000,,V-12-25-167,20251222268071,Fazlu Khoraki Total 770.5K,,Debit
+R_2512173,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,61000,,V-12-25-167,20251222268071,Rubel Total Payment 1010.7K,,Debit
+R_2512174,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,8200,,V-12-25-167,20251222268071,Rubel Total Payment 1018.9K,,Debit
+R_2512175,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,17250,,V-12-25-167,20251222268071,150 Cft Brick Chips,,Debit
+R_2512176,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2500,,V-12-25-167,20251222268071,Both Meter Recharge,,Debit
+R_2512177,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,1200,,V-12-25-167,20251222268071,Link3 Recharge Dec 25,,Debit
+R_2512178,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,1000,,V-12-25-167,20251222268071,Meter Recharge,,Debit
+R_2512179,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,24000,,V-12-25-167,20251222268071,300 Cft Muri Kona @80Tk.,,Debit
+R_2512180,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5000,,V-12-25-167,20251222268071,Masumia Revise,,Debit
+R_2512181,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,3370,,V-12-25-167,20251222268071,Holepass & Nail,,Debit
+R_2512182,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,2200,,V-12-25-167,20251222268071,220 Bag Cement Unloading @10Tk./Bag,,Debit
+R_2512183,BCH2512084,22-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,10000,,V-12-25-167,20251222268071,Media Payment Islam Total 40k,,Debit
+R_2512184,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,5000,,V-12-25-179,202512232229554,CoxTSC Salary Nov 25,,Debit
+R_2512185,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,5000,,V-12-25-179,202512232229554,Masumia Salary Nov 25,,Debit
+R_2512186,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,12000,,V-12-25-179,202512232229554,Salary Nov 25,,Debit
+R_2512187,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,15500,,V-12-25-179,202512232229554,Salary Nov 25,,Debit
+R_2512188,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,13000,,V-12-25-179,202512232229554,Salary Nov 25,,Debit
+R_2512189,BCH2512085,23-Dec-25,CoxTSC,Project Cost,Project Staff Salary,Mamun,,16000,,V-12-25-179,202512232229554,Salary Nov 25,,Debit
+R_2512190,BCH2512086,23-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,41800,,V-12-25-185,202512232230832,Civil Contractor Total 173.05K,,Debit
+R_2512191,BCH2512086,23-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,10000,,V-12-25-185,202512232230832,Jashim Sophia Total 40K out of 1170k,,Debit
+R_2512192,BCH2512086,23-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,6000,,V-12-25-185,202512232230832,For Hillcrest 3A-3B Tiles Carrying,,Debit
+R_2512193,BCH2512086,23-Dec-25,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,3000,,V-12-25-185,202512232230832,Electric Meter Recharge Total 3k Dec 25,,Debit
+R_2512194,BCH2512087,23-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,250000,,MR-12-25-06,,OBL/SB A5465610,Hillcrest Flat 3B Total 40.0Lac,,Credit
+R_2512195,BCH2512087,23-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 3B,Jahid Hossain,250000,,MR-12-25-06,,OBL/SB A5465610,Hillcrest Flat 3A Total 40.0Lac,,Credit
+R_2512196,BCH2512088,23-Dec-25,S CUBE Hillcrest,Raw Materials,Bricks,Mohsin Reza,,99900,,V-12-25-189,202512232233998,Bricks 9000 Pc. @11.1Tk./Pc.,,Debit
+R_2512197,BCH2512089,24-Dec-25,Krishna Kumari,Raw Materials,Rebar,Steel Plus,,18400,,V-12-25-190,202512242101306,Rebar 3 Bundle,,Debit
+R_2512198,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,22950,,V-12-25-191,202512242457342,251 Cft @90Tk/Cft (Bill No. 137),,Debit
+R_2512199,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,9000,,V-12-25-191,202512242457342,2 Truck Local Sand (Bill No. 43),,Debit
+R_2512200,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,14000,,V-12-25-191,202512242457342,5 Truck Local Sand (Bill No. 221),,Debit
+R_2512201,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,480,,V-12-25-191,202512242457342,Photocopy & Print,,Debit
+R_2512202,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,9000,,V-12-25-191,202512242457342,2 Truck Local Sand (Bill No. 371),,Debit
+R_2512203,BCH2512090,24-Dec-25,CoxTSC,Mosaic Materials,Muri Kona,Faisal Alam,,560,,V-12-25-191,202512242457342,Teflone Tape,,Debit
+R_2512204,BCH2512091,24-Dec-25,Office,Office Cost,Previous Dues,Diamond Cement,,20000,,V-12-25-197,20251224242102000,Previous Dues (Current Due 100k),,Debit
+R_2512205,BCH2512092,24-Dec-25,Office,Office Cost,Previous Dues,Aramit Cement,,20000,,V-12-25-198,20251224242103100,Previous Dues (Current Due 160k),,Debit
+R_2512206,BCH2512093,24-Dec-25,CoxTSC,Raw Materials,Rebar,Akhi Enterprise,,24600,,V-12-25-199,202512242289416,Rebar 300 Kg (Bill 2086),,Debit
+R_2512207,BCH2512094,24-Dec-25,Krishna Kumari,Grill Workshop,Window Grill,New Amanat Shah,,46000,,V-12-25-200,202512242292730,KKumari Grill Shobuz Total 327k,,Debit
+R_2512208,BCH2512095,25-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,55000,,V-12-25-201,202512272164778,Khoraki Total 53.88Lac,,Debit
+R_2512209,BCH2512095,25-Dec-25,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-12-25-201,202512272164778,Khoraki Total 1894.1 K,,Debit
+R_2512210,BCH2512096,25-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,15000,,V-12-25-203,2025122777396,Jashim SophiaTotal 55K out of 1170k,,Debit
+R_2512211,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,4650,,V-12-25-204,20251227274168,Brick Chips Breaking (93 Bag@50Tk.),,Debit
+R_2512212,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,3350,,V-12-25-204,20251227274168,Electric Gang Box for Piano Switch,,Debit
+R_2512213,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,2067,,V-12-25-204,20251227274168,Rebar Unload 5 ton,,Debit
+R_2512214,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,1033,,V-12-25-204,20251227274168,Rebar Unload2. 5 ton,,Debit
+R_2512215,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,6160,,V-12-25-204,20251227274168,Electric Gang Box for Piano Switch,,Debit
+R_2512216,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,300,,V-12-25-204,20251227274168,BG Wire & Paper,,Debit
+R_2512217,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,3200,,V-12-25-204,20251227274168,Tiles Unload 5.1 Ton,,Debit
+R_2512218,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,1000,,V-12-25-204,20251227274168,Lota Pipe,,Debit
+R_2512219,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,1880,,V-12-25-204,20251227274168,Polythene for Slope Slab,,Debit
+R_2512220,BCH2512097,25-Dec-25,CoxTSC,Project Cost,Daily Labour,Md. Mamun,,4300,,V-12-25-204,20251227274168,Holepass 285 Pc. 41.2 Kg,,Debit
+R_2512221,BCH2512098,26-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,18000,,V-12-25-214,202512272559123,Fazlu Khoraki Total 788.5K,,Debit
+R_2512222,BCH2512098,26-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5400,,V-12-25-214,202512272559123,Paint Work KKumari Total 5.4k Out of 170k,,Debit
+R_2512223,BCH2512098,26-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,6000,,V-12-25-214,202512272559123,For Rebar Unloading 6k Masumia Madrasha,,Debit
+R_2512224,BCH2512098,26-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,5000,,V-12-25-214,202512272559123,Hillcrest Rest Working Drawing Total 10k,,Debit
+R_2512225,BCH2512098,26-Dec-25,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,640,,V-12-25-214,202512272559123,Paint Materials KKumari 640Tk.,,Debit
+R_2512226,BCH2512099,28-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 7A,Chowdhury Kaikobad Hasnain,300000,,MR-12-25-08,,SCB 5620011,"Hillcrest Flat 7A Total 39,00,000 Tk.",,Credit
+R_2512227,BCH2512100,28-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 8A,Raisa Sharmin Murtaza,300000,,MR-12-25-09,,AC50-A-0095528,Hillcrest Flat 8A Total 22Lac,,Credit
+R_2512228,BCH2512101,28-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5B,Md. Shakhawat Hossain,300000,,MR-12-25-10,,BI25-A-0538255,Hillcrest Flat 5B Total 34Lac,,Credit
+R_2512229,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,1000,,V-12-25-219,202512282248622,Electric Meter Recharge Total 4k Dec 25,,Debit
+R_2512230,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,275,,V-12-25-219,202512282248622,Ponikol 5 pc.,,Debit
+R_2512231,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,500,,V-12-25-219,202512282248622,TA Rabbi Plumbing Materials Transport,,Debit
+R_2512232,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,1750,,V-12-25-219,202512282248622,Sand Carrying,,Debit
+R_2512233,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,1800,,V-12-25-219,202512282248622,CAD Door Transport,,Debit
+R_2512234,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,1550,,V-12-25-219,202512282248622,Water Pump Motor Repair,,Debit
+R_2512235,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,4650,,V-12-25-219,202512282248622,CoxTSC Electric Materials,,Debit
+R_2512236,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,8500,,V-12-25-219,202512282248622,Hillcrest Main Gate Due Bill Total 39k,,Debit
+R_2512237,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,5000,,V-12-25-219,202512282248622,Civil Contractor Total 178.05K,,Debit
+R_2512238,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,2000,,V-12-25-219,202512282248622,Electric Meter Recharge Total 4k Dec 25,,Debit
+R_2512239,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,13000,,V-12-25-219,202512282248622,Civil Contractor Total 191.05K,,Debit
+R_2512240,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,30000,,V-12-25-219,202512282248622,PC SAE Biddut 30k for 18Lac Bill,,Debit
+R_2512241,BCH2512102,28-Dec-25,CoxTSC,Project Cost,Electric Meter Recharge,BPDB,,18000,,V-12-25-219,202512282248622,PC AE Khairul 18k for 18Lac Bill,,Debit
+R_2512242,BCH2512103,28-Dec-25,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-12-25-232,20251228282251200,Cement @450TK.,,Debit
+R_2512243,BCH2512104,28-Dec-25,S CUBE Hillcrest,Raw Materials,Rebar,Steel Plus,,161500,,V-12-25-233,202512282257214,Rebar 2 Ton @ 79.5k/Ton + 2.5k Carrying,,Debit
+R_2512244,BCH2512105,29-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,92000,,V-12-25-234,202512292126344,Khoraki Total 1986.1 K,,Debit
+R_2512245,BCH2512105,29-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,50000,,V-12-25-234,202512292126344,From 36000 Pc. Bricks Contract Total 250k,,Debit
+R_2512246,BCH2512105,29-Dec-25,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,100000,,V-12-25-234,202512292126344,From 36000 Pc. Bricks Contract Total 350k,,Debit
+R_2512247,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,5400,,V-12-25-237,202512292303843,Paint Work KKumari Total 10.8k Out of 170k,,Debit
+R_2512248,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,33000,,V-12-25-237,202512292303843,Office Rent Dec 25,,Debit
+R_2512249,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,9000,,V-12-25-237,202512292303843,Donation 9K for Bricks,,Debit
+R_2512250,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,21000,,V-12-25-237,202512292303843,Fazlu Khoraki Total 809.5K,,Debit
+R_2512251,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,47850,,V-12-25-237,202512292303843,Civil Contractor Total238.9K,,Debit
+R_2512252,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,64500,,V-12-25-237,202512292303843,Rubel Total Payment 1083.4K,,Debit
+R_2512253,BCH2512106,29-Dec-25,Krishna Kumari,Labour Payment,Paint Contractor,Jane Alam,,13200,,V-12-25-237,202512292303843,Local Sand 600 Cft,,Debit
+R_2512254,BCH2512107,29-Dec-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,15000,,V-12-25-244,202512292305495,Mosaic Rubel KKumari Total 187k,,Debit
+R_2512255,BCH2512107,29-Dec-25,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,7500,,V-12-25-244,202512292305495,Mosaic Rubel Mahmudabad Total 17.5k,,Debit
+R_2512256,BCH2512108,30-Dec-25,S CUBE Sophia,Raw Materials,Local Sand,Didar Alam,,13200,,V-12-25-246,2025123030273410,Local Sand Previous Dues 13.2k,,Debit
+R_2512257,BCH2512109,30-Dec-25,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 9A,Bibi Arjan,400000,,MR-12-25-11,,SB No. 1433462,Hillcrest Flat 9A Total 26 Lac,,Credit
+R_2512258,BCH2512110,30-Dec-25,S CUBE Sophia,Revenue,S CUBE Sophia Flat 3C,Abdul Halim,100000,,MR-12-25-12,,536412059271,Sophia Flat 3C Total 79.725 Lac,,Credit
+R_2512259,BCH2512111,30-Dec-25,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,34000,,V-12-25-247,202512302164959,Jashim SophiaTotal 89K out of 1170k,,Debit
+R_2512260,BCH2512112,30-Dec-25,Office,Office Cost,Office Misc Cost,Alvi Hasan,,6100,,V-12-25-248,20251230307413900,Misc Office Cost,,Debit
+R_2512261,BCH2512113,31-Dec-25,Masumia Madrasha,Project Cost,EED PC,Bappa Dutta,,20000,,V-12-25-249,20260101236309,EED Bappa for Safety Canopy,,Debit
+R_2512262,BCH2512114,31-Dec-25,Masumia Madrasha,Plumbing Materials,Plumbing Materials,Md. Mamun,,29000,,V-12-25-250,20260101236661,Plumbing Materials 1st Bill Total 29k,,Debit
+R_2512263,BCH2512115,31-Dec-25,Mahmudabad,Raw Materials,Cement,Royal Cement,,45500,,V-12-25-251,20260101237359,Cement @455Tk.,,Debit
+R_2512264,BCH2512116,31-Dec-25,Mahmudabad,Project Cost,EED PC,Akash Nath,,100000,,V-12-25-252,202601012260841,EED Akash Babu PC Advance,,Debit
+R_2512265,BCH2512117,31-Dec-25,Mahmudabad,Raw Materials,Local Sand,Soha Enterprise,,36000,,V-12-25-253,202601012197013,Supplier Khokon Due 150k,,Debit
+R_2512266,BCH2512118,31-Dec-25,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,26000,,V-12-25-254,202601012198037,Mosaic Rubel Total CoxTSC 122k,,Debit
+R_2512267,BCH2512119,31-Dec-25,Masumia Madrasha,Labour Payment,Electric Contractor,Md. Hasan,,10000,,V-12-25-255,20260101317199100,Electric Hasan Total,,Debit
+R_2512268,BCH2512119,31-Dec-25,Masumia Madrasha,Labour Payment,Electric Contractor,Md. Hasan,,8000,,V-12-25-255,20260101317199100,Plumber Rabbi CoxTSC Total 74.5k,,Debit
+R_2601001,BCH2601001,01-Jan-26,Office,Office Cost,Office Misc Cost,Mishu Hasan,,12240,,V-01-26-001,2026010101-7-407335,Misc Office Product Order,,Debit
+R_2601002,BCH2601002,01-Jan-26,Krishna Kumari,Labour Payment,Electric Contractor,Md. Hasan,,5000,,V-01-26-002,2026010101-7-713492,Hasan KKumari Total 56k,,Debit
+R_2601003,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,600,,V-01-26-003,202601012679708,Electric Materials Transport and Van,,Debit
+R_2601004,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,500,,V-01-26-003,202601012679708,CAD Door Frame Transport Cost Cox TSC,,Debit
+R_2601005,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,500,,V-01-26-003,202601012679708,CAD Door Frame Transport Cost Masumia,,Debit
+R_2601006,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,400,,V-01-26-003,202601012679708,Cox TSC Electric Materials Van,,Debit
+R_2601007,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,1950,,V-01-26-003,202601012679708,Brick Breaking Manually,,Debit
+R_2601008,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,500,,V-01-26-003,202601012679708,Pay to Debashish for Revise,,Debit
+R_2601009,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,1170,,V-01-26-003,202601012679708,Deeptubewel Contractor Site Visit CoxTSC,,Debit
+R_2601010,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,1170,,V-01-26-003,202601012679708,Deeptubewel Contractor Site Visit Masumia,,Debit
+R_2601011,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,1100,,V-01-26-003,202601012679708,Khagrachari Visit For Revise Signature,,Debit
+R_2601012,BCH2601003,01-Jan-26,CoxTSC,Electric Materials,Materials Carrying,Md. Mamun,,5000,,V-01-26-003,202601012679708,Plumbing Materials 2nd Bill Total 34k,,Debit
+R_2601013,BCH2601004,01-Jan-26,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,56000,,V-01-26-013,202601012697532,Khoraki Total 54.44Lac,,Debit
+R_2601014,BCH2601004,01-Jan-26,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,9000,,V-01-26-013,202601012697532,2 Truck Local Sand (Bill No. 99),,Debit
+R_2601015,BCH2601004,01-Jan-26,CoxTSC,Labour Payment,Civil Contractor,Faisal Alam,,22590,,V-01-26-013,202601012697532,251 Cft @90Tk/Cft (Bill No. 97),,Debit
+R_2601016,BCH2601005,01-Jan-26,S CUBE Hillcrest,Raw Materials,Rebar,Steel Plus,,282000,,V-01-26-016,202601012702778,Rebar 3.5 Ton @ 79.5k/Ton + 3.6k Carrying,,Debit
+R_2601017,BCH2601006,01-Jan-26,Masumia Madrasha,Plumbing Materials,Plumbing Materials,K M Trading,,35000,,V-01-26-017,202601012686867,Plumbing Materials 3rd Bill Total 69k,,Debit
+R_2601018,BCH2601007,03-Jan-26,Masumia Madrasha,Raw Materials,Cement,NGS Cement,,102300,,V-01-26-018,2026010303-2-379016,Cement @465tK.,,Debit
+R_2601019,BCH2601008,03-Jan-26,Masumia Madrasha,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,10000,,V-01-26-019,2026010303-7-555019,Plumber Rabbi Masumia Total10k,,Debit
+R_2601020,BCH2601009,03-Jan-26,Office,Office Cost,Office Misc Cost,Sultan Limon,,3995,,V-01-26-020,202601032555971,Misc Bill & Stationary,,Debit
+R_2601021,BCH2601009,03-Jan-26,Krishna Kumari,Labour Payment,Paint Contractor,Md. Mamun,,1500,,V-01-26-021,202601032555971,Paint Work KKumari Total 12.3k Out of 170k,,Debit
+R_2601022,BCH2601009,03-Jan-26,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,10000,,V-01-26-022,202601032555971,Fazlu Khoraki Total 819.5K,,Debit
+R_2601023,BCH2601009,03-Jan-26,CoxTSC,Project Cost,Project Misc Cost,Md. Mamun,,1600,,V-01-26-023,202601032555971,Flexible Pipe 250 ft @8Tk./ft,,Debit
+R_2601024,BCH2601009,03-Jan-26,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,16200,,V-01-26-024,202601032555971,Local Sand 600 Cft @27Tk./Cft,,Debit
+R_2601025,BCH2601009,03-Jan-26,S CUBE Sophia,Project Cost,Electric Meter Recharge,BPDB,,5000,,V-01-26-025,202601032555971,Electric Meter Recharge Total 5k Jan 26,,Debit
+R_2601026,BCH2601009,03-Jan-26,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,6500,,V-01-26-026,202601032555971,Civil Contractor Total245.4K,,Debit
+R_2601027,BCH2601009,03-Jan-26,S CUBE Hillcrest,Electric Materials,Electric Materials,Sultan Limon,,8500,,V-01-26-027,202601032555971,10th Slab Electric Materials,,Debit
+R_2601028,BCH2601009,03-Jan-26,Krishna Kumari,Raw Materials,Stone,Sultan Limon,,21000,,V-01-26-028,202601032555971,Stone 100Cft @210Tk.,,Debit
+R_2601029,BCH2601009,03-Jan-26,Masumia Madrasha,Project Cost,EED PC,EED CoxBazar Office,,4000,,V-01-26-029,202601032555971,Pay to Debashish for Revise Masumia,,Debit
+R_2601030,BCH2601010,2026-01-04,S CUBE Hillcrest,Raw Materials,Cement,Shah Cement,,90000,,V-01-26-030,20260104-2-158574,For 10th Slab of Hillcrest @450Tk./Bag 200 Bag,https://drive.google.com/file/d/1oFH-RrgA-1jfg_T-XIGhq2NYE3K76OCI/view?usp=drivesdk,Debit
+R_2601031,BCH2601011,2026-01-05,S CUBE Hillcrest,Raw Materials,Brick Chips,Sultan Limon,,132000,,V-01-26-031,20260105-0-226390,1200 Cft Khoa @ 110Tk./Cft For Hillcrest 10th Slab,https://drive.google.com/file/d/1d3iBIztFz0zkyHiGnsgq3kjzyGb9QN_m/view?usp=drivesdk,Debit
+R_2601032,BCH2601012,2026-01-05,Masumia Madrasha,Labour Payment,Plumbing Contractor,Abdul Aziz Rabbi,,10000,,V-01-26-032,20260105-7-273800,Plumber Rabbi Masumia Total 10k,https://drive.google.com/file/d/1KcZI29pzyTUGwm0UufegBrcHbKvodI1R/view?usp=drivesdk,Debit
+R_2601033,BCH2601013,2026-01-05,S CUBE Sophia,Labour Payment,Civil Contractor,Jashim Uddin,,34650,,V-01-26-033,20260105-2-237921,Jashim SophiaTotal 123.65K out of 1170k,https://drive.google.com/file/d/1SuekGlX429UQNsI9gbsw6ZsUvsWtojLU/view?usp=drivesdk,Debit
+R_2601034,BCH2601013,2026-01-05,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,62700,,V-01-26-034,20260105-2-237921,Civil Contractor Total 308.1K,https://drive.google.com/file/d/1Twh8Gt8YqUzfTB_cKZfvC72eMgaGoI-U/view?usp=drivesdk,Debit
+R_2601035,BCH2601013,2026-01-05,Mahmudabad,Labour Payment,Civil Contractor,Fazlu,,16500,,V-01-26-035,20260105-2-237921,Fazlu Khoraki Total 836K,https://drive.google.com/file/d/1TD0DYFOKMLz2ncUIRnf0zXiU9GXjfVJA/view?usp=drivesdk,Debit
+R_2601036,BCH2601013,2026-01-05,S CUBE Hillcrest,Labour Payment,Electric Contractor,Rohomot,,5000,,V-01-26-036,20260105-2-237921,Hillcreast Electric Contractor Total 20k,https://drive.google.com/file/d/1HFibM5l1rB2Kas0_eyTMPvalJMSdK1AZ/view?usp=drivesdk,Debit
+R_2601037,BCH2601014,2026-01-05,Masumia Madrasha,Labour Payment,Civil Contractor,Faisal Alam,,56000,,V-01-26-037,20260105-2-245795,Khoraki Total 2042.1 K,https://drive.google.com/file/d/1rhAe4aXrZkDXCxmuCn_LkeXjGePsAySZ/view?usp=drivesdk,Debit
+R_2601038,BCH2601015,2026-01-05,Krishna Kumari,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,9000,,V-01-26-038,20260105-2-239685,Mosaic Rubel KKumari Total 196k,https://drive.google.com/file/d/1TFeecmFmXkIF_aSUyXcXVTCaYcRxbIti/view?usp=drivesdk,Debit
+R_2601039,BCH2601015,2026-01-05,Mahmudabad,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,16000,,V-01-26-039,20260105-2-239685,Mosaic Rubel Mahmudabad Total 33.5k,https://drive.google.com/file/d/1qyItZiuEOvplmlhDx9e06GIo-9JFx6ji/view?usp=drivesdk,Debit
+R_2601040,BCH2601016,2026-01-06,Mahmudabad,Project Cost,Project Misc Cost,Nazrul Islam,,17200,,V-01-26-040,20260106-7-276905,Civil work Misc Cost,https://drive.google.com/file/d/1XwdgqeGSWsWFNkzCta5H7cZC65fW2zOZ/view?usp=drivesdk,Debit
+R_2601041,BCH2601017,2026-01-06,Krishna Kumari,Project Cost,Project Staff Salary,Nazrul,,10000,,V-01-26-041,20260106-2-326265,Krishnakumari Guard (01918833718),https://drive.google.com/file/d/1QR6iulM83Jp3Fc2h4mopGZFeHP6TsywR/view?usp=drivesdk,Debit
+R_2601042,BCH2601017,2026-01-06,Mahmudabad,Project Cost,Project Staff Salary,Sunny,,7000,,V-01-26-042,20260106-2-326265,Mahmudabad Guard (01828497879),https://drive.google.com/file/d/1n48hL52IbqNkE1lrlZsjiwfNO2GbeSk4/view?usp=drivesdk,Debit
+R_2601043,BCH2601017,2026-01-06,Masumia Madrasha,Project Cost,Project Staff Salary,Salam,,7000,,V-01-26-043,20260106-2-326265,Masumia Guard (01517839468),https://drive.google.com/file/d/1WfbNcnOxmeju16XUJLYi8C-y1G4SEjYz/view?usp=drivesdk,Debit
+R_2601044,BCH2601017,2026-01-06,CoxTSC,Project Cost,Project Staff Salary,Kader,,12000,,V-01-26-044,20260106-2-326265,CoxTSC Guard (01852882245),https://drive.google.com/file/d/18bYpwKxgUXeEUd0qYG1SeeglQCmasvX-/view?usp=drivesdk,Debit
+R_2601045,BCH2601017,2026-01-06,Office,Offic Cost,Staff Salary,Ismail,,6000,,V-01-26-045,20260106-2-326265,Office Peon (01342383345),https://drive.google.com/file/d/1AlPps0t6-lw-CblgS9WZuGu0vhOlWJuO/view?usp=drivesdk,Debit
+R_2601046,BCH2601017,2026-01-06,S CUBE Sophia,Project Cost,Project Misc Cost,Aziz,,13000,,V-01-26-046,20260106-2-326265,Sophia Guard (01869421928),https://drive.google.com/file/d/19b0B5R6_5FIKEf9uQPxGr8_bS5nbzAMT/view?usp=drivesdk,Debit
+R_2601047,BCH2601017,2026-01-06,S CUBE Hillcrest,Project Cost,Project Staff Salary,Md. Hridoy,,12000,,V-01-26-047,20260106-2-326265,Hillcrest Guard (01818500361),https://drive.google.com/file/d/15uNvYPlqM193MlNBGZmWqHwI8fpxmR3k/view?usp=drivesdk,Debit
+R_2601048,BCH2601017,2026-01-06,S CUBE Hillcrest,Project Cost,Project Misc Cost,Jahangir,,4000,,V-01-26-048,20260106-2-326265,Hillcrest Guard (01843952700),https://drive.google.com/file/d/1bCeYPXD4ZjEFGmq0D6ZSQuDOOpo3w2Rc/view?usp=drivesdk,Debit
+R_2601049,BCH2601018,2026-01-06,S CUBE Hillcrest,Labour Payment,Civil Contractor,Jashim Uddin,,38000,,V-01-26-049,20260106-2-328334,Civil Contractor Total 346.1K,https://drive.google.com/file/d/1TrBK_63ImQzbjLdlI6ac6UpCy-crjesr/view?usp=drivesdk,Debit
+R_2601050,BCH2601018,2026-01-06,S CUBE Hillcrest,Raw Materials,Local Sand,Sultan Limon,,32400,,V-01-26-050,20260106-2-328334,1200Cft @27Tk./Cft,https://drive.google.com/file/d/1g2FO8_RxLben4OYZLZ_FH3I4RpRL67vg/view?usp=drivesdk,Debit
+R_2601051,BCH2601018,2026-01-06,Krishna Kumari,Project Cost,Project Misc Cost,Sultan Limon,,7000,,V-01-26-051,20260106-2-328334,Deep Tubewel Repair,https://drive.google.com/file/d/1E7nAfyxIMP4bH4QBUcR29c-LUgPNMOoc/view?usp=drivesdk,Debit
+R_2601052,BCH2601018,2026-01-06,S CUBE Hillcrest,Project Cost,Project Misc Cost,Atik,,6000,,V-01-26-052,20260106-2-328334,For Brick Chips Donation,https://drive.google.com/file/d/15z8Vwq407mYKJt2-nF1Cw0Yvb_1XNek0/view?usp=drivesdk,Debit
+R_2601053,BCH2601018,2026-01-06,S CUBE Hillcrest,Raw Materials,Brick Chips,Sultan Limon,,11000,,V-01-26-053,20260106-2-328334,100 Cft Brick Chips @110Tk./Cft,https://drive.google.com/file/d/1c5iYvKrWApyjK9dlYM2UvKostiFuCQNg/view?usp=drivesdk,Debit
+R_2601054,BCH2601019,2026-01-06,CoxTSC,Labour Payment,Mosaic Contractor,Yeasin Arafat Rubel,,10000,,V-01-26-054,202601062388035,Mosaic Rubel Total CoxTSC 132k,https://drive.google.com/file/d/1YCVTavEFS-NfkGFa8XrYZCwSzexOoqmW/view?usp=drivesdk,Debit
+R_2601055,BCH2601020,2026-01-07,Krishna Kumari,Raw Materials,Cement,NGS Cement,,45000,,V-01-26-055,,KKumari Cement 100 Bag @450Tk.,,Debit
+R_2601056,BCH2601021,2026-01-15,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,432000,,MR-01-26-01,,260101,"Hillcrest Flat 5A Total 39,76,800 Tk.",https://drive.google.com/file/d/1XBd_BQtzzmP9FlxRE1XlYt9SgxHPpnMP/view?usp=drivesdk,Credit
+R_2601057,BCH2601022,2026-01-15,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,432000,,MR-01-26-02,,Cash260101,"Hillcrest Flat 5A Total 39,76,800 Tk.",https://drive.google.com/file/d/1TBSsbDOUBFDJg8AvQ545AtEiBOhMqSzt/view?usp=drivesdk,Credit
+R_2601058,BCH2601023,2026-01-15,S CUBE Hillcrest,Revenue,S CUBE Hillcrest Flat 5A,Mostafizur Rahman,432000,,MR-01-26-03,,Cash260101,"Hillcrest Flat 5A Total 39,76,800 Tk.",https://drive.google.com/file/d/1EVopSVaSrtg_DnAzmSrunkNOvjlD3QuP/view?usp=drivesdk,Credit

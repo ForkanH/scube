@@ -1,0 +1,156 @@
+pr_id,name,entity_type
+PR001,S CUBE UCB,Vendor
+PR002,Royal Cement,Supplier
+PR003,Shah Cement,Supplier
+PR004,NGS Cement,Supplier
+PR005,Diamond Cement,Supplier
+PR006,Aramit Cement,Supplier
+PR007,Faisal Alam,Contractor
+PR008,Rubel,Contractor
+PR009,Md. Jewel,Contractor
+PR010,Abu Jafor,Contractor
+PR011,Arif,Contractor
+PR012,Md. Hasan,Contractor
+PR013,Md. Fokrul,Contractor
+PR014,Robin,Contractor
+PR015,Biplob,Contractor
+PR016,Abdul Aziz Rabbi,Contractor
+PR017,Fazlu,Contractor
+PR018,Ebrahim,Contractor
+PR019,Bible Dutta,Contractor
+PR020,Kobir,Contractor
+PR021,Yeasin Arafat Rubel,Contractor
+PR022,Md. Shobuz,Contractor
+PR023,Redwanul Islam Rayhan,Contractor
+PR024,Jashim Uddin,Contractor
+PR025,Abdul Mannan,Contractor
+PR026,Mansur Alam,Contractor
+PR027,Shofiq,Contractor
+PR028,Rohomot,Contractor
+PR029,Md. Hanif,Supplier
+PR030,Shamsul Alam,Supplier
+PR031,EED AG CoxBazar,Vendor
+PR032,EED CoxBazar Office,Vendor
+PR033,EED Ctg Office,Vendor
+PR034,EED Ex-En Ctg,Vendor
+PR035,EED Ex-En CoxBazar,Vendor
+PR036,EED SE Ctg,Vendor
+PR037,EED HQ,Vendor
+PR038,Aakash Nath,Vendor
+PR039,Biddut Dey,Vendor
+PR040,Khairul,Vendor
+PR041,Satta Babu,Vendor
+PR042,Bappa Dutta,Vendor
+PR043,Mahmub Mazumder,Vendor
+PR044,Shorobindu,Vendor
+PR045,Lighting Gallery,Supplier
+PR046,Nabi Light House,Supplier
+PR047,Link Electric,Supplier
+PR048,Mamun,Employee
+PR049,M A Sabur,Employee
+PR050,Asaduzzaman Masud,Employee
+PR051,Abu Sayeed Shakil,Employee
+PR052,Sultan Mahmud Limon,Employee
+PR053,Badshah,Employee
+PR054,Nazrul,Employee
+PR055,Sunny,Employee
+PR056,Salam,Employee
+PR057,Kader,Employee
+PR058,Ismail,Employee
+PR059,Aziz,Employee
+PR060,Jahangir,Employee
+PR061,Md. Hridoy,Employee
+PR062,New Amanat Shah,Supplier
+PR063,Rajib Karmakar,Supplier
+PR064,Akter Bhai,Supplier
+PR065,Rustam Ali Suman,Supplier
+PR066,Tusdid Sabur Tohfa,Insider
+PR067,Johir rayhan,Insider
+PR068,Omar Faruque Bablu,Insider
+PR069,Partical Point,Vendor
+PR070,Rahat Islam,Vendor
+PR071,Mahbubur Rashid,Land Owner
+PR072,Abdul Hannan,Land Owner
+PR073,Anwarul Islam,Land Owner
+PR074,Md. Younus,Vendor
+PR075,Md. Liton,Vendor
+PR076,Nazrul Islam,Vendor
+PR077,Alamgir Shipon,Vendor
+PR078,Md Ramiz Uddin,Vendor
+PR079,Fasion Mosaic,Supplier
+PR080,Glass Collection,Supplier
+PR081,Siam Bangla Industries Ltd.,Supplier
+PR082,Karnafully Agency,Supplier
+PR083,Mamun & Brothers,Supplier
+PR084,K M Trading,Supplier
+PR085,Build Aid,Supplier
+PR086,Sharmin Akter,Client
+PR087,Masudul Hoque,Client
+PR088,Nusrat Armin,Client
+PR089,Md. Rashed Hossen,Client
+PR090,Jahid Hossain,Client
+PR091,Mostafizur Rahman,Client
+PR092,Md. Shakhawat Hossain,Client
+PR093,Chowdhury Kaikobad Hasnain,Client
+PR094,Kazi Md Adel,Client
+PR095,Raisa Sharmin Murtaza,Client
+PR096,Md. Mamun,Client
+PR097,Bibi Arjan,Client
+PR098,Waiting For Client,Client
+PR099,Azizul Hoque,Client
+PR100,Nasima Akter,Client
+PR101,Abdul Halim,Client
+PR102,SM Sarwar Kamal,Client
+PR103,Toslim Uddin,Client
+PR104,Jashim Uddin,Client
+PR105,Nikaruzzaman,Client
+PR106,Rashida Ferdaus,Client
+PR107,Faishal Abedin,Client
+PR108,Bibi Hurain,Client
+PR109,Shamima Akter Chy,Client
+PR110,Khaleda Begum,Client
+PR111,Hasan Murad,Client
+PR112,Islam Client_01,Client
+PR113,Islam Client_02,Client
+PR114,Islam Client_03,Client
+PR115,Islam Client_04,Client
+PR116,Islam Client_05,Client
+PR117,Islam Client_06,Client
+PR118,Islam Client_07,Client
+PR119,Islam Client_08,Client
+PR120,Hasnat Corporation,Client
+PR121,Abdullah Titu,Client
+PR122,Brothers Syndicate,Client
+PR123,Soha Enterprise,Supplier
+PR124,Didar Alam,Supplier
+PR125,Mohsin Reza,Supplier
+PR126,Shahjahan,Supplier
+PR127,Atik,Supplier
+PR128,Imam Hossain,Supplier
+PR129,Saifudin,Supplier
+PR130,Nurul Absar,Supplier
+PR131,Alauddin Store,Supplier
+PR132,Zasim Uddin,Supplier
+PR133,HM Steel Ltd.,Supplier
+PR134,SK Steel Mart,Supplier
+PR135,Steel Plus,Supplier
+PR136,Unique Builders,Supplier
+PR137,Sayed Traders,Supplier
+PR138,Akhi Enterprise,Supplier
+PR139,Mahdiya Trading,Supplier
+PR140,Moin Shahriar,Supplier
+PR141,BPDB,Supplier
+PR142,Link3,Supplier
+PR143,Unknown,Vendor
+PR144,Tahera Begum,Vendor
+PR145,DKKS,Vendor
+PR146,Fakhar Uddin,Vendor
+PR147,Gauranga Das,Vendor
+PR148,M A Hasnat,Vendor
+PR149,Abu Sayeed,Vendor
+PR150,Sultan Limon,Vendor
+PR151,Md. Mamun,Vendor
+PR152,Md. Kader,Vendor
+PR153,Forkan Habib,Vendor
+PR154,Hasauzzaman Zitu,Vendor
+PR155,Khadim Ceramics Ltd.,Supplier
