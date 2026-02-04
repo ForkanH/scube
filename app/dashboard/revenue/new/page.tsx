@@ -474,7 +474,6 @@ export default function NewRevenuePage() {
                                                     handlePartyChange(entry.id, val, client?.name)
                                                 }}
                                                 placeholder="Select client account"
-                                                required
                                             />
                                             <Link
                                                 href="/dashboard/users"
