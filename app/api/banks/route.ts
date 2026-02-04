@@ -2,10 +2,23 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getSession } from "@/lib/auth";
 
-export async function GET() {
+export async function GET(request: Request) {
     try {
+        const { searchParams } = new URL(request.url);
+        const search = searchParams.get("search");
+
         const banks = await prisma.bank.findMany({
+            where: search
+                ? {
+                    OR: [
+                        { accountNumber: { contains: search } },
+                        { accountName: { contains: search } },
+                        { bankName: { contains: search } },
+                    ],
+                }
+                : undefined,
             orderBy: { accountName: "asc" },
+            take: search ? 10 : undefined,
         });
         return NextResponse.json({ data: banks });
     } catch (error) {

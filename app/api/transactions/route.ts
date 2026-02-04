@@ -39,41 +39,141 @@ export async function POST(request: Request) {
         }
 
         const body = await request.json();
-        const { date, projectId, categoryId, bankId, partyName, amount, description, type } = body;
 
-        // Find or create party
-        let partyId: string | undefined;
-        if (partyName) {
-            const party = await prisma.party.upsert({
-                where: { name: partyName },
-                update: {},
-                create: { name: partyName },
+        // Check if it's a batch request (new format) or single request (legacy)
+        if (body.entries && Array.isArray(body.entries)) {
+            // Batch request - multiple entries with shared batch_id
+            const { entries, bankDetails } = body as {
+                entries: Array<{
+                    projectId: string;
+                    categoryId: string;
+                    partyName: string;
+                    amount: number;
+                    description?: string;
+                }>;
+                bankDetails: {
+                    bankName: string;
+                    accountName: string;
+                    accountNumber: string;
+                };
+            };
+
+            if (!entries || entries.length === 0) {
+                return NextResponse.json({ error: "At least one entry is required" }, { status: 400 });
+            }
+
+            // Generate unique batch_id
+            const batchId = `BATCH-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
+            const currentDate = new Date();
+
+            // Find or create bank account
+            let bankId: string | undefined;
+            if (bankDetails && bankDetails.accountNumber) {
+                // First try to find existing bank by account number
+                let bank = await prisma.bank.findFirst({
+                    where: { accountNumber: bankDetails.accountNumber },
+                });
+
+                if (bank) {
+                    // Update existing bank details
+                    bank = await prisma.bank.update({
+                        where: { id: bank.id },
+                        data: {
+                            accountName: bankDetails.accountName,
+                            bankName: bankDetails.bankName,
+                        },
+                    });
+                } else {
+                    // Create new bank
+                    bank = await prisma.bank.create({
+                        data: {
+                            id: `BANK-${Date.now()}`,
+                            accountNumber: bankDetails.accountNumber,
+                            accountName: bankDetails.accountName,
+                            bankName: bankDetails.bankName,
+                            balance: 0,
+                        },
+                    });
+                }
+                bankId = bank.id;
+            }
+
+            // Create all transactions
+            const createdTransactions = [];
+            for (const entry of entries) {
+                // Find or create party
+                let partyId: string | undefined;
+                if (entry.partyName) {
+                    const party = await prisma.party.upsert({
+                        where: { name: entry.partyName },
+                        update: {},
+                        create: { name: entry.partyName },
+                    });
+                    partyId = party.id;
+                }
+
+                const transaction = await prisma.transaction.create({
+                    data: {
+                        date: currentDate,
+                        projectId: entry.projectId || undefined,
+                        categoryId: entry.categoryId || undefined,
+                        bankId,
+                        partyId,
+                        amount: entry.amount,
+                        type: (body.type as "DEBIT" | "CREDIT") || "DEBIT",
+                        status: "PENDING",
+                        description: entry.description,
+                        batchId,
+                        createdById: session.id,
+                    },
+                });
+                createdTransactions.push(transaction);
+            }
+
+            return NextResponse.json({
+                data: createdTransactions,
+                batchId,
+                message: `Successfully created ${createdTransactions.length} transaction(s)`
             });
-            partyId = party.id;
+        } else {
+            // Legacy single transaction request
+            const { date, projectId, categoryId, bankId, partyName, amount, description, type } = body;
+
+            // Find or create party
+            let partyId: string | undefined;
+            if (partyName) {
+                const party = await prisma.party.upsert({
+                    where: { name: partyName },
+                    update: {},
+                    create: { name: partyName },
+                });
+                partyId = party.id;
+            }
+
+            // Create transaction
+            const transaction = await prisma.transaction.create({
+                data: {
+                    date: new Date(date),
+                    projectId: projectId || undefined,
+                    categoryId: categoryId || undefined,
+                    bankId: bankId || undefined,
+                    partyId,
+                    amount: parseFloat(amount),
+                    type: type || "DEBIT",
+                    status: "PENDING",
+                    description,
+                    createdById: session.id,
+                },
+            });
+
+            return NextResponse.json({ data: transaction });
         }
-
-        // Create transaction
-        const transaction = await prisma.transaction.create({
-            data: {
-                date: new Date(date),
-                projectId: projectId || undefined,
-                categoryId: categoryId || undefined,
-                bankId: bankId || undefined,
-                partyId,
-                amount: parseFloat(amount),
-                type: type || "DEBIT",
-                status: "PENDING",
-                description,
-                createdById: session.id,
-            },
-        });
-
-        return NextResponse.json({ data: transaction });
     } catch (error) {
         console.error("Transaction create error:", error);
         return NextResponse.json({ error: "Failed to create transaction" }, { status: 500 });
     }
 }
+
 
 export async function PATCH(request: Request) {
     try {

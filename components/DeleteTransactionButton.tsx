@@ -9,6 +9,8 @@ interface DeleteTransactionButtonProps {
     id: string;
 }
 
+import PremiumTooltip from "./PremiumTooltip";
+
 export default function DeleteTransactionButton({ id }: DeleteTransactionButtonProps) {
     const [isDeleting, setIsDeleting] = useState(false);
     const router = useRouter();
@@ -38,13 +40,14 @@ export default function DeleteTransactionButton({ id }: DeleteTransactionButtonP
     };
 
     return (
-        <button
-            onClick={handleDelete}
-            disabled={isDeleting}
-            className="p-2 hover:bg-white/10 rounded-lg text-muted-foreground hover:text-red-500 transition-colors disabled:opacity-50"
-            title="Delete"
-        >
-            {isDeleting ? <Loader2 size={14} className="animate-spin" /> : <Trash2 size={14} />}
-        </button>
+        <PremiumTooltip content="Delete Record" variant="error" position="left">
+            <button
+                onClick={handleDelete}
+                disabled={isDeleting}
+                className="p-2 hover:bg-white/10 rounded-lg text-muted-foreground hover:text-red-500 transition-colors disabled:opacity-50"
+            >
+                {isDeleting ? <Loader2 size={14} className="animate-spin" /> : <Trash2 size={14} />}
+            </button>
+        </PremiumTooltip>
     );
 }

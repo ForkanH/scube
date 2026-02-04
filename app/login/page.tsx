@@ -75,15 +75,15 @@ export default function LoginPage() {
                         S CUBE <span className="text-scube-primary">Insiders</span>
                     </h1>
                     <p className="text-white/30 font-bold uppercase tracking-widest text-[10px] mt-3 font-sans">
-                        Construction Management Portal
+                        Internal Management System
                     </p>
                 </div>
 
                 {/* Login Card */}
                 <div className="card shadow-2xl border-white/5 bg-white/[0.02] backdrop-blur-2xl p-10 rounded-[2.5rem]">
                     <div className="mb-12 text-center">
-                        <h2 className="text-2xl font-display font-black text-white tracking-brand">Authentication</h2>
-                        <p className="text-white/30 text-xs mt-2 font-bold uppercase tracking-widest">Secure Access Protocol</p>
+                        <h2 className="text-2xl font-display font-black text-white tracking-brand">Welcome Back</h2>
+                        <p className="text-white/30 text-xs mt-2 font-bold uppercase tracking-widest">Login to your account</p>
                     </div>
 
                     {/* Error Message */}
@@ -101,13 +101,13 @@ export default function LoginPage() {
                     <form onSubmit={handleSubmit} className="space-y-8">
                         <div className="space-y-3">
                             <label className="text-[10px] font-black text-white/40 uppercase tracking-[0.2em] ml-2">
-                                Email Identity
+                                Email Address
                             </label>
                             <input
                                 type="email"
                                 value={email}
                                 onChange={(e) => setEmail(e.target.value)}
-                                placeholder="identity@scube.com"
+                                placeholder="your.email@scube.com"
                                 className="input-field h-16 text-sm bg-white/[0.03] border-white/5 focus:bg-white/[0.05] text-white"
                                 required
                             />
@@ -116,7 +116,7 @@ export default function LoginPage() {
                         <div className="space-y-3">
                             <div className="flex items-center justify-between ml-2">
                                 <label className="text-[10px] font-black text-white/40 uppercase tracking-[0.2em]">
-                                    Security Key
+                                    Password
                                 </label>
                             </div>
                             <div className="relative">
@@ -147,7 +147,7 @@ export default function LoginPage() {
                                 <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                             ) : (
                                 <span className="flex items-center justify-center gap-3 relative z-10 transition-transform group-hover:translate-x-1">
-                                    Establish Link
+                                    Login
                                     <LogIn size={16} />
                                 </span>
                             )}
@@ -156,7 +156,7 @@ export default function LoginPage() {
 
                     <div className="mt-12 pt-8 border-t border-white/5 text-center">
                         <button type="button" className="text-[10px] font-black text-white/20 hover:text-scube-primary uppercase tracking-[0.2em] transition-colors">
-                            Forgot Access Credentials?
+                            Forgot Password?
                         </button>
                     </div>
                 </div>
@@ -167,7 +167,7 @@ export default function LoginPage() {
                     </p>
                     <div className="flex items-center justify-center gap-8 mt-6">
                         <Link href="/" className="text-white/40 hover:text-white text-[10px] font-black uppercase tracking-widest transition-all flex items-center gap-2 group">
-                            <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" /> Portal Entrance
+                            <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" /> Back to Home
                         </Link>
                     </div>
                 </div>

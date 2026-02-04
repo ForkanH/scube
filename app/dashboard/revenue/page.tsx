@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import DownloadPDFButton from "@/components/DownloadPDFButton";
 import DeleteTransactionButton from "@/components/DeleteTransactionButton";
+import TooltipLink from "@/components/TooltipLink";
 
 export default async function RevenuePage() {
     const session = await getSession();
@@ -230,13 +231,14 @@ export default async function RevenuePage() {
                                         <td className="px-6 py-5">
                                             <div className="flex justify-end gap-2">
                                                 {(session?.role !== "EMPLOYEE" || tx.status === "PENDING") && (
-                                                    <Link
+                                                    <TooltipLink
                                                         href={`/dashboard/revenue/edit/${tx.id}`}
                                                         className="p-2 hover:bg-white/10 rounded-lg text-muted-foreground hover:text-scube-primary transition-colors"
-                                                        title="Edit"
+                                                        content="Edit Record"
+                                                        position="left"
                                                     >
                                                         <Pencil size={14} />
-                                                    </Link>
+                                                    </TooltipLink>
                                                 )}
                                                 {session?.role !== "EMPLOYEE" && (
                                                     <DeleteTransactionButton id={tx.id} />

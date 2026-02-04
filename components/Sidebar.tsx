@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -23,6 +24,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import ThemeToggle from "./ThemeToggle";
+import PremiumTooltip from "./PremiumTooltip";
 
 interface NavItem {
     label: string;
@@ -119,6 +121,7 @@ interface SidebarProps {
 
 export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse, onClose }: SidebarProps) {
     const pathname = usePathname();
+    const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
 
     const filteredNavItems = navItems.filter((item) =>
         item.roles.includes(user.role)
@@ -223,55 +226,61 @@ export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse,
                                     .map((item, idx) => {
                                         const isActive = pathname === item.href;
                                         return (
-                                            <li key={item.href} className="w-full relative px-1">
-                                                <Link
-                                                    href={item.href}
-                                                    className={cn(
-                                                        "flex items-center rounded-2xl transition-all duration-500 group relative overflow-hidden w-full",
-                                                        isCollapsed ? "justify-center h-12 w-12 mx-auto" : "gap-4 px-5 h-12",
-                                                        isActive
-                                                            ? "text-foreground dark:text-white"
-                                                            : "text-muted-foreground/50 dark:text-white/30 hover:text-foreground dark:hover:text-white"
-                                                    )}
-                                                    title={isCollapsed ? item.label : undefined}
+                                            <li key={item.href} className="w-full relative px-1 group">
+                                                <PremiumTooltip
+                                                    content={item.label}
+                                                    className="w-full"
+                                                    position="right"
+                                                    isVisible={isCollapsed && !isUserMenuOpen}
                                                 >
-                                                    {/* Floating Active Indicator (Pill Style) */}
-                                                    {isActive && (
-                                                        <motion.div
-                                                            layoutId="navActive_Pill"
-                                                            className="absolute inset-0 bg-secondary dark:bg-white/[0.05] rounded-2xl border border-scube-primary/30 dark:border-scube-primary/20 -z-10 shadow-lg shadow-scube-primary/5"
-                                                            transition={{ type: "spring", stiffness: 350, damping: 30 }}
-                                                        />
-                                                    )}
-
-                                                    <item.icon
-                                                        size={18}
+                                                    <Link
+                                                        href={item.href}
                                                         className={cn(
-                                                            "transition-all duration-500 shrink-0 z-10",
-                                                            isActive ? "text-scube-primary scale-110" : "group-hover:text-scube-primary group-hover:scale-110"
+                                                            "flex items-center rounded-2xl transition-all duration-500 group/navItem relative overflow-hidden w-full",
+                                                            isCollapsed ? "justify-center h-12 w-12 mx-auto" : "gap-4 px-5 h-12",
+                                                            isActive
+                                                                ? "text-foreground dark:text-white"
+                                                                : "text-muted-foreground/50 dark:text-white/30 hover:text-foreground dark:hover:text-white"
                                                         )}
-                                                    />
+                                                    >
+                                                        {/* Floating Active Indicator (Pill Style) */}
+                                                        {isActive && (
+                                                            <motion.div
+                                                                layoutId="navActive_Pill"
+                                                                className="absolute inset-0 bg-secondary dark:bg-white/[0.05] rounded-2xl border border-scube-primary/30 dark:border-scube-primary/20 -z-10 shadow-lg shadow-scube-primary/5"
+                                                                transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                                                            />
+                                                        )}
 
-                                                    {!isCollapsed && (
-                                                        <motion.div
-                                                            initial={{ opacity: 0, x: -5 }}
-                                                            animate={{ opacity: 1, x: 0 }}
-                                                            transition={{ delay: idx * 0.05 }}
-                                                            className="flex-1 flex items-center justify-between min-w-0 z-10"
-                                                        >
-                                                            <span className="font-display font-black text-[11px] uppercase tracking-wider truncate">
-                                                                {item.label}
-                                                            </span>
-                                                            {isActive && (
-                                                                <motion.div
-                                                                    initial={{ scale: 0 }}
-                                                                    animate={{ scale: 1 }}
-                                                                    className="w-1.5 h-1.5 rounded-full bg-scube-primary shadow-lg shadow-scube-primary/50"
-                                                                />
+                                                        <item.icon
+                                                            size={18}
+                                                            className={cn(
+                                                                "transition-all duration-500 shrink-0 z-10",
+                                                                isActive ? "text-scube-primary scale-110" : "group-hover:text-scube-primary group-hover:scale-110"
                                                             )}
-                                                        </motion.div>
-                                                    )}
-                                                </Link>
+                                                        />
+
+                                                        {!isCollapsed && (
+                                                            <motion.div
+                                                                initial={{ opacity: 0, x: -5 }}
+                                                                animate={{ opacity: 1, x: 0 }}
+                                                                transition={{ delay: idx * 0.05 }}
+                                                                className="flex-1 flex items-center justify-between min-w-0 z-10"
+                                                            >
+                                                                <span className="font-display font-black text-[11px] uppercase tracking-wider truncate">
+                                                                    {item.label}
+                                                                </span>
+                                                                {isActive && (
+                                                                    <motion.div
+                                                                        initial={{ scale: 0 }}
+                                                                        animate={{ scale: 1 }}
+                                                                        className="w-1.5 h-1.5 rounded-full bg-scube-primary shadow-lg shadow-scube-primary/50"
+                                                                    />
+                                                                )}
+                                                            </motion.div>
+                                                        )}
+                                                    </Link>
+                                                </PremiumTooltip>
                                             </li>
                                         );
                                     })}
@@ -288,12 +297,12 @@ export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse,
             )}>
                 {/* Advanced User Control */}
                 <div className={cn(
-                    "rounded-[1.5rem] bg-secondary/30 dark:bg-white/[0.02] border border-border dark:border-white/5 transition-all duration-500 relative group overflow-hidden",
+                    "rounded-[1.5rem] bg-secondary/30 dark:bg-white/[0.02] border border-border dark:border-white/5 transition-all duration-500 relative group overflow-visible",
                     isCollapsed ? "p-1" : "p-2"
                 )}>
                     <div className={cn(
                         "flex items-center transition-all duration-500",
-                        isCollapsed ? "flex-col py-1" : "gap-3"
+                        isCollapsed ? "flex-col py-1 gap-1" : "gap-3"
                     )}>
                         {/* Status Pulse */}
                         {!isCollapsed && (
@@ -304,9 +313,24 @@ export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse,
                         )}
 
                         {/* Interactive Avatar */}
-                        <div className="w-10 h-10 shrink-0 rounded-2xl bg-scube-primary/10 flex items-center justify-center border border-scube-primary/20 transition-all duration-500 group-hover:border-scube-primary/50 group-hover:rotate-6">
-                            <UserCircle className="text-scube-primary" size={22} />
-                        </div>
+                        <PremiumTooltip
+                            content="Account Menu"
+                            position="right"
+                            isVisible={isCollapsed && !isUserMenuOpen}
+                        >
+                            <button
+                                onClick={() => isCollapsed && setIsUserMenuOpen(!isUserMenuOpen)}
+                                className={cn(
+                                    "w-10 h-10 shrink-0 rounded-2xl bg-scube-primary/10 flex items-center justify-center border border-scube-primary/20 transition-all duration-500 group-hover:border-scube-primary/50 relative",
+                                    isCollapsed && isUserMenuOpen ? "bg-scube-primary/20 rotate-0 scale-110" : "group-hover:rotate-6"
+                                )}
+                            >
+                                <UserCircle className="text-scube-primary" size={22} />
+                                {isCollapsed && isUserMenuOpen && (
+                                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-scube-primary rounded-full border-2 border-white dark:border-[#050505] animate-bounce" />
+                                )}
+                            </button>
+                        </PremiumTooltip>
 
                         {!isCollapsed && (
                             <motion.div
@@ -322,27 +346,48 @@ export default function Sidebar({ user, isMobile, isCollapsed, onToggleCollapse,
                         )}
 
                         {/* Dual Action Layer */}
-                        <div className={cn(
-                            "flex items-center transition-all duration-500",
-                            isCollapsed ? "flex-col gap-2 mt-2 w-full" : "gap-1"
-                        )}>
-                            <div className={cn(
-                                "transition-all duration-500",
-                                isCollapsed ? "scale-100" : "scale-75 origin-right"
-                            )}>
-                                <ThemeToggle />
-                            </div>
-                            <button
-                                onClick={handleLogout}
-                                className={cn(
-                                    "p-2.5 rounded-xl text-muted-foreground/30 hover:text-rose-500 hover:bg-rose-500/10 transition-all duration-500 border border-transparent active:scale-90",
-                                    isCollapsed ? "w-full flex justify-center" : ""
-                                )}
-                                title="Secure Logout"
-                            >
-                                <LogOut size={16} strokeWidth={2.5} />
-                            </button>
-                        </div>
+                        <AnimatePresence mode="popLayout">
+                            {(!isCollapsed || isUserMenuOpen) && (
+                                <motion.div
+                                    initial={isCollapsed ? { height: 0, opacity: 0, marginTop: 0 } : { opacity: 1 }}
+                                    animate={isCollapsed ? { height: "auto", opacity: 1, marginTop: 4 } : { opacity: 1 }}
+                                    exit={isCollapsed ? { height: 0, opacity: 0, marginTop: 0 } : { opacity: 0 }}
+                                    transition={{
+                                        type: "spring",
+                                        stiffness: 300,
+                                        damping: 30,
+                                        opacity: { duration: 0.2 }
+                                    }}
+                                    className={cn(
+                                        "flex items-center",
+                                        isCollapsed ? "flex-col gap-2 w-full pt-1 overflow-hidden" : "gap-1 shrink-0 w-auto"
+                                    )}
+                                >
+                                    <div className={cn(
+                                        "transition-transform duration-300",
+                                        isCollapsed ? "scale-100" : "scale-75 origin-right"
+                                    )}>
+                                        <ThemeToggle />
+                                    </div>
+                                    <PremiumTooltip
+                                        content="Sign Out"
+                                        position="right"
+                                        variant="error"
+                                        isVisible={isCollapsed && isUserMenuOpen}
+                                    >
+                                        <button
+                                            onClick={handleLogout}
+                                            className={cn(
+                                                "p-2.5 rounded-xl text-muted-foreground/30 hover:text-rose-500 hover:bg-rose-500/10 transition-colors duration-300 border border-transparent active:scale-90 group",
+                                                isCollapsed ? "w-full flex justify-center relative" : ""
+                                            )}
+                                        >
+                                            <LogOut size={16} strokeWidth={2.5} />
+                                        </button>
+                                    </PremiumTooltip>
+                                </motion.div>
+                            )}
+                        </AnimatePresence>
                     </div>
                 </div>
             </div>

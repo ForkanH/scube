@@ -61,7 +61,7 @@ export default function Home() {
                                     Get Started <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
                                 <Link href="#features" className="btn-outline h-16 px-10 flex items-center bg-secondary/50 backdrop-blur-sm text-sm font-black uppercase tracking-widest border-border hover:border-scube-primary/30 transition-all">
-                                    Explore Platform
+                                    Learn More
                                 </Link>
                             </div>
                         </motion.div>
@@ -74,10 +74,10 @@ export default function Home() {
                             className="grid grid-cols-2 gap-6"
                         >
                             {[
-                                { icon: Building2, title: "Projects", desc: "Multi-project tracking", bg: "bg-scube-primary/5", color: "text-scube-primary" },
-                                { icon: Users, title: "User Roles", desc: "Role-based security", bg: "bg-blue-500/5", color: "text-blue-500" },
-                                { icon: FileText, title: "Vouchers", desc: "Automated documents", bg: "bg-emerald-500/5", color: "text-emerald-500" },
-                                { icon: BarChart3, title: "Analytics", desc: "Visual data insights", bg: "bg-purple-500/5", color: "text-purple-500" },
+                                { icon: Building2, title: "Projects", desc: "Manage all projects", bg: "bg-scube-primary/5", color: "text-scube-primary" },
+                                { icon: Users, title: "Team", desc: "Secure user access", bg: "bg-blue-500/5", color: "text-blue-500" },
+                                { icon: FileText, title: "Records", desc: "Manage documents", bg: "bg-emerald-500/5", color: "text-emerald-500" },
+                                { icon: BarChart3, title: "Progress", desc: "See your growth", bg: "bg-purple-500/5", color: "text-purple-500" },
                             ].map((feature, idx) => (
                                 <motion.div
                                     key={idx}

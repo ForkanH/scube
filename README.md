@@ -40,9 +40,9 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | Role        | Email                | Password     |
 |-------------|----------------------|--------------|
 | Super Admin | superadmin@scube.com | password123  |
-| Director    | director@scube.com   | password123  |
+| Directors   | director@scube.com   | password123  |
 | Admin       | admin@scube.com      | password123  |
-| Employee    | employee@scube.com   | password123  |
+| Team        | employee@scube.com   | password123  |
 | Client      | client@scube.com     | password123  |
 
 ## Project Structure

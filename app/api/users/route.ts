@@ -4,28 +4,34 @@ import { getSession } from "@/lib/auth";
 import bcrypt from "bcryptjs";
 
 // GET - List all users (SUPER_ADMIN only)
-export async function GET() {
+export async function GET(request: Request) {
     try {
         const session = await getSession();
+        const { searchParams } = new URL(request.url);
+        const role = searchParams.get("role");
 
-        if (!session || session.role !== "SUPER_ADMIN") {
+        if (!session) {
+            return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+        }
+
+        // Only SUPER_ADMIN can list all users. 
+        // Others can only list users with role CLIENT.
+        if (session.role !== "SUPER_ADMIN" && role !== "CLIENT") {
             return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
         }
 
         const users = await (prisma.user as any).findMany({
             where: {
-                role: { not: "SUPER_ADMIN" }
+                ...(role ? { role: role } : { role: { not: "SUPER_ADMIN" } })
             },
             select: {
                 id: true,
                 name: true,
                 email: true,
                 role: true,
-                permissions: true,
-                servicePermissions: true,
                 createdAt: true,
             },
-            orderBy: { createdAt: "desc" },
+            orderBy: { name: "asc" },
         });
 
         return NextResponse.json({
